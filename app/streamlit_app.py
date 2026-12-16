@@ -133,32 +133,36 @@ def inject_css() -> None:
             color: #0F172A;
         }}
         .block-container {{
-            padding-top: 1.4rem;
-            padding-bottom: 3rem;
-            max-width: 1320px;
+            padding-top: 1.05rem;
+            padding-bottom: 2.5rem;
+            max-width: 1340px;
         }}
         /* Top masthead */
         .masthead {{
             display: flex;
             justify-content: space-between;
             align-items: flex-start;
-            gap: 1.5rem;
-            padding-bottom: 1.1rem;
+            gap: 1.25rem;
+            padding-bottom: 0.75rem;
+            margin-bottom: 0.25rem;
+        }}
+        .masthead-divider {{
             border-bottom: 1px solid #E2E8F0;
-            margin-bottom: 1.25rem;
+            margin: 0 0 0.65rem 0;
         }}
         .masthead-title {{
-            font-size: 1.65rem;
+            font-size: 1.6rem;
             font-weight: 600;
             letter-spacing: -0.02em;
             color: #0F172A;
-            margin: 0 0 0.25rem 0;
-            line-height: 1.2;
+            margin: 0 0 0.2rem 0;
+            line-height: 1.18;
         }}
         .masthead-sub {{
-            font-size: 0.92rem;
+            font-size: 0.9rem;
             color: #475569;
             margin: 0;
+            white-space: nowrap;
         }}
         /* Persistent period pill */
         .period-pill {{
@@ -190,17 +194,17 @@ def inject_css() -> None:
             justify-content: space-between;
             align-items: center;
             gap: 1rem;
-            margin: 0.5rem 0 1.25rem 0;
+            margin: 0.35rem 0 0.9rem 0;
         }}
         .tab-title {{
-            font-size: 1.22rem;
+            font-size: 1.18rem;
             font-weight: 600;
             color: #0F172A;
-            margin: 0 0 0.2rem 0;
+            margin: 0 0 0.15rem 0;
             letter-spacing: -0.01em;
         }}
         .tab-sub {{
-            font-size: 0.88rem;
+            font-size: 0.86rem;
             color: #475569;
             margin: 0;
         }}
@@ -209,30 +213,30 @@ def inject_css() -> None:
             background: #FFFFFF;
             border: 1px solid #E2E8F0;
             border-radius: 8px;
-            padding: 1.05rem 1.15rem;
+            padding: 0.85rem 1.0rem;
             height: 100%;
         }}
         .kpi-label {{
-            font-size: 0.74rem;
+            font-size: 0.72rem;
             font-weight: 500;
             text-transform: uppercase;
             letter-spacing: 0.04em;
             color: #64748B;
-            margin-bottom: 0.4rem;
+            margin-bottom: 0.3rem;
         }}
         .kpi-value {{
-            font-size: 1.65rem;
+            font-size: 1.55rem;
             font-weight: 600;
             color: #0F172A;
             font-variant-numeric: tabular-nums;
             line-height: 1.15;
-            margin-bottom: 0.35rem;
+            margin-bottom: 0.28rem;
         }}
         .kpi-caption {{
-            font-size: 0.78rem;
+            font-size: 0.76rem;
             color: #64748B;
             font-variant-numeric: tabular-nums;
-            line-height: 1.35;
+            line-height: 1.3;
         }}
         /* Equal-weight, subtle verdict badges (no red/green bias) */
         .verdict-badge {{
@@ -267,11 +271,11 @@ def inject_css() -> None:
             border: 1px solid #CBD5E1;
             border-left: 3px solid #64748B;
             border-radius: 6px;
-            padding: 0.85rem 1.05rem;
-            margin: 0.9rem 0;
-            font-size: 0.86rem;
+            padding: 0.72rem 0.95rem;
+            margin: 0.65rem 0;
+            font-size: 0.84rem;
             color: #334155;
-            line-height: 1.5;
+            line-height: 1.45;
         }}
         .info-box-title {{
             font-weight: 600;
@@ -287,37 +291,38 @@ def inject_css() -> None:
             border: 1px solid #E2E8F0;
             border-radius: 8px;
             overflow: hidden;
-            font-size: 0.85rem;
-            margin: 0.6rem 0 1rem 0;
+            font-size: 0.81rem;
+            margin: 0.35rem 0 0.65rem 0;
         }}
         table.research-tbl thead th {{
             background: #F8FAFC;
             color: #475569;
             font-weight: 600;
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             text-transform: uppercase;
             letter-spacing: 0.03em;
             text-align: left;
-            padding: 0.7rem 0.9rem;
+            padding: 0.5rem 0.65rem;
             border-bottom: 1px solid #E2E8F0;
         }}
         table.research-tbl tbody td {{
-            padding: 0.72rem 0.9rem;
+            padding: 0.48rem 0.65rem;
             border-bottom: 1px solid #F1F5F9;
             color: #0F172A;
             vertical-align: middle;
+            line-height: 1.32;
             font-variant-numeric: tabular-nums;
         }}
         table.research-tbl tbody tr:last-child td {{
             border-bottom: none;
         }}
         .section-kicker {{
-            font-size: 0.82rem;
+            font-size: 0.79rem;
             font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 0.04em;
             color: #475569;
-            margin: 1.4rem 0 0.55rem 0;
+            margin: 0.95rem 0 0.4rem 0;
         }}
         /* Tabs styling */
         .stTabs [data-baseweb="tab-list"] {{
@@ -616,11 +621,6 @@ def render_tab_overview(
         & (rq3_df["metric"] == "brier")
     ].iloc[0]
 
-    st.markdown(
-        '<div class="section-kicker">Pre-Registered Research Question Verdicts</div>',
-        unsafe_allow_html=True,
-    )
-
     if int(pl.get("n_vetoed_episodes", 0)) == 0 or "paired_bootstrap_sharpe_diff" not in pl:
         rq5_detail = "0 vetoed episodes (underpowered diagnostic, not evidence)"
     else:
@@ -689,22 +689,61 @@ def render_tab_overview(
         f"<td>{html.escape(stat)}</td><td>{badge}</td></tr>"
         for rq, q, stat, badge in rows_html
     )
-    st.markdown(
-        f"""
-        <table class="research-tbl">
-            <thead>
-                <tr>
-                    <th style="width: 7%;">RQ</th>
-                    <th style="width: 34%;">Question</th>
-                    <th style="width: 45%;">Primary Metric and 95% Interval</th>
-                    <th style="width: 14%;">Verdict</th>
-                </tr>
-            </thead>
-            <tbody>{tbl_rows}</tbody>
-        </table>
-        """,
-        unsafe_allow_html=True,
-    )
+
+    col_rq, col_eq = st.columns([1.45, 1.0], gap="large")
+    with col_rq:
+        st.markdown(
+            '<div class="section-kicker">Pre-Registered Research Question Verdicts</div>',
+            unsafe_allow_html=True,
+        )
+        st.markdown(
+            f"""
+            <table class="research-tbl">
+                <thead>
+                    <tr>
+                        <th style="width: 7%;">RQ</th>
+                        <th style="width: 31%;">Question</th>
+                        <th style="width: 47%;">Primary Metric and 95% Interval</th>
+                        <th style="width: 15%;">Verdict</th>
+                    </tr>
+                </thead>
+                <tbody>{tbl_rows}</tbody>
+            </table>
+            """,
+            unsafe_allow_html=True,
+        )
+
+    with col_eq:
+        st.markdown(
+            '<div class="section-kicker">Cumulative Equity Across Selection Rules</div>',
+            unsafe_allow_html=True,
+        )
+        fig = go.Figure()
+        for label, key, color, dash in [
+            ("BH (Primary)", "daily_bh", PALETTE["bh"], "solid"),
+            ("BY", "daily_by", PALETTE["by"], "solid"),
+            ("Naive", "daily_naive", PALETTE["naive"], "solid"),
+        ]:
+            ddf = b[key]
+            fig.add_trace(
+                go.Scatter(
+                    x=pd.to_datetime(ddf["date"]),
+                    y=(ddf["equity"] - 1.0) * 100.0,
+                    mode="lines",
+                    name=label,
+                    line={"color": color, "width": 1.8, "dash": dash},
+                    hovertemplate="%{x|%Y-%m-%d}<br>" + label + ": %{y:+.2f}%<extra></extra>",
+                )
+            )
+        fig.add_hline(y=0.0, line_color="#94A3B8", line_width=1, line_dash="dot")
+        apply_research_template(
+            fig, x_title="Trading Date", y_title="Cumulative Return (%)", height=345
+        )
+        fig.update_layout(margin={"l": 50, "r": 16, "t": 36, "b": 42})
+        st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+        st.caption(
+            "Includes T-bill interest on idle cash; Sharpe ratios are measured on returns in excess of T-bills."
+        )
 
     if mode == "dev":
         render_info_box(
@@ -723,34 +762,6 @@ def render_tab_overview(
             f"2023 failed banks missing entirely from Yahoo Finance: {', '.join(missing_bf) if missing_bf else 'none'}. "
             "Held-out Financials_Banks results therefore understate tail pair-breakdown losses.",
         )
-
-    # Compact equity curve preview across rules
-    st.markdown(
-        '<div class="section-kicker">Cumulative Equity Across Selection Rules</div>',
-        unsafe_allow_html=True,
-    )
-    fig = go.Figure()
-    for label, key, color, dash in [
-        ("BH (Primary)", "daily_bh", PALETTE["bh"], "solid"),
-        ("BY", "daily_by", PALETTE["by"], "solid"),
-        ("Naive", "daily_naive", PALETTE["naive"], "solid"),
-    ]:
-        ddf = b[key]
-        fig.add_trace(
-            go.Scatter(
-                x=pd.to_datetime(ddf["date"]),
-                y=(ddf["equity"] - 1.0) * 100.0,
-                mode="lines",
-                name=label,
-                line={"color": color, "width": 1.8, "dash": dash},
-                hovertemplate="%{x|%Y-%m-%d}<br>" + label + ": %{y:+.2f}%<extra></extra>",
-            )
-        )
-    fig.add_hline(y=0.0, line_color="#94A3B8", line_width=1, line_dash="dot")
-    apply_research_template(
-        fig, x_title="Trading Date", y_title="Cumulative Return (%)", height=340
-    )
-    st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
 
     with st.expander("Pre-registered protocol, selection rules, and trial accounting"):
         st.markdown(
@@ -902,7 +913,7 @@ def render_tab_pair_explorer(mode: str, b: dict[str, Any]) -> None:
         rows=2,
         cols=1,
         shared_xaxes=True,
-        vertical_spacing=0.07,
+        vertical_spacing=0.06,
         row_heights=[0.46, 0.54],
     )
 
@@ -1063,7 +1074,8 @@ def render_tab_pair_explorer(mode: str, b: dict[str, Any]) -> None:
             col=1,
         )
 
-    apply_research_template(fig, x_title="", y_title="", height=520, hovermode="closest")
+    apply_research_template(fig, x_title="", y_title="", height=415, hovermode="closest")
+    fig.update_layout(margin={"l": 56, "r": 24, "t": 34, "b": 40})
     fig.update_yaxes(title_text="Log Spread", row=1, col=1)
     fig.update_yaxes(title_text="Z-Score (\u03c3)", row=2, col=1)
     fig.update_xaxes(title_text="Trading Date (shaded = 12-month formation window)", row=2, col=1)
@@ -1282,6 +1294,9 @@ def render_tab_veto_placebo(mode: str, b: dict[str, Any]) -> None:
             fig_eq, x_title="Trading Date", y_title="Cumulative Return (%)", height=360
         )
         st.plotly_chart(fig_eq, use_container_width=True, config={"displayModeBar": False})
+        st.caption(
+            "Includes T-bill interest on idle cash; Sharpe ratios are measured on returns in excess of T-bills."
+        )
 
     with col_hist:
         st.markdown(
@@ -1803,6 +1818,16 @@ def render_tab_robustness(mode: str, b: dict[str, Any]) -> None:
         c_disp["cagr"] = c_disp["cagr"].map(lambda x: fmt_pct(float(x), 2, signed=True))
         c_disp["max_drawdown"] = c_disp["max_drawdown"].map(lambda x: fmt_pct(float(x), 2))
         c_disp["ann_turnover"] = c_disp["ann_turnover"].map(lambda x: f"{float(x):.2f}x")
+        c_disp = c_disp.rename(
+            columns={
+                "cost_bps_per_side": "Cost / Side (bps)",
+                "n_trades": "Trades",
+                "ann_sharpe": "Ann. Sharpe",
+                "cagr": "CAGR",
+                "max_drawdown": "Max Drawdown",
+                "ann_turnover": "Ann. Turnover",
+            }
+        )
         st.dataframe(c_disp, use_container_width=True, hide_index=True)
 
     with col_d:
@@ -1817,6 +1842,16 @@ def render_tab_robustness(mode: str, b: dict[str, Any]) -> None:
         d_disp["ann_sharpe"] = d_disp["ann_sharpe"].map(lambda x: fmt_sharpe(float(x)))
         d_disp["cagr"] = d_disp["cagr"].map(lambda x: fmt_pct(float(x), 2, signed=True))
         d_disp["max_drawdown"] = d_disp["max_drawdown"].map(lambda x: fmt_pct(float(x), 2))
+        d_disp = d_disp.rename(
+            columns={
+                "delisting_scenario": "Scenario",
+                "n_trades": "Trades",
+                "n_delistings": "Delistings",
+                "ann_sharpe": "Ann. Sharpe",
+                "cagr": "CAGR",
+                "max_drawdown": "Max Drawdown",
+            }
+        )
         st.dataframe(d_disp, use_container_width=True, hide_index=True)
 
         total_del = int(d_sub["n_delistings"].sum())
@@ -1925,7 +1960,16 @@ def render_tab_robustness(mode: str, b: dict[str, Any]) -> None:
             "market; conclusions apply only to the three studied sectors.",
         )
     else:
-        ho_cov = pd.DataFrame(b["ho_summary"]["heldout_coverage_summary"])
+        ho_cov = pd.DataFrame(b["ho_summary"]["heldout_coverage_summary"]).rename(
+            columns={
+                "sector": "Sector",
+                "windows": "Windows",
+                "mean_formation_window_ticker_missing_pct": "Mean Ticker Missing (%)",
+                "mean_formation_window_pair_missing_pct": "Mean Pair Missing (%)",
+                "total_ipo_ineligible_ticker_windows": "IPO-Ineligible Ticker-Windows",
+                "exceeds_30pct_drop_rule": "Exceeds 30% Rule",
+            }
+        )
         st.dataframe(ho_cov, use_container_width=True, hide_index=True)
 
     with st.expander("Rule comparison table (BH vs. BY vs. Naive)"):
@@ -1950,6 +1994,19 @@ def render_tab_robustness(mode: str, b: dict[str, Any]) -> None:
         rq1_disp["max_drawdown"] = rq1_disp["max_drawdown"].map(lambda x: fmt_pct(float(x), 2))
         rq1_disp["ann_turnover"] = rq1_disp["ann_turnover"].map(lambda x: f"{float(x):.2f}x")
         rq1_disp["dsr_raw_72"] = rq1_disp["dsr_raw_72"].map(lambda x: f"{float(x):.4f}")
+        rq1_disp = rq1_disp.rename(
+            columns={
+                "rule": "Rule",
+                "n_trades": "Trades",
+                "n_stop_outs": "Stop-Outs",
+                "point_ann_sharpe": "Ann. Sharpe",
+                "cagr": "CAGR",
+                "ann_vol": "Ann. Vol",
+                "max_drawdown": "Max Drawdown",
+                "ann_turnover": "Ann. Turnover",
+                "dsr_raw_72": "DSR (N=72)",
+            }
+        )
         st.dataframe(rq1_disp, use_container_width=True, hide_index=True)
 
 
@@ -1967,7 +2024,7 @@ def main() -> None:
     inject_css()
 
     ho_ready = heldout_available()
-    col_head, col_sel = st.columns([3.4, 1.2], gap="large")
+    col_head, col_sel = st.columns([3.8, 1.2], gap="large")
     with col_sel:
         mode_opts = ["dev", "heldout"] if ho_ready else ["dev"]
         mode = st.selectbox(
@@ -1983,7 +2040,7 @@ def main() -> None:
 
     with col_head:
         st.markdown(
-            f"""
+            """
             <div class="masthead">
                 <div>
                     <div class="masthead-title">When Pairs Break</div>
@@ -1991,11 +2048,11 @@ def main() -> None:
                         Walk-forward statistical arbitrage, multiple-testing correction, and SEC Form 8-K filing sentiment (saved outputs only).
                     </div>
                 </div>
-                <div>{period_pill_html(mode)}</div>
             </div>
             """,
             unsafe_allow_html=True,
         )
+    st.markdown('<div class="masthead-divider"></div>', unsafe_allow_html=True)
 
     bundle = _load_bundle(mode)
     nlp_sum = load_json(str(DOCS_DIR / "module_5b_nlp_summary.json"))
