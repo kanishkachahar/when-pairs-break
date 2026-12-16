@@ -1,0 +1,82 @@
+{
+  "primary_naive_at_1.5_0.5_3.0": {
+    "n_total_trades": 2866,
+    "n_total_stop_outs": 794,
+    "n_filing_linked_trades": 1363,
+    "n_filing_linked_stop_outs": 377,
+    "n_oos_trades": 801,
+    "n_oos_stop_outs": 223,
+    "n_oos_filing_linked_stop_outs": 97,
+    "n_oos_windows": 10,
+    "min_filing_stopouts_required": 30,
+    "oos_log_loss_baseline": 0.5522585131688658,
+    "oos_log_loss_extended": 0.5512904885212925,
+    "delta_log_loss_ext_minus_base": -0.0009680246475732845,
+    "delta_log_loss_ci_95": [
+      -0.0024722679010379363,
+      0.0004982658196876274
+    ],
+    "oos_auc_baseline": 0.6568730895154157,
+    "oos_auc_extended": 0.6624823498378511,
+    "delta_auc_ext_minus_base": 0.005609260322435472,
+    "delta_auc_ci_95": [
+      0.0009956323801038952,
+      0.010449445682213373
+    ],
+    "bootstrap_resamples": 10000,
+    "bootstrap_method": "block_bootstrap_by_trading_window",
+    "pooled_lr_diagnostic": {
+      "note": "Pooled in-sample diagnostic only; RQ4 verdict uses walk-forward OOS CIs.",
+      "lr_chi2_df2": 6.192043587945818,
+      "lr_pvalue": 0.04522877435233257,
+      "coef_has_filing_5d": -0.39576230595263096,
+      "pval_has_filing_5d": 0.03113318650458943,
+      "coef_min_filing_score_5d": 2.7447567121030834,
+      "pval_min_filing_score_5d": 0.050026151097753976
+    },
+    "verdict": "inconclusive",
+    "reason": "oos_log_loss_diff_ci_includes_zero",
+    "spec_decision_rule_verbatim": "Supported if the log-loss improvement CI excludes 0; inconclusive if the interval is wide or there are fewer than 30 filing-linked stop-outs",
+    "n_heldout_trades": 801
+  },
+  "secondary_bh_at_1.5_0.5_3.0": {
+    "n_total_trades": 88,
+    "n_total_stop_outs": 14,
+    "n_filing_linked_trades": 43,
+    "n_filing_linked_stop_outs": 7,
+    "n_oos_trades": 34,
+    "n_oos_stop_outs": 4,
+    "n_oos_filing_linked_stop_outs": 3,
+    "n_oos_windows": 4,
+    "min_filing_stopouts_required": 30,
+    "oos_log_loss_baseline": 0.6775431456459334,
+    "oos_log_loss_extended": 0.759925307062951,
+    "delta_log_loss_ext_minus_base": 0.0823821614170176,
+    "delta_log_loss_ci_95": [
+      -0.08719215153010958,
+      0.1424953266743081
+    ],
+    "oos_auc_baseline": 0.525,
+    "oos_auc_extended": 0.4,
+    "delta_auc_ext_minus_base": -0.125,
+    "delta_auc_ci_95": [
+      -0.18518518518518512,
+      -0.0625
+    ],
+    "bootstrap_resamples": 10000,
+    "bootstrap_method": "block_bootstrap_by_trading_window",
+    "pooled_lr_diagnostic": {
+      "note": "Pooled in-sample diagnostic only; RQ4 verdict uses walk-forward OOS CIs.",
+      "lr_chi2_df2": 2.408453273423273,
+      "lr_pvalue": 0.2999238599481041,
+      "coef_has_filing_5d": 2.296980515016443,
+      "pval_has_filing_5d": 0.18893786151480785,
+      "coef_min_filing_score_5d": -266.1865448425316,
+      "pval_min_filing_score_5d": 0.4758207720776598
+    },
+    "verdict": "inconclusive",
+    "reason": "fewer_than_30_filing_linked_stop_outs",
+    "spec_decision_rule_verbatim": "Supported if the log-loss improvement CI excludes 0; inconclusive if the interval is wide or there are fewer than 30 filing-linked stop-outs",
+    "n_heldout_trades": 34
+  }
+}

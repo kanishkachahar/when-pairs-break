@@ -1,0 +1,26 @@
+[
+  {
+    "sector": "Utilities",
+    "windows": 10,
+    "mean_formation_window_ticker_missing_pct": 3.34,
+    "mean_formation_window_pair_missing_pct": 6.68,
+    "total_ipo_ineligible_ticker_windows": 2,
+    "exceeds_30pct_drop_rule": false
+  },
+  {
+    "sector": "Financials_Banks",
+    "windows": 10,
+    "mean_formation_window_ticker_missing_pct": 8.0,
+    "mean_formation_window_pair_missing_pct": 14.82,
+    "total_ipo_ineligible_ticker_windows": 0,
+    "exceeds_30pct_drop_rule": false
+  },
+  {
+    "sector": "Consumer_Staples",
+    "windows": 10,
+    "mean_formation_window_ticker_missing_pct": 4.54,
+    "mean_formation_window_pair_missing_pct": 8.95,
+    "total_ipo_ineligible_ticker_windows": 0,
+    "exceeds_30pct_drop_rule": false
+  }
+]

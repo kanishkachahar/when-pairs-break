@@ -1,0 +1,10 @@
+# sha256  relpath  rows_or_files  extra
+# dev_cutoff: 2026-11-30
+# raw_edgar_cache_files: 5105
+# raw_edgar_cache_bytes: 454866638
+cd3cc3b886f9f31ad8c81923cde4ceccfe4a0a4cb27404a300f0580e4ca7d90a  raw/edgar_heldout/RAW_FILES.sha256  5105  bytes=454866638
+1e93d3b6bad2313dd9f4732cac3153dfb87e5363f3c19d7d9da1f993a11d66d7  data/processed/heldout/close_prices_heldout.parquet  1484  bytes=886024
+f4866c37266ed35a2c5a8ffee150b5f5d5ffaf4ee9940e4ab9c2ba0bdf3f56d0  data/processed/heldout/edgar_scored_heldout.parquet  2487  bytes=423056
+22af8afb75742101a95a0d6ca0f83eaa2dc9b04c987b004ec8555f23fddc9d89  data/processed/heldout/open_prices_heldout.parquet  1484  bytes=1174490
+8700c5ce64e3f76d8e47167e68cdc4d691a57ea6d51940d47420b18032fbf8c7  data/processed/heldout/pairs_formation_heldout.parquet  10375  bytes=1292424
+b5c7e73694be04d3337b52347dd16058c2b291eb6840a800b6842591273d0f55  data/processed/heldout/tbill_daily_heldout.parquet  1484  bytes=17162

@@ -1,0 +1,502 @@
+ticker,entrant_type,cik,company_name,classification_source,gics_sector,gics_sub_industry,sic_code,assigned_sector,included_in_active_3_sectors,earliest_edgar_filing,first_heldout_snap,last_heldout_snap
+A,new_heldout_entrant,0001090872,Agilent Technologies,wikipedia_gics,Health Care,Life Sciences Tools & Services,,,False,,2022-01-10,2026-10-30
+AAL,new_heldout_entrant,0000006201,American Airlines Group Inc.,sec_sic_fallback,,,4512,,False,1994-02-02,2022-01-10,2024-07-08
+AAP,new_heldout_entrant,0001158449,ADVANCE AUTO PARTS INC,sec_sic_fallback,,,5531,,False,2001-08-31,2022-01-10,2023-07-10
+AAPL,new_heldout_entrant,0000320193,Apple Inc.,wikipedia_gics,Information Technology,"Technology Hardware, Storage & Peripherals",,,False,,2022-01-10,2026-10-30
+ABBV,new_heldout_entrant,0001551152,AbbVie,wikipedia_gics,Health Care,Biotechnology,,,False,,2022-01-10,2026-10-30
+ABC,new_heldout_entrant,,ABC,unclassified,,,,,False,,2022-01-10,2023-08-25
+ABMD,new_heldout_entrant,,ABMD,unclassified,,,,,False,,2022-01-10,2022-12-19
+ABNB,new_heldout_entrant,0001559720,Airbnb,wikipedia_gics,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,False,,2023-09-18,2026-10-30
+ABT,new_heldout_entrant,0000001800,Abbott Laboratories,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+ACGL,new_heldout_entrant,0000947484,Arch Capital Group,wikipedia_gics,Financials,Property & Casualty Insurance,,,False,,2022-11-01,2026-10-30
+ACN,new_heldout_entrant,0001467373,Accenture,wikipedia_gics,Information Technology,IT Consulting & Other Services,,,False,,2022-01-10,2026-10-30
+ADBE,new_heldout_entrant,0000796343,Adobe Inc.,wikipedia_gics,Information Technology,Application Software,,,False,,2022-01-10,2026-10-30
+ADI,new_heldout_entrant,0000006281,Analog Devices,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-01-10,2026-10-30
+ADP,new_heldout_entrant,0000008670,Automatic Data Processing,wikipedia_gics,Industrials,Human Resource & Employment Services,,,False,,2022-01-10,2026-10-30
+ADSK,new_heldout_entrant,0000769397,Autodesk,wikipedia_gics,Information Technology,Application Software,,,False,,2022-01-10,2026-10-30
+AFL,new_heldout_entrant,0000004977,Aflac,wikipedia_gics,Financials,Life & Health Insurance,,,False,,2022-01-10,2026-10-30
+AIG,new_heldout_entrant,0000005272,American International Group,wikipedia_gics,Financials,Multi-line Insurance,,,False,,2022-01-10,2026-10-30
+AIZ,new_heldout_entrant,0001267238,Assurant,wikipedia_gics,Financials,Multi-line Insurance,,,False,,2022-01-10,2026-10-30
+AJG,new_heldout_entrant,0000354190,Arthur J. Gallagher & Co.,wikipedia_gics,Financials,Insurance Brokers,,,False,,2022-01-10,2026-10-30
+AKAM,new_heldout_entrant,0001086222,Akamai Technologies,wikipedia_gics,Information Technology,Internet Services & Infrastructure,,,False,,2022-01-10,2026-10-30
+ALB,new_heldout_entrant,0000915913,Albemarle Corporation,wikipedia_gics,Materials,Specialty Chemicals,,,False,,2022-01-10,2026-10-30
+ALGN,new_heldout_entrant,0001097149,Align Technology,wikipedia_gics,Health Care,Health Care Supplies,,,False,,2022-01-10,2026-10-30
+ALK,new_heldout_entrant,0000766421,"ALASKA AIR GROUP, INC.",sec_sic_fallback,,,4512,,False,1994-02-08,2022-01-10,2023-10-18
+ALL,new_heldout_entrant,0000899051,Allstate,wikipedia_gics,Financials,Property & Casualty Insurance,,,False,,2022-01-10,2026-10-30
+ALLE,new_heldout_entrant,0001579241,Allegion,wikipedia_gics,Industrials,Building Products,,,False,,2022-01-10,2026-10-30
+AMAT,new_heldout_entrant,0000006951,Applied Materials,wikipedia_gics,Information Technology,Semiconductor Materials & Equipment,,,False,,2022-01-10,2026-10-30
+AMCR,new_heldout_entrant,0001748790,Amcor,wikipedia_gics,Materials,Paper & Plastic Packaging Products & Materials,,,False,,2022-01-10,2026-10-30
+AMD,new_heldout_entrant,0000002488,Advanced Micro Devices,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-01-10,2026-10-30
+AME,new_heldout_entrant,0001037868,Ametek,wikipedia_gics,Industrials,Electrical Components & Equipment,,,False,,2022-01-10,2026-10-30
+AMGN,new_heldout_entrant,0000318154,Amgen,wikipedia_gics,Health Care,Biotechnology,,,False,,2022-01-10,2026-10-30
+AMP,new_heldout_entrant,0000820027,Ameriprise Financial,wikipedia_gics,Financials,Asset Management & Custody Banks,,,False,,2022-01-10,2026-10-30
+AMT,new_heldout_entrant,0001053507,American Tower,wikipedia_gics,Real Estate,Telecom Tower REITs,,,False,,2022-01-10,2026-10-30
+AMTM,new_heldout_entrant,0002011286,"Amentum Holdings, Inc.",sec_sic_fallback,,,7389,,False,2024-03-07,2024-09-30,2024-11-26
+AMZN,new_heldout_entrant,0001018724,Amazon,wikipedia_gics,Consumer Discretionary,Broadline Retail,,,False,,2022-01-10,2026-10-30
+ANET,new_heldout_entrant,0001596532,Arista Networks,wikipedia_gics,Information Technology,Communications Equipment,,,False,,2022-01-10,2026-10-30
+ANSS,new_heldout_entrant,,ANSS,unclassified,,,,,False,,2022-01-10,2025-07-09
+ANTM,new_heldout_entrant,,ANTM,unclassified,,,,,False,,2022-01-10,2022-06-21
+AON,new_heldout_entrant,0000315293,Aon plc,wikipedia_gics,Financials,Insurance Brokers,,,False,,2022-01-10,2026-10-30
+AOS,new_heldout_entrant,0000091142,A. O. Smith,wikipedia_gics,Industrials,Building Products,,,False,,2022-01-10,2026-10-30
+APD,new_heldout_entrant,0000002969,Air Products,wikipedia_gics,Materials,Industrial Gases,,,False,,2022-01-10,2026-10-30
+APH,new_heldout_entrant,0000820313,Amphenol,wikipedia_gics,Information Technology,Electronic Components,,,False,,2022-01-10,2026-10-30
+APO,new_heldout_entrant,0001858681,Apollo Global Management,wikipedia_gics,Financials,Asset Management & Custody Banks,,,False,,2024-12-23,2026-10-30
+APP,new_heldout_entrant,0001751008,AppLovin,wikipedia_gics,Communication Services,Advertising,,,False,,2025-09-22,2026-10-30
+APTV,new_heldout_entrant,0001521332,Aptiv,wikipedia_gics,Consumer Discretionary,Automotive Parts & Equipment,,,False,,2022-01-10,2026-10-30
+ARE,new_heldout_entrant,0001035443,Alexandria Real Estate Equities,wikipedia_gics,Real Estate,Office REITs,,,False,,2022-01-10,2026-10-30
+ARES,new_heldout_entrant,0001176948,Ares Management,wikipedia_gics,Financials,Asset Management & Custody Banks,,,False,,2025-12-11,2026-10-30
+ATVI,new_heldout_entrant,,ATVI,unclassified,,,,,False,,2022-01-10,2023-10-02
+AVB,new_heldout_entrant,,AVB,unclassified,,,,,False,,2022-01-10,2026-08-05
+AVGO,new_heldout_entrant,0001730168,Broadcom,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-01-10,2026-10-30
+AVY,new_heldout_entrant,0000008818,Avery Dennison,wikipedia_gics,Materials,Paper & Plastic Packaging Products & Materials,,,False,,2022-01-10,2026-10-30
+AXON,new_heldout_entrant,0001069183,Axon Enterprise,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2023-05-04,2026-10-30
+AXP,new_heldout_entrant,0000004962,American Express,wikipedia_gics,Financials,Consumer Finance,,,False,,2022-01-10,2026-10-30
+AZO,new_heldout_entrant,0000866787,AutoZone,wikipedia_gics,Consumer Discretionary,Automotive Retail,,,False,,2022-01-10,2026-10-30
+BA,new_heldout_entrant,0000012927,Boeing,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2022-01-10,2026-10-30
+BALL,new_heldout_entrant,0000009389,Ball Corporation,wikipedia_gics,Materials,"Metal, Glass & Plastic Containers",,,False,,2022-05-10,2026-10-30
+BAX,new_heldout_entrant,0000010456,Baxter International,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+BBWI,new_heldout_entrant,0000701985,"Bath & Body Works, Inc.",sec_sic_fallback,,,5990,,False,1994-03-11,2022-01-10,2024-09-30
+BBY,new_heldout_entrant,0000764478,Best Buy,wikipedia_gics,Consumer Discretionary,Computer & Electronics Retail,,,False,,2022-01-10,2026-10-30
+BDX,new_heldout_entrant,0000010795,Becton Dickinson,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+BE,new_heldout_entrant,0001664703,Bloom Energy,wikipedia_gics,Industrials,Electrical Components & Equipment,,,False,,2026-09-21,2026-10-30
+BEN,new_heldout_entrant,0000038777,Franklin Resources,wikipedia_gics,Financials,Asset Management & Custody Banks,,,False,,2022-01-10,2026-10-30
+BG,new_heldout_entrant,0001996862,Bunge Global,wikipedia_gics,Consumer Staples,Agricultural Products & Services,2070,Consumer_Staples,True,2023-11-01,2023-03-15,2026-10-30
+BIIB,new_heldout_entrant,0000875045,Biogen,wikipedia_gics,Health Care,Biotechnology,,,False,,2022-01-10,2026-10-30
+BIO,new_heldout_entrant,0000012208,"BIO-RAD LABORATORIES, INC.",sec_sic_fallback,,,3826,,False,1994-04-29,2022-01-10,2024-07-08
+BK,new_heldout_entrant,,BK,unclassified,,,,,False,,2022-01-10,2026-05-07
+BKNG,new_heldout_entrant,0001075531,Booking Holdings,wikipedia_gics,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,False,,2022-01-10,2026-10-30
+BLDR,new_heldout_entrant,0001316835,"Builders FirstSource, Inc.",sec_sic_fallback,,,5211,,False,2005-02-14,2023-12-18,2026-08-18
+BLK,new_heldout_entrant,0002012383,BlackRock,wikipedia_gics,Financials,Asset Management & Custody Banks,,,False,,2022-01-10,2026-10-30
+BLL,new_heldout_entrant,,BLL,unclassified,,,,,False,,2022-01-10,2022-04-11
+BMY,new_heldout_entrant,0000014272,Bristol Myers Squibb,wikipedia_gics,Health Care,Pharmaceuticals,,,False,,2022-01-10,2026-10-30
+BNY,new_heldout_entrant,0001390777,BNY Mellon,wikipedia_gics,Financials,Asset Management & Custody Banks,,,False,,2026-05-21,2026-10-30
+BR,new_heldout_entrant,0001383312,Broadridge Financial Solutions,wikipedia_gics,Industrials,Data Processing & Outsourced Services,,,False,,2022-01-10,2026-10-30
+BRK-B,new_heldout_entrant,0001067983,Berkshire Hathaway,wikipedia_gics,Financials,Multi-Sector Holdings,,,False,,2022-01-10,2026-10-30
+BRO,new_heldout_entrant,0000079282,Brown & Brown,wikipedia_gics,Financials,Insurance Brokers,,,False,,2022-01-10,2026-10-30
+BSX,new_heldout_entrant,0000885725,Boston Scientific,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+BWA,new_heldout_entrant,0000908255,BORGWARNER INC,sec_sic_fallback,,,3714,,False,1995-02-15,2022-01-10,2024-12-23
+BX,new_heldout_entrant,0001393818,Blackstone Inc.,wikipedia_gics,Financials,Asset Management & Custody Banks,,,False,,2023-09-18,2026-10-30
+BXP,new_heldout_entrant,0001037540,"BXP, Inc.",wikipedia_gics,Real Estate,Office REITs,,,False,,2022-01-10,2026-10-30
+CAH,new_heldout_entrant,0000721371,Cardinal Health,wikipedia_gics,Health Care,Health Care Distributors,,,False,,2022-01-10,2026-10-30
+CARR,new_heldout_entrant,0001783180,Carrier Global,wikipedia_gics,Industrials,Building Products,,,False,,2022-01-10,2026-10-30
+CASY,new_heldout_entrant,0000726958,Casey's,wikipedia_gics,Consumer Staples,Food Retail,5500,Consumer_Staples,True,1994-01-12,2026-04-09,2026-10-30
+CAT,new_heldout_entrant,0000018230,Caterpillar Inc.,wikipedia_gics,Industrials,Construction Machinery & Heavy Transportation Equipment,,,False,,2022-01-10,2026-10-30
+CB,new_heldout_entrant,0000896159,Chubb Limited,wikipedia_gics,Financials,Property & Casualty Insurance,,,False,,2022-01-10,2026-10-30
+CBOE,new_heldout_entrant,0001374310,Cboe Global Markets,wikipedia_gics,Financials,Financial Exchanges & Data,,,False,,2022-01-10,2026-10-30
+CBRE,new_heldout_entrant,0001138118,CBRE Group,wikipedia_gics,Real Estate,Real Estate Services,,,False,,2022-01-10,2026-10-30
+CCI,new_heldout_entrant,0001051470,Crown Castle,wikipedia_gics,Real Estate,Telecom Tower REITs,,,False,,2022-01-10,2026-10-30
+CCL,new_heldout_entrant,0000815097,Carnival Corporation,wikipedia_gics,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,False,,2022-01-10,2026-10-30
+CDAY,new_heldout_entrant,,CDAY,unclassified,,,,,False,,2022-01-10,2023-12-18
+CDNS,new_heldout_entrant,0000813672,Cadence Design Systems,wikipedia_gics,Information Technology,Application Software,,,False,,2022-01-10,2026-10-30
+CDW,new_heldout_entrant,0001402057,CDW Corporation,wikipedia_gics,Information Technology,Technology Distributors,,,False,,2022-01-10,2026-10-30
+CE,new_heldout_entrant,0001306830,Celanese Corp,sec_sic_fallback,,,2820,,False,2004-11-03,2022-01-10,2024-12-23
+CEG,recycled_ticker_new_cik,0001868275,Constellation Energy,wikipedia_gics,Utilities,Electric Utilities,4911,Utilities,True,2021-07-26,2022-02-02,2026-10-30
+CERN,new_heldout_entrant,,CERN,unclassified,,,,,False,,2022-01-10,2022-05-10
+CF,new_heldout_entrant,0001324404,CF Industries,wikipedia_gics,Materials,Fertilizers & Agricultural Chemicals,,,False,,2022-01-10,2026-10-30
+CHRW,new_heldout_entrant,0001043277,C.H. Robinson,wikipedia_gics,Industrials,Air Freight & Logistics,,,False,,2022-01-10,2026-10-30
+CHTR,new_heldout_entrant,0001091667,Charter Communications,wikipedia_gics,Communication Services,Cable & Satellite,,,False,,2022-01-10,2026-10-30
+CI,new_heldout_entrant,0001739940,Cigna,wikipedia_gics,Health Care,Health Care Services,,,False,,2022-01-10,2026-10-30
+CIEN,new_heldout_entrant,0000936395,Ciena,wikipedia_gics,Information Technology,Communications Equipment,,,False,,2026-02-09,2026-10-30
+CINF,new_heldout_entrant,0000020286,Cincinnati Financial,wikipedia_gics,Financials,Property & Casualty Insurance,,,False,,2022-01-10,2026-10-30
+CMCSA,new_heldout_entrant,0001166691,Comcast,wikipedia_gics,Communication Services,Cable & Satellite,,,False,,2022-01-10,2026-10-30
+CME,new_heldout_entrant,0001156375,CME Group,wikipedia_gics,Financials,Financial Exchanges & Data,,,False,,2022-01-10,2026-10-30
+CMG,new_heldout_entrant,0001058090,Chipotle Mexican Grill,wikipedia_gics,Consumer Discretionary,Restaurants,,,False,,2022-01-10,2026-10-30
+CMI,new_heldout_entrant,0000026172,Cummins,wikipedia_gics,Industrials,Construction Machinery & Heavy Transportation Equipment,,,False,,2022-01-10,2026-10-30
+CNC,new_heldout_entrant,0001071739,Centene Corporation,wikipedia_gics,Health Care,Managed Health Care,,,False,,2022-01-10,2026-10-30
+COF,new_heldout_entrant,0000927628,Capital One,wikipedia_gics,Financials,Consumer Finance,,,False,,2022-01-10,2026-10-30
+COHR,new_heldout_entrant,0000820318,Coherent Corp.,wikipedia_gics,Information Technology,Electronic Components,,,False,,2026-03-23,2026-10-30
+COIN,new_heldout_entrant,0001679788,Coinbase,wikipedia_gics,Financials,Financial Exchanges & Data,,,False,,2025-05-19,2026-10-30
+COO,new_heldout_entrant,0000711404,Cooper Companies (The),wikipedia_gics,Health Care,Health Care Supplies,,,False,,2022-01-10,2026-10-30
+COR,new_heldout_entrant,0001140859,Cencora,wikipedia_gics,Health Care,Health Care Distributors,,,False,,2023-08-30,2026-10-30
+CPAY,new_heldout_entrant,0001175454,Corpay,wikipedia_gics,Financials,Transaction & Payment Processing Services,,,False,,2024-03-25,2026-10-30
+CPRT,new_heldout_entrant,0000900075,Copart,wikipedia_gics,Industrials,Diversified Support Services,,,False,,2022-01-10,2026-10-30
+CPT,new_heldout_entrant,0000906345,Camden Property Trust,wikipedia_gics,Real Estate,Multi-Family Residential REITs,,,False,,2022-04-04,2026-10-30
+CRH,new_heldout_entrant,0000849395,CRH plc,wikipedia_gics,Materials,Construction Materials,,,False,,2025-12-22,2026-10-30
+CRL,new_heldout_entrant,0001100682,Charles River Laboratories,wikipedia_gics,Health Care,Life Sciences Tools & Services,,,False,,2022-01-10,2026-10-30
+CRM,new_heldout_entrant,0001108524,Salesforce,wikipedia_gics,Information Technology,Application Software,,,False,,2022-01-10,2026-10-30
+CRWD,new_heldout_entrant,0001535527,CrowdStrike,wikipedia_gics,Information Technology,Systems Software,,,False,,2024-06-24,2026-10-30
+CSCO,new_heldout_entrant,0000858877,Cisco,wikipedia_gics,Information Technology,Communications Equipment,,,False,,2022-01-10,2026-10-30
+CSGP,new_heldout_entrant,0001057352,CoStar Group,wikipedia_gics,Real Estate,Real Estate Services,,,False,,2022-09-19,2026-10-30
+CSX,new_heldout_entrant,0000277948,CSX Corporation,wikipedia_gics,Industrials,Rail Transportation,,,False,,2022-01-10,2026-10-30
+CTAS,new_heldout_entrant,0000723254,Cintas,wikipedia_gics,Industrials,Diversified Support Services,,,False,,2022-01-10,2026-10-30
+CTLT,new_heldout_entrant,,CTLT,unclassified,,,,,False,,2022-01-10,2024-11-26
+CTSH,new_heldout_entrant,0001058290,Cognizant,wikipedia_gics,Information Technology,IT Consulting & Other Services,,,False,,2022-01-10,2026-10-30
+CTVA,new_heldout_entrant,0001755672,"Corteva, Inc.",sec_sic_fallback,,,100,,False,2018-10-18,2022-01-10,2026-10-01
+CTXS,new_heldout_entrant,,CTXS,unclassified,,,,,False,,2022-01-10,2022-09-19
+CVNA,new_heldout_entrant,0001690820,Carvana,wikipedia_gics,Consumer Discretionary,Automotive Retail,,,False,,2025-12-22,2026-10-30
+CZR,new_heldout_entrant,0001590895,"Caesars Entertainment, Inc.",sec_sic_fallback,,,7011,,False,2013-11-04,2022-01-10,2025-08-28
+DAL,new_heldout_entrant,0000027904,Delta Air Lines,wikipedia_gics,Industrials,Passenger Airlines,,,False,,2022-01-10,2026-10-30
+DASH,new_heldout_entrant,0001792789,DoorDash,wikipedia_gics,Consumer Discretionary,Specialized Consumer Services,,,False,,2025-03-24,2026-10-30
+DAY,new_heldout_entrant,,DAY,unclassified,,,,,False,,2024-02-01,2026-01-14
+DD,new_heldout_entrant,0001666700,DuPont,wikipedia_gics,Industrials,Industrial Conglomerates,,,False,,2022-01-10,2026-10-30
+DDOG,new_heldout_entrant,0001561550,Datadog,wikipedia_gics,Information Technology,Application Software,,,False,,2025-07-09,2026-10-30
+DE,new_heldout_entrant,0000315189,Deere & Company,wikipedia_gics,Industrials,Agricultural & Farm Machinery,,,False,,2022-01-10,2026-10-30
+DECK,new_heldout_entrant,0000910521,Deckers Brands,wikipedia_gics,Consumer Discretionary,Footwear,,,False,,2024-03-18,2026-10-30
+DELL,new_heldout_entrant,0001571996,Dell Technologies,wikipedia_gics,Information Technology,"Technology Hardware, Storage & Peripherals",,,False,,2024-09-23,2026-10-30
+DFS,new_heldout_entrant,,DFS,unclassified,,,,,False,,2022-01-10,2025-03-24
+DGX,new_heldout_entrant,0001022079,Quest Diagnostics,wikipedia_gics,Health Care,Health Care Services,,,False,,2022-01-10,2026-10-30
+DHI,new_heldout_entrant,0000882184,D. R. Horton,wikipedia_gics,Consumer Discretionary,Homebuilding,,,False,,2022-01-10,2026-10-30
+DHR,new_heldout_entrant,0000313616,Danaher Corporation,wikipedia_gics,Health Care,Life Sciences Tools & Services,,,False,,2022-01-10,2026-10-30
+DIS,new_heldout_entrant,0001744489,Walt Disney Company (The),wikipedia_gics,Communication Services,Movies & Entertainment,,,False,,2022-01-10,2026-10-30
+DISCA,new_heldout_entrant,,DISCA,unclassified,,,,,False,,2022-01-10,2022-04-04
+DISCK,new_heldout_entrant,,DISCK,unclassified,,,,,False,,2022-01-10,2022-04-04
+DISH,new_heldout_entrant,,DISH,unclassified,,,,,False,,2022-01-10,2023-06-07
+DLR,new_heldout_entrant,0001297996,Digital Realty,wikipedia_gics,Real Estate,Data Center REITs,,,False,,2022-01-10,2026-10-30
+DOC,new_heldout_entrant,0000765880,Healthpeak Properties,wikipedia_gics,Real Estate,Health Care REITs,,,False,,2024-03-04,2026-10-30
+DOV,new_heldout_entrant,0000029905,Dover Corporation,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-01-10,2026-10-30
+DOW,new_heldout_entrant,0001751788,Dow Inc.,wikipedia_gics,Materials,Commodity Chemicals,,,False,,2022-01-10,2026-10-30
+DPZ,new_heldout_entrant,0001286681,Domino's,wikipedia_gics,Consumer Discretionary,Restaurants,,,False,,2022-01-10,2026-10-30
+DRE,new_heldout_entrant,,DRE,unclassified,,,,,False,,2022-01-10,2022-09-19
+DRI,new_heldout_entrant,0000940944,Darden Restaurants,wikipedia_gics,Consumer Discretionary,Restaurants,,,False,,2022-01-10,2026-10-30
+DVA,new_heldout_entrant,0000927066,DaVita,wikipedia_gics,Health Care,Health Care Services,,,False,,2022-01-10,2026-10-30
+DXC,new_heldout_entrant,0001688568,DXC Technology Co,sec_sic_fallback,,,7374,,False,2016-11-02,2022-01-10,2023-09-18
+DXCM,new_heldout_entrant,0001093557,Dexcom,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+EA,new_heldout_entrant,,EA,unclassified,,,,,False,,2022-01-10,2026-06-30
+EBAY,new_heldout_entrant,0001065088,eBay Inc.,wikipedia_gics,Consumer Discretionary,Broadline Retail,,,False,,2022-01-10,2026-10-30
+ECHO,new_heldout_entrant,0001415404,EchoStar,wikipedia_gics,Communication Services,Wireless Telecommunication Services,,,False,,2026-06-24,2026-10-30
+ECL,new_heldout_entrant,0000031462,Ecolab,wikipedia_gics,Materials,Specialty Chemicals,,,False,,2022-01-10,2026-10-30
+EFX,new_heldout_entrant,0000033185,Equifax,wikipedia_gics,Industrials,Research & Consulting Services,,,False,,2022-01-10,2026-10-30
+EG,new_heldout_entrant,0001095073,Everest Group,wikipedia_gics,Financials,Reinsurance,,,False,,2023-07-10,2026-10-30
+ELV,new_heldout_entrant,0001156039,Elevance Health,wikipedia_gics,Health Care,Managed Health Care,,,False,,2022-06-28,2026-10-30
+EME,new_heldout_entrant,0000105634,Emcor,wikipedia_gics,Industrials,Construction & Engineering,,,False,,2025-09-22,2026-10-30
+EMN,new_heldout_entrant,0000915389,EASTMAN CHEMICAL CO,sec_sic_fallback,,,2821,,False,1996-08-06,2022-01-10,2025-11-03
+EMR,new_heldout_entrant,0000032604,Emerson Electric,wikipedia_gics,Industrials,Electrical Components & Equipment,,,False,,2022-01-10,2026-10-30
+ENPH,new_heldout_entrant,0001463101,"Enphase Energy, Inc.",sec_sic_fallback,,,3674,,False,2009-05-06,2022-01-10,2025-08-28
+EPAM,new_heldout_entrant,0001352010,"EPAM Systems, Inc.",sec_sic_fallback,,,7371,,False,2006-01-31,2022-01-10,2026-06-01
+EQIX,new_heldout_entrant,0001101239,Equinix,wikipedia_gics,Real Estate,Data Center REITs,,,False,,2022-01-10,2026-10-30
+EQR,new_heldout_entrant,,EQR,unclassified,,,,,False,,2022-01-10,2026-08-05
+ERIE,new_heldout_entrant,0000922621,Erie Indemnity,wikipedia_gics,Financials,Insurance Brokers,,,False,,2024-09-23,2026-10-30
+ESS,new_heldout_entrant,0000920522,Essex Property Trust,wikipedia_gics,Real Estate,Multi-Family Residential REITs,,,False,,2022-01-10,2026-10-30
+ETN,new_heldout_entrant,0001551182,Eaton Corporation,wikipedia_gics,Industrials,Electrical Components & Equipment,,,False,,2022-01-10,2026-10-30
+ETSY,new_heldout_entrant,0001370637,ETSY INC,sec_sic_fallback,,,7389,,False,2006-06-27,2022-01-10,2024-07-08
+EW,new_heldout_entrant,0001099800,Edwards Lifesciences,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+EXE,new_heldout_entrant,0000895126,Expand Energy,wikipedia_gics,Energy,Oil & Gas Exploration & Production,,Energy,False,,2025-03-24,2026-10-30
+EXPD,new_heldout_entrant,0000746515,Expeditors International,wikipedia_gics,Industrials,Air Freight & Logistics,,,False,,2022-01-10,2026-10-30
+EXPE,new_heldout_entrant,0001324424,Expedia Group,wikipedia_gics,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,False,,2022-01-10,2026-10-30
+EXR,new_heldout_entrant,0001289490,Extra Space Storage,wikipedia_gics,Real Estate,Self-Storage REITs,,,False,,2022-01-10,2026-10-30
+F,new_heldout_entrant,0000037996,Ford Motor Company,wikipedia_gics,Consumer Discretionary,Automobile Manufacturers,,,False,,2022-01-10,2026-10-30
+FAST,new_heldout_entrant,0000815556,Fastenal,wikipedia_gics,Industrials,Trading Companies & Distributors,,,False,,2022-01-10,2026-10-30
+FB,new_heldout_entrant,,FB,unclassified,,,,,False,,2022-01-10,2022-06-08
+FBHS,new_heldout_entrant,,FBHS,unclassified,,,,,False,,2022-01-10,2022-11-08
+FCX,new_heldout_entrant,0000831259,Freeport-McMoRan,wikipedia_gics,Materials,Copper,,,False,,2022-01-10,2026-10-30
+FDS,new_heldout_entrant,0001013237,FactSet,wikipedia_gics,Financials,Financial Exchanges & Data,,,False,,2022-01-10,2026-10-30
+FDX,new_heldout_entrant,0001048911,FedEx,wikipedia_gics,Industrials,Air Freight & Logistics,,,False,,2022-01-10,2026-10-30
+FDXF,new_heldout_entrant,0002082247,FedEx Freight,wikipedia_gics,Industrials,Cargo Ground Transportation,,,False,,2026-06-01,2026-10-30
+FERG,new_heldout_entrant,0002011641,Ferguson Enterprises,wikipedia_gics,Industrials,Trading Companies & Distributors,,,False,,2026-08-05,2026-10-30
+FFIV,new_heldout_entrant,0001048695,"F5, Inc.",wikipedia_gics,Information Technology,Communications Equipment,,,False,,2022-01-10,2026-10-30
+FI,new_heldout_entrant,,FI,unclassified,,,,,False,,2023-06-07,2025-11-04
+FICO,new_heldout_entrant,0000814547,Fair Isaac,wikipedia_gics,Information Technology,Application Software,,,False,,2023-03-20,2026-10-30
+FIS,new_heldout_entrant,0001136893,Fidelity National Information Services,wikipedia_gics,Financials,Transaction & Payment Processing Services,,,False,,2022-01-10,2026-10-30
+FISV,new_heldout_entrant,0000798354,Fiserv,wikipedia_gics,Financials,Transaction & Payment Processing Services,,,False,,2022-01-10,2026-10-30
+FIX,new_heldout_entrant,0001035983,Comfort Systems USA,wikipedia_gics,Industrials,Construction & Engineering,,,False,,2025-12-22,2026-10-30
+FLEX,new_heldout_entrant,0000866374,Flex Ltd.,wikipedia_gics,Information Technology,Electronic Manufacturing Services,,,False,,2026-06-22,2026-10-30
+FLT,new_heldout_entrant,,FLT,unclassified,,,,,False,,2022-01-10,2024-03-18
+FMC,new_heldout_entrant,0000037785,FMC CORP,sec_sic_fallback,,,2800,,False,1994-02-14,2022-01-10,2024-12-23
+FOX,new_heldout_entrant,0001754301,Fox Corporation (Class B),wikipedia_gics,Communication Services,Broadcasting,,,False,,2022-01-10,2026-10-30
+FOXA,new_heldout_entrant,0001754301,Fox Corporation (Class A),wikipedia_gics,Communication Services,Broadcasting,,,False,,2022-01-10,2026-10-30
+FRT,new_heldout_entrant,0000034903,Federal Realty Investment Trust,wikipedia_gics,Real Estate,Retail REITs,,,False,,2022-01-10,2026-10-30
+FSLR,new_heldout_entrant,0001274494,First Solar,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-12-19,2026-10-30
+FTNT,new_heldout_entrant,0001262039,Fortinet,wikipedia_gics,Information Technology,Systems Software,,,False,,2022-01-10,2026-10-30
+FTV,new_heldout_entrant,0001659166,Fortive,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-01-10,2026-10-30
+GD,new_heldout_entrant,0000040533,General Dynamics,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2022-01-10,2026-10-30
+GDDY,new_heldout_entrant,0001609711,GoDaddy,wikipedia_gics,Information Technology,Internet Services & Infrastructure,,,False,,2024-06-24,2026-10-30
+GE,new_heldout_entrant,0000040545,GE Aerospace,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2022-01-10,2026-10-30
+GEHC,new_heldout_entrant,0001932393,GE HealthCare,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2023-01-04,2026-10-30
+GEN,new_heldout_entrant,0000849399,Gen Digital,wikipedia_gics,Information Technology,Systems Software,,,False,,2022-11-08,2026-10-30
+GEV,new_heldout_entrant,0001996810,GE Vernova,wikipedia_gics,Industrials,Heavy Electrical Equipment,,,False,,2024-04-02,2026-10-30
+GILD,new_heldout_entrant,0000882095,Gilead Sciences,wikipedia_gics,Health Care,Biotechnology,,,False,,2022-01-10,2026-10-30
+GL,new_heldout_entrant,0000320335,Globe Life,wikipedia_gics,Financials,Life & Health Insurance,,,False,,2022-01-10,2026-10-30
+GLW,new_heldout_entrant,0000024741,Corning Inc.,wikipedia_gics,Information Technology,Electronic Components,,,False,,2022-01-10,2026-10-30
+GM,new_heldout_entrant,0001467858,General Motors,wikipedia_gics,Consumer Discretionary,Automobile Manufacturers,,,False,,2022-01-10,2026-10-30
+GNRC,new_heldout_entrant,0001474735,Generac,wikipedia_gics,Industrials,Heavy Electrical Equipment,,,False,,2022-01-10,2026-10-30
+GOOG,new_heldout_entrant,0001652044,Alphabet Inc. (Class C),wikipedia_gics,Communication Services,Interactive Media & Services,,,False,,2022-01-10,2026-10-30
+GOOGL,new_heldout_entrant,0001652044,Alphabet Inc. (Class A),wikipedia_gics,Communication Services,Interactive Media & Services,,,False,,2022-01-10,2026-10-30
+GPC,new_heldout_entrant,0000040987,Genuine Parts Company,wikipedia_gics,Consumer Discretionary,Distributors,,,False,,2022-01-10,2026-10-30
+GPN,new_heldout_entrant,0001123360,Global Payments,wikipedia_gics,Financials,Transaction & Payment Processing Services,,,False,,2022-01-10,2026-10-30
+GPS,new_heldout_entrant,,GPS,unclassified,,,,,False,,2022-01-10,2022-01-10
+GRMN,new_heldout_entrant,0001121788,Garmin,wikipedia_gics,Consumer Discretionary,Consumer Electronics,,,False,,2022-01-10,2026-10-30
+GS,new_heldout_entrant,0000886982,Goldman Sachs,wikipedia_gics,Financials,Investment Banking & Brokerage,,,False,,2022-01-10,2026-10-30
+GWW,new_heldout_entrant,0000277135,W. W. Grainger,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-01-10,2026-10-30
+HAS,new_heldout_entrant,0000046080,Hasbro,wikipedia_gics,Consumer Discretionary,Leisure Products,,,False,,2022-01-10,2026-10-30
+HCA,new_heldout_entrant,0000860730,HCA Healthcare,wikipedia_gics,Health Care,Health Care Facilities,,,False,,2022-01-10,2026-10-30
+HD,new_heldout_entrant,0000354950,Home Depot (The),wikipedia_gics,Consumer Discretionary,Home Improvement Retail,,,False,,2022-01-10,2026-10-30
+HIG,new_heldout_entrant,0000874766,Hartford (The),wikipedia_gics,Financials,Property & Casualty Insurance,,,False,,2022-01-10,2026-10-30
+HII,new_heldout_entrant,0001501585,Huntington Ingalls Industries,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2022-01-10,2026-10-30
+HLT,new_heldout_entrant,0001585689,Hilton Worldwide,wikipedia_gics,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,False,,2022-01-10,2026-10-30
+HOLX,new_heldout_entrant,,HOLX,unclassified,,,,,False,,2022-01-10,2026-03-23
+HON,new_heldout_entrant,0000773840,Honeywell Technologies,wikipedia_gics,Industrials,Industrial Conglomerates,,,False,,2022-01-10,2026-10-30
+HONA,new_heldout_entrant,0002089271,Honeywell Aerospace,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2026-06-29,2026-10-30
+HOOD,new_heldout_entrant,0001783879,Robinhood Markets,wikipedia_gics,Financials,Investment Banking & Brokerage,,,False,,2025-09-22,2026-10-30
+HPE,new_heldout_entrant,0001645590,Hewlett Packard Enterprise,wikipedia_gics,Information Technology,"Technology Hardware, Storage & Peripherals",,,False,,2022-01-10,2026-10-30
+HPQ,new_heldout_entrant,0000047217,HP Inc.,wikipedia_gics,Information Technology,"Technology Hardware, Storage & Peripherals",,,False,,2022-01-10,2026-10-30
+HSIC,new_heldout_entrant,0001000228,Henry Schein,wikipedia_gics,Health Care,Health Care Distributors,,,False,,2022-01-10,2026-10-30
+HST,new_heldout_entrant,0001070750,Host Hotels & Resorts,wikipedia_gics,Real Estate,Hotel & Resort REITs,,,False,,2022-01-10,2026-10-30
+HUBB,new_heldout_entrant,0000048898,Hubbell Incorporated,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2023-10-18,2026-10-30
+HUM,new_heldout_entrant,0000049071,Humana,wikipedia_gics,Health Care,Managed Health Care,,,False,,2022-01-10,2026-10-30
+HWM,new_heldout_entrant,0000004281,Howmet Aerospace,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2022-01-10,2026-10-30
+IBKR,new_heldout_entrant,0001381197,Interactive Brokers,wikipedia_gics,Financials,Investment Banking & Brokerage,,,False,,2025-08-28,2026-10-30
+IBM,new_heldout_entrant,0000051143,IBM,wikipedia_gics,Information Technology,IT Consulting & Other Services,,,False,,2022-01-10,2026-10-30
+ICE,new_heldout_entrant,0001571949,Intercontinental Exchange,wikipedia_gics,Financials,Financial Exchanges & Data,,,False,,2022-01-10,2026-10-30
+IDXX,new_heldout_entrant,0000874716,Idexx Laboratories,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+IEX,new_heldout_entrant,0000832101,IDEX Corporation,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-01-10,2026-10-30
+IFF,new_heldout_entrant,0000051253,International Flavors & Fragrances,wikipedia_gics,Materials,Specialty Chemicals,,,False,,2022-01-10,2026-10-30
+ILMN,new_heldout_entrant,0001110803,"Illumina, Inc.",wikipedia_gics,Health Care,Life Sciences Tools & Services,,,False,,2022-01-10,2026-10-30
+INCY,new_heldout_entrant,0000879169,Incyte,wikipedia_gics,Health Care,Biotechnology,,,False,,2022-01-10,2026-10-30
+INFO,new_heldout_entrant,,INFO,unclassified,,,,,False,,2022-01-10,2022-02-17
+INTC,new_heldout_entrant,0000050863,Intel,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-01-10,2026-10-30
+INTU,new_heldout_entrant,0000896878,Intuit,wikipedia_gics,Information Technology,Application Software,,,False,,2022-01-10,2026-10-30
+INVH,new_heldout_entrant,0001687229,Invitation Homes,wikipedia_gics,Real Estate,Single-Family Residential REITs,,,False,,2022-09-19,2026-10-30
+IP,new_heldout_entrant,0000051434,International Paper,wikipedia_gics,Materials,Paper & Plastic Packaging Products & Materials,,,False,,2022-01-10,2026-10-30
+IPG,new_heldout_entrant,,IPG,unclassified,,,,,False,,2022-01-10,2025-11-11
+IPGP,new_heldout_entrant,0001111928,IPG PHOTONICS CORP,sec_sic_fallback,,,3674,,False,2000-12-08,2022-01-10,2022-06-09
+IQV,new_heldout_entrant,0001478242,IQVIA,wikipedia_gics,Health Care,Life Sciences Tools & Services,,,False,,2022-01-10,2026-10-30
+IR,new_heldout_entrant,0001699150,Ingersoll Rand,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-01-10,2026-10-30
+IRM,new_heldout_entrant,0001020569,Iron Mountain,wikipedia_gics,Real Estate,Other Specialized REITs,,,False,,2022-01-10,2026-10-30
+ISRG,new_heldout_entrant,0001035267,Intuitive Surgical,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+IT,new_heldout_entrant,0000749251,Gartner,wikipedia_gics,Information Technology,IT Consulting & Other Services,,,False,,2022-01-10,2026-10-30
+ITW,new_heldout_entrant,0000049826,Illinois Tool Works,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-01-10,2026-10-30
+IVZ,new_heldout_entrant,0000914208,Invesco,wikipedia_gics,Financials,Asset Management & Custody Banks,,,False,,2022-01-10,2026-10-30
+J,new_heldout_entrant,0000052988,Jacobs Solutions,wikipedia_gics,Industrials,Construction & Engineering,,,False,,2022-01-10,2026-10-30
+JBHT,new_heldout_entrant,0000728535,J.B. Hunt,wikipedia_gics,Industrials,Cargo Ground Transportation,,,False,,2022-01-10,2026-10-30
+JBL,new_heldout_entrant,0000898293,Jabil,wikipedia_gics,Information Technology,Electronic Manufacturing Services,,,False,,2023-12-18,2026-10-30
+JCI,new_heldout_entrant,0000833444,Johnson Controls,wikipedia_gics,Industrials,Building Products,,,False,,2022-01-10,2026-10-30
+JKHY,new_heldout_entrant,0000779152,Jack Henry & Associates,wikipedia_gics,Financials,Transaction & Payment Processing Services,,,False,,2022-01-10,2026-10-30
+JNJ,new_heldout_entrant,0000200406,Johnson & Johnson,wikipedia_gics,Health Care,Pharmaceuticals,,,False,,2022-01-10,2026-10-30
+JNPR,new_heldout_entrant,,JNPR,unclassified,,,,,False,,2022-01-10,2025-05-19
+KEYS,new_heldout_entrant,0001601046,Keysight Technologies,wikipedia_gics,Information Technology,Electronic Equipment & Instruments,,,False,,2022-01-10,2026-10-30
+KIM,new_heldout_entrant,0000879101,Kimco Realty,wikipedia_gics,Real Estate,Retail REITs,,,False,,2022-01-10,2026-10-30
+KKR,new_heldout_entrant,0001404912,KKR & Co.,wikipedia_gics,Financials,Asset Management & Custody Banks,,,False,,2024-06-24,2026-10-30
+KLAC,new_heldout_entrant,0000319201,KLA Corporation,wikipedia_gics,Information Technology,Semiconductor Materials & Equipment,,,False,,2022-01-10,2026-10-30
+KMX,new_heldout_entrant,0001170010,CARMAX INC,sec_sic_fallback,,,5500,,False,2002-03-29,2022-01-10,2025-10-30
+KVUE,new_heldout_entrant,,KVUE,unclassified,,,,,False,,2023-08-25,2026-10-06
+L,new_heldout_entrant,0000060086,Loews Corporation,wikipedia_gics,Financials,Multi-line Insurance,,,False,,2022-01-10,2026-10-30
+LDOS,new_heldout_entrant,0001336920,Leidos,wikipedia_gics,Industrials,Diversified Support Services,,,False,,2022-01-10,2026-10-30
+LEN,new_heldout_entrant,0000920760,Lennar,wikipedia_gics,Consumer Discretionary,Homebuilding,,,False,,2022-01-10,2026-10-30
+LH,new_heldout_entrant,0000920148,Labcorp,wikipedia_gics,Health Care,Health Care Services,,,False,,2022-01-10,2026-10-30
+LHX,new_heldout_entrant,0000202058,L3Harris,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2022-01-10,2026-10-30
+LII,new_heldout_entrant,0001069202,Lennox International,wikipedia_gics,Industrials,Building Products,,,False,,2024-12-23,2026-10-30
+LIN,new_heldout_entrant,0001707925,Linde plc,wikipedia_gics,Materials,Industrial Gases,,,False,,2022-01-10,2026-10-30
+LITE,new_heldout_entrant,0001633978,Lumentum,wikipedia_gics,Information Technology,Communications Equipment,,,False,,2026-03-23,2026-10-30
+LKQ,new_heldout_entrant,0001065696,LKQ CORP,sec_sic_fallback,,,5010,,False,2003-07-28,2022-01-10,2025-12-11
+LLY,new_heldout_entrant,0000059478,Lilly (Eli),wikipedia_gics,Health Care,Pharmaceuticals,,,False,,2022-01-10,2026-10-30
+LMT,new_heldout_entrant,0000936468,Lockheed Martin,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2022-01-10,2026-10-30
+LNC,new_heldout_entrant,0000059558,LINCOLN NATIONAL CORP,sec_sic_fallback,,,6311,,False,1994-02-09,2022-01-10,2023-08-30
+LOW,new_heldout_entrant,0000060667,Lowe's,wikipedia_gics,Consumer Discretionary,Home Improvement Retail,,,False,,2022-01-10,2026-10-30
+LRCX,new_heldout_entrant,0000707549,Lam Research,wikipedia_gics,Information Technology,Semiconductor Materials & Equipment,,,False,,2022-01-10,2026-10-30
+LULU,new_heldout_entrant,0001397187,Lululemon Athletica,wikipedia_gics,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,,False,,2023-10-18,2026-10-30
+LUMN,new_heldout_entrant,0000018926,"Lumen Technologies, Inc.",sec_sic_fallback,,,4813,,False,1994-01-06,2022-01-10,2023-03-15
+LUV,new_heldout_entrant,0000092380,Southwest Airlines,wikipedia_gics,Industrials,Passenger Airlines,,,False,,2022-01-10,2026-10-30
+LVS,new_heldout_entrant,0001300514,Las Vegas Sands,wikipedia_gics,Consumer Discretionary,Casinos & Gaming,,,False,,2022-01-10,2026-10-30
+LYB,new_heldout_entrant,0001489393,LyondellBasell,wikipedia_gics,Materials,Specialty Chemicals,,,False,,2022-01-10,2026-10-30
+LYV,new_heldout_entrant,0001335258,Live Nation Entertainment,wikipedia_gics,Communication Services,Movies & Entertainment,,,False,,2022-01-10,2026-10-30
+MA,new_heldout_entrant,0001141391,Mastercard,wikipedia_gics,Financials,Transaction & Payment Processing Services,,,False,,2022-01-10,2026-10-30
+MAA,new_heldout_entrant,0000912595,Mid-America Apartment Communities,wikipedia_gics,Real Estate,Multi-Family Residential REITs,,,False,,2022-01-10,2026-10-30
+MAR,new_heldout_entrant,0001048286,Marriott International,wikipedia_gics,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,False,,2022-01-10,2026-10-30
+MAS,new_heldout_entrant,0000062996,Masco,wikipedia_gics,Industrials,Building Products,,,False,,2022-01-10,2026-10-30
+MCD,new_heldout_entrant,0000063908,McDonald's,wikipedia_gics,Consumer Discretionary,Restaurants,,,False,,2022-01-10,2026-10-30
+MCHP,new_heldout_entrant,0000827054,Microchip Technology,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-01-10,2026-10-30
+MCK,new_heldout_entrant,0000927653,McKesson,wikipedia_gics,Health Care,Health Care Distributors,,,False,,2022-01-10,2026-10-30
+MCO,new_heldout_entrant,0001059556,Moody's Corporation,wikipedia_gics,Financials,Financial Exchanges & Data,,,False,,2022-01-10,2026-10-30
+MDT,new_heldout_entrant,0001613103,Medtronic,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+MET,new_heldout_entrant,0001099219,MetLife,wikipedia_gics,Financials,Life & Health Insurance,,,False,,2022-01-10,2026-10-30
+META,new_heldout_entrant,0001326801,Meta Platforms,wikipedia_gics,Communication Services,Interactive Media & Services,,,False,,2022-06-09,2026-10-30
+MGM,new_heldout_entrant,0000789570,MGM Resorts,wikipedia_gics,Consumer Discretionary,Casinos & Gaming,,,False,,2022-01-10,2026-10-30
+MHK,new_heldout_entrant,0000851968,MOHAWK INDUSTRIES INC,sec_sic_fallback,,,2273,,False,1995-02-08,2022-01-10,2025-12-11
+MKTX,new_heldout_entrant,0001278021,MARKETAXESS HOLDINGS INC,sec_sic_fallback,,,6211,,False,2004-02-11,2022-01-10,2025-08-28
+MLM,new_heldout_entrant,0000916076,Martin Marietta Materials,wikipedia_gics,Materials,Construction Materials,,,False,,2022-01-10,2026-10-30
+MMC,new_heldout_entrant,,MMC,unclassified,,,,,False,,2022-01-10,2025-12-22
+MMM,new_heldout_entrant,0000066740,3M,wikipedia_gics,Industrials,Industrial Conglomerates,,,False,,2022-01-10,2026-10-30
+MOH,new_heldout_entrant,0001179929,"MOLINA HEALTHCARE, INC.",sec_sic_fallback,,,6324,,False,2002-12-30,2022-03-02,2026-02-09
+MOS,new_heldout_entrant,0001285785,Mosaic Company (The),wikipedia_gics,Materials,Fertilizers & Agricultural Chemicals,,,False,,2022-01-10,2026-10-30
+MPWR,new_heldout_entrant,0001280452,Monolithic Power Systems,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-01-10,2026-10-30
+MRK,new_heldout_entrant,0000310158,Merck & Co.,wikipedia_gics,Health Care,Pharmaceuticals,,,False,,2022-01-10,2026-10-30
+MRNA,new_heldout_entrant,0001682852,Moderna,wikipedia_gics,Health Care,Biotechnology,,,False,,2022-01-10,2026-10-30
+MRSH,new_heldout_entrant,0000062709,Marsh McLennan,wikipedia_gics,Financials,Insurance Brokers,,,False,,2026-01-14,2026-10-30
+MRVL,new_heldout_entrant,0001835632,Marvell Technology,wikipedia_gics,Information Technology,Semiconductors,,,False,,2026-06-22,2026-10-30
+MS,new_heldout_entrant,0000895421,Morgan Stanley,wikipedia_gics,Financials,Investment Banking & Brokerage,,,False,,2022-01-10,2026-10-30
+MSCI,new_heldout_entrant,0001408198,MSCI,wikipedia_gics,Financials,Financial Exchanges & Data,,,False,,2022-01-10,2026-10-30
+MSFT,new_heldout_entrant,0000789019,Microsoft,wikipedia_gics,Information Technology,Systems Software,,,False,,2022-01-10,2026-10-30
+MSI,new_heldout_entrant,0000068505,Motorola Solutions,wikipedia_gics,Information Technology,Communications Equipment,,,False,,2022-01-10,2026-10-30
+MTCH,new_heldout_entrant,0000891103,"Match Group, Inc.",sec_sic_fallback,,,7370,,False,1995-09-19,2022-01-10,2026-02-09
+MTD,new_heldout_entrant,0001037646,Mettler Toledo,wikipedia_gics,Health Care,Life Sciences Tools & Services,,,False,,2022-01-10,2026-10-30
+MU,new_heldout_entrant,0000723125,Micron Technology,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-01-10,2026-10-30
+NCLH,new_heldout_entrant,0001513761,Norwegian Cruise Line Holdings,wikipedia_gics,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,False,,2022-01-10,2026-10-30
+NDAQ,new_heldout_entrant,0001120193,"Nasdaq, Inc.",wikipedia_gics,Financials,Financial Exchanges & Data,,,False,,2022-01-10,2026-10-30
+NDSN,new_heldout_entrant,0000072331,Nordson Corporation,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-02-15,2026-10-30
+NEM,new_heldout_entrant,0001164727,Newmont,wikipedia_gics,Materials,Gold,,,False,,2022-01-10,2026-10-30
+NFLX,new_heldout_entrant,0001065280,Netflix,wikipedia_gics,Communication Services,Movies & Entertainment,,,False,,2022-01-10,2026-10-30
+NKE,new_heldout_entrant,0000320187,"Nike, Inc.",wikipedia_gics,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,,False,,2022-01-10,2026-10-30
+NLOK,new_heldout_entrant,,NLOK,unclassified,,,,,False,,2022-01-10,2022-11-01
+NLSN,new_heldout_entrant,,NLSN,unclassified,,,,,False,,2022-01-10,2022-10-03
+NOC,new_heldout_entrant,0001133421,Northrop Grumman,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2022-01-10,2026-10-30
+NOW,new_heldout_entrant,0001373715,ServiceNow,wikipedia_gics,Information Technology,Systems Software,,,False,,2022-01-10,2026-10-30
+NSC,new_heldout_entrant,0000702165,Norfolk Southern,wikipedia_gics,Industrials,Rail Transportation,,,False,,2022-01-10,2026-10-30
+NTAP,new_heldout_entrant,0001002047,NetApp,wikipedia_gics,Information Technology,"Technology Hardware, Storage & Peripherals",,,False,,2022-01-10,2026-10-30
+NTRS,new_heldout_entrant,0000073124,Northern Trust,wikipedia_gics,Financials,Asset Management & Custody Banks,,,False,,2022-01-10,2026-10-30
+NUE,new_heldout_entrant,0000073309,Nucor,wikipedia_gics,Materials,Steel,,,False,,2022-01-10,2026-10-30
+NVDA,new_heldout_entrant,0001045810,Nvidia,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-01-10,2026-10-30
+NVR,new_heldout_entrant,0000906163,"NVR, Inc.",wikipedia_gics,Consumer Discretionary,Homebuilding,,,False,,2022-01-10,2026-10-30
+NWL,new_heldout_entrant,0000814453,NEWELL BRANDS INC.,sec_sic_fallback,,,3089,,False,1995-02-10,2022-01-10,2023-08-30
+NWS,new_heldout_entrant,0001564708,News Corp (Class B),wikipedia_gics,Communication Services,Publishing,,,False,,2022-01-10,2026-10-30
+NWSA,new_heldout_entrant,0001564708,News Corp (Class A),wikipedia_gics,Communication Services,Publishing,,,False,,2022-01-10,2026-10-30
+NXPI,new_heldout_entrant,0001413447,NXP Semiconductors,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-01-10,2026-10-30
+O,new_heldout_entrant,0000726728,Realty Income,wikipedia_gics,Real Estate,Retail REITs,,,False,,2022-01-10,2026-10-30
+ODFL,new_heldout_entrant,0000878927,Old Dominion,wikipedia_gics,Industrials,Cargo Ground Transportation,,,False,,2022-01-10,2026-10-30
+OGN,new_heldout_entrant,0001821825,Organon & Co.,sec_sic_fallback,,,2834,,False,2020-11-02,2022-01-10,2023-10-02
+OKTA,new_heldout_entrant,0001660134,"Okta, Inc.",wikipedia_gics,Information Technology,Application Software,,,False,,2026-10-30,2026-10-30
+OMC,new_heldout_entrant,0000029989,Omnicom Group,wikipedia_gics,Communication Services,Advertising,,,False,,2022-01-10,2026-10-30
+ON,new_heldout_entrant,0001097864,ON Semiconductor,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-06-21,2026-10-30
+ORCL,new_heldout_entrant,0001341439,Oracle Corporation,wikipedia_gics,Information Technology,Application Software,,,False,,2022-01-10,2026-10-30
+ORLY,new_heldout_entrant,0000898173,O'Reilly Automotive,wikipedia_gics,Consumer Discretionary,Automotive Retail,,,False,,2022-01-10,2026-10-30
+OTIS,new_heldout_entrant,0001781335,Otis Worldwide,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-01-10,2026-10-30
+P,new_heldout_entrant,0001474432,Everpure,wikipedia_gics,Information Technology,"Technology Hardware, Storage & Peripherals",,,False,,2026-09-21,2026-10-30
+PANW,new_heldout_entrant,0001327567,Palo Alto Networks,wikipedia_gics,Information Technology,Systems Software,,,False,,2023-06-20,2026-10-30
+PARA,new_heldout_entrant,0001826011,"Parabolic Technologies, Inc.",sec_sic_fallback,,,7372,,False,2020-10-23,2022-02-17,2025-07-23
+PAYC,new_heldout_entrant,0001590955,"Paycom Software, Inc.",sec_sic_fallback,,,7372,,False,2013-12-09,2022-01-10,2026-02-09
+PAYX,new_heldout_entrant,0000723531,Paychex,wikipedia_gics,Industrials,Human Resource & Employment Services,,,False,,2022-01-10,2026-10-30
+PBCT,new_heldout_entrant,,PBCT,unclassified,,,,,False,,2022-01-10,2022-03-02
+PCAR,new_heldout_entrant,0000075362,Paccar,wikipedia_gics,Industrials,Construction Machinery & Heavy Transportation Equipment,,,False,,2022-01-10,2026-10-30
+PEAK,new_heldout_entrant,,PEAK,unclassified,,,,,False,,2022-01-10,2024-02-01
+PENN,new_heldout_entrant,0000921738,"PENN Entertainment, Inc.",sec_sic_fallback,,,7011,,False,1996-03-15,2022-01-10,2022-06-28
+PFE,new_heldout_entrant,0000078003,Pfizer,wikipedia_gics,Health Care,Pharmaceuticals,,,False,,2022-01-10,2026-10-30
+PFG,new_heldout_entrant,0001126328,Principal Financial Group,wikipedia_gics,Financials,Life & Health Insurance,,,False,,2022-01-10,2026-10-30
+PGR,new_heldout_entrant,0000080661,Progressive Corporation,wikipedia_gics,Financials,Property & Casualty Insurance,,,False,,2022-01-10,2026-10-30
+PH,new_heldout_entrant,0000076334,Parker Hannifin,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-01-10,2026-10-30
+PHM,new_heldout_entrant,0000822416,PulteGroup,wikipedia_gics,Consumer Discretionary,Homebuilding,,,False,,2022-01-10,2026-10-30
+PKG,new_heldout_entrant,0000075677,Packaging Corporation of America,wikipedia_gics,Materials,Paper & Plastic Packaging Products & Materials,,,False,,2022-01-10,2026-10-30
+PKI,new_heldout_entrant,,PKI,unclassified,,,,,False,,2022-01-10,2023-05-04
+PLD,new_heldout_entrant,0001045609,Prologis,wikipedia_gics,Real Estate,Industrial REITs,,,False,,2022-01-10,2026-10-30
+PLTR,new_heldout_entrant,0001321655,Palantir Technologies,wikipedia_gics,Information Technology,Application Software,,,False,,2024-09-23,2026-10-30
+PNR,new_heldout_entrant,0000077360,Pentair,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-01-10,2026-10-30
+PODD,new_heldout_entrant,0001145197,Insulet Corporation,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2023-03-15,2026-10-30
+POOL,new_heldout_entrant,0000945841,POOL CORP,sec_sic_fallback,,,5090,,False,1996-05-08,2022-01-10,2026-06-02
+PPG,new_heldout_entrant,0000079879,PPG Industries,wikipedia_gics,Materials,Specialty Chemicals,,,False,,2022-01-10,2026-10-30
+PRU,new_heldout_entrant,0001137774,Prudential Financial,wikipedia_gics,Financials,Life & Health Insurance,,,False,,2022-01-10,2026-10-30
+PSA,new_heldout_entrant,0001393311,Public Storage,wikipedia_gics,Real Estate,Self-Storage REITs,,,False,,2022-01-10,2026-10-30
+PSKY,new_heldout_entrant,,PSKY,unclassified,,,,,False,,2025-08-08,2026-10-30
+PTC,new_heldout_entrant,0000857005,PTC Inc.,wikipedia_gics,Information Technology,Application Software,,,False,,2022-01-10,2026-10-30
+PVH,new_heldout_entrant,0000078239,PVH CORP. /DE/,sec_sic_fallback,,,2320,,False,1994-02-14,2022-01-10,2022-06-28
+PWR,new_heldout_entrant,0001050915,Quanta Services,wikipedia_gics,Industrials,Construction & Engineering,,,False,,2022-01-10,2026-10-30
+PYPL,new_heldout_entrant,0001633917,PayPal,wikipedia_gics,Financials,Transaction & Payment Processing Services,,,False,,2022-01-10,2026-10-30
+Q,new_heldout_entrant,0002058873,Qnity Electronics,wikipedia_gics,Information Technology,Semiconductor Materials & Equipment,,,False,,2025-11-03,2026-10-30
+QCOM,new_heldout_entrant,0000804328,Qualcomm,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-01-10,2026-10-30
+QRVO,new_heldout_entrant,,QRVO,unclassified,,,,,False,,2022-01-10,2024-11-26
+RCL,new_heldout_entrant,0000884887,Royal Caribbean Group,wikipedia_gics,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,False,,2022-01-10,2026-10-30
+RDDT,new_heldout_entrant,0001713445,Reddit,wikipedia_gics,Communication Services,Interactive Media & Services,,,False,,2026-08-18,2026-10-30
+RE,new_heldout_entrant,,RE,unclassified,,,,,False,,2022-01-10,2023-06-20
+REG,new_heldout_entrant,0000910606,Regency Centers,wikipedia_gics,Real Estate,Retail REITs,,,False,,2022-01-10,2026-10-30
+REGN,new_heldout_entrant,0000872589,Regeneron Pharmaceuticals,wikipedia_gics,Health Care,Biotechnology,,,False,,2022-01-10,2026-10-30
+RHI,new_heldout_entrant,0000315213,ROBERT HALF INC.,sec_sic_fallback,,,7363,,False,1994-01-31,2022-01-10,2024-05-08
+RJF,new_heldout_entrant,0000720005,Raymond James Financial,wikipedia_gics,Financials,Investment Banking & Brokerage,,,False,,2022-01-10,2026-10-30
+RL,new_heldout_entrant,0001037038,Ralph Lauren Corporation,wikipedia_gics,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,,False,,2022-01-10,2026-10-30
+RMD,new_heldout_entrant,0000943819,ResMed,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+ROK,new_heldout_entrant,0001024478,Rockwell Automation,wikipedia_gics,Industrials,Electrical Components & Equipment,,,False,,2022-01-10,2026-10-30
+ROL,new_heldout_entrant,0000084839,"Rollins, Inc.",wikipedia_gics,Industrials,Environmental & Facilities Services,,,False,,2022-01-10,2026-10-30
+ROP,new_heldout_entrant,0000882835,Roper Technologies,wikipedia_gics,Information Technology,Electronic Equipment & Instruments,,,False,,2022-01-10,2026-10-30
+ROST,new_heldout_entrant,0000745732,Ross Stores,wikipedia_gics,Consumer Discretionary,Apparel Retail,,,False,,2022-01-10,2026-10-30
+RSG,new_heldout_entrant,0001060391,Republic Services,wikipedia_gics,Industrials,Environmental & Facilities Services,,,False,,2022-01-10,2026-10-30
+RTX,new_heldout_entrant,0000101829,RTX Corporation,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2022-01-10,2026-10-30
+RVTY,new_heldout_entrant,0000031791,Revvity,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2023-05-16,2026-10-30
+SATS,new_heldout_entrant,0001920406,"Strive, Inc.",sec_sic_fallback,,,6199,,False,2022-05-02,2026-03-23,2026-06-22
+SBAC,new_heldout_entrant,0001034054,SBA Communications,wikipedia_gics,Real Estate,Telecom Tower REITs,,,False,,2022-01-10,2026-10-30
+SBUX,new_heldout_entrant,0000829224,Starbucks,wikipedia_gics,Consumer Discretionary,Restaurants,,,False,,2022-01-10,2026-10-30
+SCHW,new_heldout_entrant,0000316709,Charles Schwab Corporation,wikipedia_gics,Financials,Investment Banking & Brokerage,,,False,,2022-01-10,2026-10-30
+SEDG,new_heldout_entrant,0001419612,"SOLAREDGE TECHNOLOGIES, INC.",sec_sic_fallback,,,3674,,False,2007-11-21,2022-01-10,2023-10-18
+SEE,new_heldout_entrant,,SEE,unclassified,,,,,False,,2022-01-10,2023-10-18
+SHW,new_heldout_entrant,0000089800,Sherwin-Williams,wikipedia_gics,Materials,Specialty Chemicals,,,False,,2022-01-10,2026-10-30
+SMCI,new_heldout_entrant,0001375365,Supermicro,wikipedia_gics,Information Technology,"Technology Hardware, Storage & Peripherals",,,False,,2024-03-18,2026-10-30
+SNA,new_heldout_entrant,0000091440,Snap-on,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-01-10,2026-10-30
+SNDK,new_heldout_entrant,0002023554,Sandisk,wikipedia_gics,Information Technology,"Technology Hardware, Storage & Peripherals",,,False,,2025-11-28,2026-10-30
+SNPS,new_heldout_entrant,0000883241,Synopsys,wikipedia_gics,Information Technology,Application Software,,,False,,2022-01-10,2026-10-30
+SOLS,new_heldout_entrant,0002064953,Solstice Advanced Materials Inc.,sec_sic_fallback,,,2800,,False,2025-05-01,2025-10-30,2025-12-11
+SOLV,new_heldout_entrant,0001964738,Solventum,wikipedia_gics,Health Care,Health Care Technology,,,False,,2024-04-01,2026-10-30
+SPG,new_heldout_entrant,0001063761,Simon Property Group,wikipedia_gics,Real Estate,Retail REITs,,,False,,2022-01-10,2026-10-30
+SPGI,new_heldout_entrant,0000064040,S&P Global,wikipedia_gics,Financials,Financial Exchanges & Data,,,False,,2022-01-10,2026-10-30
+STE,new_heldout_entrant,0001757898,Steris,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+STLD,new_heldout_entrant,0001022671,Steel Dynamics,wikipedia_gics,Materials,Steel,,,False,,2022-12-22,2026-10-30
+STT,new_heldout_entrant,0000093751,State Street Corporation,wikipedia_gics,Financials,Asset Management & Custody Banks,,,False,,2022-01-10,2026-10-30
+STX,new_heldout_entrant,0001137789,Seagate Technology,wikipedia_gics,Information Technology,"Technology Hardware, Storage & Peripherals",,,False,,2022-01-10,2026-10-30
+SW,new_heldout_entrant,0002005951,Smurfit Westrock,wikipedia_gics,Materials,Paper & Plastic Packaging Products & Materials,,,False,,2024-07-08,2026-10-30
+SWK,new_heldout_entrant,0000093556,Stanley Black & Decker,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-01-10,2026-10-30
+SWKS,new_heldout_entrant,0000004127,Skyworks Solutions,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-01-10,2026-10-30
+SYF,new_heldout_entrant,0001601712,Synchrony Financial,wikipedia_gics,Financials,Consumer Finance,,,False,,2022-01-10,2026-10-30
+SYK,new_heldout_entrant,0000310764,Stryker Corporation,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+T,new_heldout_entrant,0000732717,AT&T,wikipedia_gics,Communication Services,Integrated Telecommunication Services,,,False,,2022-01-10,2026-10-30
+TDG,new_heldout_entrant,0001260221,TransDigm Group,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2022-01-10,2026-10-30
+TDY,new_heldout_entrant,0001094285,Teledyne Technologies,wikipedia_gics,Information Technology,Electronic Equipment & Instruments,,,False,,2022-01-10,2026-10-30
+TECH,new_heldout_entrant,,TECH,unclassified,,,,,False,,2022-01-10,2026-10-30
+TEL,new_heldout_entrant,0001385157,TE Connectivity,wikipedia_gics,Information Technology,Electronic Manufacturing Services,,,False,,2022-01-10,2026-10-30
+TER,new_heldout_entrant,0000097210,Teradyne,wikipedia_gics,Information Technology,Semiconductor Materials & Equipment,,,False,,2022-01-10,2026-10-30
+TFX,new_heldout_entrant,0000096943,TELEFLEX INC,sec_sic_fallback,,,3841,,False,1994-01-05,2022-01-10,2024-12-23
+TJX,new_heldout_entrant,0000109198,TJX Companies,wikipedia_gics,Consumer Discretionary,Apparel Retail,,,False,,2022-01-10,2026-10-30
+TKO,new_heldout_entrant,0001973266,TKO Group Holdings,wikipedia_gics,Communication Services,Movies & Entertainment,,,False,,2025-03-24,2026-10-30
+TMO,new_heldout_entrant,0000097745,Thermo Fisher Scientific,wikipedia_gics,Health Care,Life Sciences Tools & Services,,,False,,2022-01-10,2026-10-30
+TMUS,new_heldout_entrant,0001283699,T-Mobile US,wikipedia_gics,Communication Services,Wireless Telecommunication Services,,,False,,2022-01-10,2026-10-30
+TPL,new_heldout_entrant,0001811074,Texas Pacific Land Corporation,wikipedia_gics,Energy,Oil & Gas Exploration & Production,,Energy,False,,2024-11-26,2026-10-30
+TPR,new_heldout_entrant,0001116132,"Tapestry, Inc.",wikipedia_gics,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,,False,,2022-01-10,2026-10-30
+TRGP,new_heldout_entrant,0001389170,Targa Resources,wikipedia_gics,Energy,Oil & Gas Storage & Transportation,,Energy,False,,2022-10-12,2026-10-30
+TRMB,new_heldout_entrant,0000864749,Trimble Inc.,wikipedia_gics,Information Technology,Application Software,,,False,,2022-01-10,2026-10-30
+TROW,new_heldout_entrant,0001113169,T. Rowe Price,wikipedia_gics,Financials,Asset Management & Custody Banks,,,False,,2022-01-10,2026-10-30
+TRV,new_heldout_entrant,0000086312,Travelers Companies (The),wikipedia_gics,Financials,Property & Casualty Insurance,,,False,,2022-01-10,2026-10-30
+TSCO,new_heldout_entrant,0000916365,Tractor Supply,wikipedia_gics,Consumer Discretionary,Other Specialty Retail,,,False,,2022-01-10,2026-10-30
+TSLA,new_heldout_entrant,0001318605,"Tesla, Inc.",wikipedia_gics,Consumer Discretionary,Automobile Manufacturers,,,False,,2022-01-10,2026-10-30
+TT,new_heldout_entrant,0001466258,Trane Technologies,wikipedia_gics,Industrials,Building Products,,,False,,2022-01-10,2026-10-30
+TTD,new_heldout_entrant,0001671933,"Trade Desk, Inc.",sec_sic_fallback,,,7370,,False,2016-04-22,2025-07-18,2026-08-18
+TTWO,new_heldout_entrant,0000946581,Take-Two Interactive,wikipedia_gics,Communication Services,Interactive Home Entertainment,,,False,,2022-01-10,2026-10-30
+TWLO,new_heldout_entrant,0001447669,Twilio,wikipedia_gics,Information Technology,Systems Software,,,False,,2026-10-06,2026-10-30
+TWTR,new_heldout_entrant,,TWTR,unclassified,,,,,False,,2022-01-10,2022-10-12
+TXN,new_heldout_entrant,0000097476,Texas Instruments,wikipedia_gics,Information Technology,Semiconductors,,,False,,2022-01-10,2026-10-30
+TXT,new_heldout_entrant,0000217346,Textron,wikipedia_gics,Industrials,Aerospace & Defense,,,False,,2022-01-10,2026-10-30
+TYL,new_heldout_entrant,0000860731,Tyler Technologies,wikipedia_gics,Information Technology,Application Software,,,False,,2022-01-10,2026-10-30
+UA,new_heldout_entrant,0001336917,"Under Armour, Inc.",sec_sic_fallback,,,2300,,False,2005-08-26,2022-01-10,2022-06-09
+UAA,new_heldout_entrant,0001336917,"Under Armour, Inc.",sec_sic_fallback,,,2300,,False,2005-08-26,2022-01-10,2022-06-09
+UAL,new_heldout_entrant,0000100517,United Airlines Holdings,wikipedia_gics,Industrials,Passenger Airlines,,,False,,2022-01-10,2026-10-30
+UBER,new_heldout_entrant,0001543151,Uber,wikipedia_gics,Industrials,Passenger Ground Transportation,,,False,,2023-12-18,2026-10-30
+UDR,new_heldout_entrant,0000074208,"UDR, Inc.",wikipedia_gics,Real Estate,Multi-Family Residential REITs,,,False,,2022-01-10,2026-10-30
+UHS,new_heldout_entrant,0000352915,Universal Health Services,wikipedia_gics,Health Care,Health Care Facilities,,,False,,2022-01-10,2026-10-30
+ULTA,new_heldout_entrant,0001403568,Ulta Beauty,wikipedia_gics,Consumer Discretionary,Other Specialty Retail,,,False,,2022-01-10,2026-10-30
+UNH,new_heldout_entrant,0000731766,UnitedHealth Group,wikipedia_gics,Health Care,Managed Health Care,,,False,,2022-01-10,2026-10-30
+UNP,new_heldout_entrant,0000100885,Union Pacific Corporation,wikipedia_gics,Industrials,Rail Transportation,,,False,,2022-01-10,2026-10-30
+UPS,new_heldout_entrant,0001090727,United Parcel Service,wikipedia_gics,Industrials,Air Freight & Logistics,,,False,,2022-01-10,2026-10-30
+URI,new_heldout_entrant,0001067701,United Rentals,wikipedia_gics,Industrials,Trading Companies & Distributors,,,False,,2022-01-10,2026-10-30
+V,new_heldout_entrant,0001403161,Visa Inc.,wikipedia_gics,Financials,Transaction & Payment Processing Services,,,False,,2022-01-10,2026-10-30
+VEEV,new_heldout_entrant,0001393052,Veeva Systems,wikipedia_gics,Health Care,Health Care Technology,,,False,,2026-05-07,2026-10-30
+VFC,new_heldout_entrant,0000103379,V F CORP,sec_sic_fallback,,,2320,,False,1994-02-02,2022-01-10,2024-03-25
+VIAC,new_heldout_entrant,,VIAC,unclassified,,,,,False,,2022-01-10,2022-02-15
+VICI,new_heldout_entrant,0001705696,Vici Properties,wikipedia_gics,Real Estate,Hotel & Resort REITs,,,False,,2022-06-08,2026-10-30
+VLTO,new_heldout_entrant,0001967680,Veralto,wikipedia_gics,Industrials,Environmental & Facilities Services,,,False,,2023-10-02,2026-10-30
+VMC,new_heldout_entrant,0001396009,Vulcan Materials Company,wikipedia_gics,Materials,Construction Materials,,,False,,2022-01-10,2026-10-30
+VMRK,new_heldout_entrant,0000906107,Vivmark Residential,wikipedia_gics,Real Estate,Multi-Family Residential REITs,,,False,,2026-08-18,2026-10-30
+VNO,new_heldout_entrant,0000899689,VORNADO REALTY TRUST,sec_sic_fallback,,,6798,,False,1994-02-14,2022-01-10,2022-12-22
+VRSK,new_heldout_entrant,0001442145,Verisk Analytics,wikipedia_gics,Industrials,Research & Consulting Services,,,False,,2022-01-10,2026-10-30
+VRSN,new_heldout_entrant,0001014473,Verisign,wikipedia_gics,Information Technology,Internet Services & Infrastructure,,,False,,2022-01-10,2026-10-30
+VRT,new_heldout_entrant,0001674101,Vertiv,wikipedia_gics,Industrials,Electrical Components & Equipment,,,False,,2026-03-23,2026-10-30
+VRTX,new_heldout_entrant,0000875320,Vertex Pharmaceuticals,wikipedia_gics,Health Care,Biotechnology,,,False,,2022-01-10,2026-10-30
+VST,new_heldout_entrant,0001692819,Vistra Corp.,wikipedia_gics,Utilities,Electric Utilities,4911,Utilities,True,2016-12-23,2024-05-08,2026-10-30
+VTR,new_heldout_entrant,0000740260,Ventas,wikipedia_gics,Real Estate,Health Care REITs,,,False,,2022-01-10,2026-10-30
+VTRS,new_heldout_entrant,0001792044,Viatris,wikipedia_gics,Health Care,Pharmaceuticals,,,False,,2022-01-10,2026-10-30
+VYLR,new_heldout_entrant,0002128626,Vylor,wikipedia_gics,Consumer Staples,Agricultural Products & Services,100,Consumer_Staples,True,2026-04-17,2026-10-01,2026-10-30
+VZ,new_heldout_entrant,0000732712,Verizon,wikipedia_gics,Communication Services,Integrated Telecommunication Services,,,False,,2022-01-10,2026-10-30
+WAB,new_heldout_entrant,0000943452,Wabtec,wikipedia_gics,Industrials,Construction Machinery & Heavy Transportation Equipment,,,False,,2022-01-10,2026-10-30
+WAT,new_heldout_entrant,0001000697,Waters Corporation,wikipedia_gics,Health Care,Life Sciences Tools & Services,,,False,,2022-01-10,2026-10-30
+WBD,new_heldout_entrant,,WBD,unclassified,,,,,False,,2022-04-11,2026-10-01
+WDAY,new_heldout_entrant,0001327811,"Workday, Inc.",wikipedia_gics,Information Technology,Application Software,,,False,,2024-12-23,2026-10-30
+WDC,new_heldout_entrant,0000106040,Western Digital,wikipedia_gics,Information Technology,"Technology Hardware, Storage & Peripherals",,,False,,2022-01-10,2026-10-30
+WELL,new_heldout_entrant,0000766704,Welltower,wikipedia_gics,Real Estate,Health Care REITs,,,False,,2022-01-10,2026-10-30
+WHR,new_heldout_entrant,0000106640,WHIRLPOOL CORP /DE/,sec_sic_fallback,,,3630,,False,1994-02-10,2022-01-10,2024-03-04
+WM,new_heldout_entrant,0000823768,Waste Management,wikipedia_gics,Industrials,Environmental & Facilities Services,,,False,,2022-01-10,2026-10-30
+WRB,new_heldout_entrant,0000011544,W. R. Berkley Corporation,wikipedia_gics,Financials,Property & Casualty Insurance,,,False,,2022-01-10,2026-10-30
+WRK,new_heldout_entrant,,WRK,unclassified,,,,,False,,2022-01-10,2024-06-24
+WSM,new_heldout_entrant,0000719955,"Williams-Sonoma, Inc.",wikipedia_gics,Consumer Discretionary,Homefurnishing Retail,,,False,,2025-03-24,2026-10-30
+WST,new_heldout_entrant,0000105770,West Pharmaceutical Services,wikipedia_gics,Health Care,Health Care Supplies,,,False,,2022-01-10,2026-10-30
+WTW,new_heldout_entrant,0001140536,Willis Towers Watson,wikipedia_gics,Financials,Insurance Brokers,,,False,,2022-01-10,2026-10-30
+WY,new_heldout_entrant,0000106535,Weyerhaeuser,wikipedia_gics,Real Estate,Timber REITs,,,False,,2022-01-10,2026-10-30
+WYNN,new_heldout_entrant,0001174922,Wynn Resorts,wikipedia_gics,Consumer Discretionary,Casinos & Gaming,,,False,,2022-01-10,2026-10-30
+XLNX,new_heldout_entrant,,XLNX,unclassified,,,,,False,,2022-01-10,2022-02-02
+XRAY,new_heldout_entrant,0000818479,DENTSPLY SIRONA Inc.,sec_sic_fallback,,,3843,,False,1995-02-13,2022-01-10,2024-04-01
+XYL,new_heldout_entrant,0001524472,Xylem Inc.,wikipedia_gics,Industrials,Industrial Machinery & Supplies & Components,,,False,,2022-01-10,2026-10-30
+XYZ,new_heldout_entrant,0001512673,"Block, Inc.",wikipedia_gics,Financials,Transaction & Payment Processing Services,,,False,,2025-07-23,2026-10-30
+YUM,new_heldout_entrant,0001041061,Yum! Brands,wikipedia_gics,Consumer Discretionary,Restaurants,,,False,,2022-01-10,2026-10-30
+ZBH,new_heldout_entrant,0001136869,Zimmer Biomet,wikipedia_gics,Health Care,Health Care Equipment,,,False,,2022-01-10,2026-10-30
+ZBRA,new_heldout_entrant,0000877212,Zebra Technologies,wikipedia_gics,Information Technology,Electronic Equipment & Instruments,,,False,,2022-01-10,2026-10-30
+ZTS,new_heldout_entrant,0001555280,Zoetis,wikipedia_gics,Health Care,Pharmaceuticals,,,False,,2022-01-10,2026-10-30

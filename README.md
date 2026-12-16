@@ -2,7 +2,7 @@
 
 **Walk-forward statistical arbitrage, multiple-testing correction, and causal SEC Form 8-K filing sentiment in US equities.**
 
-> **Pre-Freeze Status:** All empirical tables below are strictly **development-period (`2010–2021`) diagnostics**. The held-out evaluation period (`2022–2026`) remains completely untouched and locked until the annotated freeze tag `p2-heldout-frozen` is created and `scripts/run_heldout.py` runs **once**. Held-out cells are explicitly marked `[pending held-out freeze]`.
+> **Frozen Held-Out Status (`p2-heldout-frozen`, commit `de7a2cd`):** The single-shot held-out evaluation (`2022-01-01` to `2026-11-30`, `10` walk-forward windows, `1,232` trading days) is complete. **Headline takeaway:** multiple-testing control (`bh`) significantly beat naive selection out of sample by avoiding naive's losses (`BH − naive = +1.25` annualized Sharpe, `95% CI [+0.34, +2.32]`, `p = 0.016`); neither earned a return above T-bills; 8-K sentiment added no reliable predictive value.
 
 ---
 
@@ -26,15 +26,34 @@ This project tests five pre-registered research questions (**RQ1–RQ5**) inside
 
 ## 2. Executive Summary of Research Question Verdicts
 
-### 2.1 Held-Out Evaluation (`2022–2026`, Single Frozen Run)
+### 2.1 Held-Out Evaluation (`2022–2026`, Single Frozen Run — Tag `p2-heldout-frozen` / `de7a2cd`)
 
-| RQ | Question | Held-Out Primary Metric & 95% CI | Held-Out Verdict |
-|---|---|---|---|
-| **RQ1** | BH net Sharpe & `DSR(N_raw = 72) > 0.95` | `[pending held-out freeze]` | `[pending held-out freeze]` |
-| **RQ2** | Multiple-testing correction (`BH − naive`) | `[pending held-out freeze]` | `[pending held-out freeze]` |
-| **RQ3** | Calibrated BERT (`M2`) vs. `M1` / `M0` on 8-K | Frozen on 180-sentence domain set (see Section 5.3) | `M2 > M1` (F1, Brier); `M2 vs M0` inconclusive |
-| **RQ4** | 8-K sentiment for OOS stop-out prediction (`naive`) | `[pending held-out freeze]` | `[pending held-out freeze]` |
-| **RQ5** | Negative 8-K entry veto (`τ = −0.1`) vs. matched placebo | `[pending held-out freeze]` | `[pending held-out freeze]` |
+*Single-shot out-of-sample evaluation (`10` windows, `1,232` trading days, `10,375` tested pairs, `tbill_source = fred_DTB3`, `5,105` raw EDGAR files / `2,487` merged events / `57,796` unique sentences scored with frozen `M2`).*
+
+| RQ | Question | Held-Out Primary Metric & 95% CI | Held-Out Verdict | Key Interpretation |
+|---|---|---|---|---|
+| **RQ1** | BH net Sharpe & `DSR(N_raw = 72) > 0.95` | Ann. Sharpe **`−0.04`** `95% CI [−0.49, +0.76]`, `p = 0.878`; CAGR `+3.94%`, MDD `−1.10%`, `34` trades; `DSR(N_raw=72) = 0.0030`, `DSR(N_eff=7.38) = 0.0494` | **Inconclusive** | BH held cash in `6/10` windows; its `+3.94%` CAGR is almost entirely T-bill accrual (`end_equity = 1.2081`, `total_cash_income = 0.2076`). |
+| **RQ2** | Multiple-testing correction (`BH − naive`) | $\Delta$Sharpe **`+1.25`** `95% CI [+0.34, +2.32]`, **`p = 0.016`** (`BY − naive = +1.85` `[+0.40, +3.03]`, `p = 0.005`*) | **Supported** | BH beat naive out of sample by avoiding naive's losses (`naive` Sharpe `−1.29` `[−2.13, −0.44]`, `p = 0.003`, `801` trades). *`BY` traded only `3` times (`8/10` cash). |
+| **RQ3** | Calibrated BERT (`M2`) vs. `M1` / `M0` on 8-K | Frozen on 180-sentence blind domain set (see Section 5.3) | **Supported** (vs. `M1` F1/Brier); **Inconclusive** (vs. `M0` & ECE) | Pre-registered PhraseBank validation winner (`M2`) retained for held-out scoring (`57,796` unique sentences). |
+| **RQ4** | 8-K sentiment for OOS stop-out prediction (`naive`, `801` OOS trades, `97` filing-linked stop-outs $\ge 30$) | OOS Log-Loss `0.5523 → 0.5513` ($\Delta = -0.0010$ `95% CI [−0.0025, +0.0005]`); OOS AUC `0.6569 → 0.6625` ($\Delta = +0.0056$ `[+0.0010, +0.0104]`) | **Inconclusive** | Pre-registered primary gate (log-loss CI) includes 0; 8-K sentiment added no reliable log-loss improvement. Secondary `bh` (`3 < 30`) inconclusive by construction. |
+| **RQ5** | Negative 8-K entry veto (`τ = −0.1`, `2` episodes, `2` net trades removed) on `naive` vs. 1,000 matched placebos (`min_cell_pool_size = 5`) | **Underpowered diagnostic, not evidence (`2 < 20` episodes):** Veto − Base $\Delta$Sharpe **`+0.013`** `95% CI [−0.002, +0.042]`, `p = 0.345`; placebo rank `65.0th` pct (`p95 = −1.27`, `beats_p95 = False`; base `22.3rd` pct) | **Inconclusive** *(underpowered diagnostic, not evidence)* | Too few held-out episodes crossed `τ = −0.1` (`2 < 20`) due to mean-pooling attenuation; drawdown placebo percentile (`100.0`) is a floating-point tie artifact, not evidence. |
+
+**Overall conclusion:** Multiple-testing control (`bh`) significantly beat naive selection out of sample by avoiding naive's losses; neither earned a return above T-bills; 8-K sentiment added no reliable predictive value.
+
+#### Held-Out Rule Comparison & Sensitivity (`2022–2026`, `10 bp`/side, `1.0%` borrow)
+
+| Rule | Surviving Pair-Windows | Trades | Stop-Outs | CAGR | Ann. Vol | Ann. Sharpe (95% Boot CI) | Max DD | Ann. Turnover | DSR (`N_raw=72`) |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| **`bh` (Primary)** | `16` (`6/10` cash) | `34` | `4` | `+3.94%` | `0.63%` | `−0.04 [−0.49, +0.76]` | `−1.10%` | `0.70x` | `0.0030` |
+| `by` | `2` (`8/10` cash) | `3` | `1` | `+4.00%` | `0.09%` | `+0.56 [−0.51, +1.41]` | `−0.04%` | `0.06x` | `0.0702` |
+| `naive` | `470` (`0/10` cash) | `801` | `223` | `+1.28%` | `2.02%` | `−1.29 [−2.13, −0.44]` | `−3.99%` | `16.41x` | `0.0000` |
+
+| Held-Out Cost / Side (`bh`) | Ann. Sharpe | CAGR | Max DD | | Held-Out Delisting Scenario (`bh`) | Delistings | Ann. Sharpe |
+|---:|---:|---:|---:|---|---:|---:|---:|
+| `0 bp` | `+0.07` | `+4.02%` | `−1.09%` | | `last_price` | `0` | `−0.04` |
+| `5 bp` | `+0.01` | `+3.98%` | `−1.09%` | | `−30%` adverse leg | `0` | `−0.04` |
+| **`10 bp` (Primary)** | **`−0.04`** | **`+3.94%`** | **`−1.10%`** | | `−100%` adverse leg | `0` | `−0.04` |
+| `20 bp` | `−0.16` | `+3.87%` | `−1.10%` | | *(synthetic long/short covered by unit tests)* | — | — |
 
 ### 2.2 Development-Period Diagnostics (`2010–2021`, 22 Walk-Forward Windows)
 
@@ -98,7 +117,7 @@ Point-in-time S&P 500 membership is anchored to commit `a2430f2a` of `fja05680/s
 
 - **Why Energy failed coverage:** `29` of `57` unique 2010–2021 Energy entities remain missing entirely after Step A (`HFC -> DINO` recovered), including `4` retroactive post-2021 exits (`CTRA`, `HES`, `MRO`, `PXD`) and `25` in-period M&A, demotion, or distress exits (`COG`, `CXO`, `NBL`, `NFX`, `ANDV`, `APC`, `XTO`, etc.) with zero price history on Yahoo Finance and manual Stooq probes. Dropping high-attrition sectors likely makes active-universe results more favourable than for the market as a whole.
 - **Missing-entirely vs. Truncated Exits:** Across all 22 dev windows, `0` open trades experienced a truncated exit (Yahoo drops removed companies *entirely* rather than truncating their histories). Therefore, the adverse delisting stress scenarios (`last_price`, `−30%`, `−100%` of leg notional — unit-tested on synthetic long and short delistings) produce identical empirical numbers and **do not bound survivorship bias from missing-entirely stocks**.
-- **Held-Out Limitation — 2023 Bank Failures (`SIVB`, `SBNY`, `FRC`):** The held-out window (`2022–2026`) spans the March–May 2023 collapses of Silicon Valley Bank (`SIVB`), Signature Bank (`SBNY`), and First Republic Bank (`FRC`), all members of `Financials_Banks`. Because Yahoo Finance and Stooq contain no price history for these failed banks, they are **missing-entirely names in the held-out period**. Per protocol, `scripts/run_heldout.py` keeps the three frozen active sectors unchanged, measures held-out per-sector coverage explicitly, and logs their missing status rather than hiding them.
+- **Held-Out Coverage & 2023 Bank Failures (`2022–2026`, `10` Windows, Frozen Active Sectors):** Keeping the three active sectors fixed from dev (`5` held-out entrants added: `BG`, `CASY`, `CEG` [new CIK `0001868275`], `VST`, `VYLR`), held-out mean formation-window missing rates were **`Utilities` `3.34%` ticker / `6.68%` pair** (`2` IPO-ineligible ticker-windows), **`Financials_Banks` `8.00%` / `14.82%`**, and **`Consumer_Staples` `4.54%` / `8.95%`**. Among the 2023 failed banks, **`SIVB`** and **`FRC`** had no Yahoo prices (`missing_entirely`), while **`SBNY`** had `579` daily observations through March 2023 (`present_in_prices`). Four other names (`K`, `WBA`, `AES` empty; `CMA` `1` obs `< 20`) also had no usable Yahoo prices (same treatment as dev), and two active-sector stocks removed before December 2026 (`KVUE`, `PBCT`) landed among `46` unclassified removed entrants.
 
 ---
 
@@ -143,17 +162,40 @@ Pre-registered model selection picked **`M2_bert_calibrated`** (`bert-base-uncas
 
 ---
 
-## 6. Limitations & Provenance
+## 6. Limitations, Disclosures & Next Steps
 
+### 6.1 Limitations & Disclosures
 1. **Domain-Set Provenance:** All 180 sentences in the domain evaluation set were independently hand-labelled by the author (blind to ticker, sector, item code, date, and all model predictions) following the Financial PhraseBank annotation question. The domain evaluation set is small (180 sentences) and labelled by a single annotator (the author), so inter-annotator agreement cannot be measured.
-2. **Survivorship Bias:** Yahoo Finance omits delisted companies rather than truncating them. Dropping `Energy` (`36.36%` missing) improves sample cleanliness at the cost of generality, and the held-out period omits the 2023 failed banks (`SIVB`, `SBNY`, `FRC`).
-3. **Filing-Score Attenuation:** Mean-pooling across ~42 eligible sentences per 8-K compresses event-level `filing_score` near 0 (`p01 = −0.14`), leaving only `τ = −0.1` above the 20-episode gate (`21` dynamic dev episodes).
-4. **Negative Base Strategy for RQ5:** Because `naive` has a negative Sharpe (`−0.92`), RQ5 tests whether filing vetoes mitigate losses on a broad pairs book rather than producing a profitable strategy.
-5. **Hardware Determinism:** `M2` BERT fine-tuning ran in plain PyTorch on Apple Silicon MPS with fixed seeds (`42`); MPS kernels are not guaranteed bit-for-bit deterministic across OS/driver updates.
+2. **Survivorship & Missing Price Coverage:** Yahoo Finance omits delisted companies entirely rather than truncating them (`0` empirical truncated exits in dev and held-out, so adverse delisting scenarios do not bound missing-entirely bias). Dropping `Energy` (`36.36%` missing) improves sample cleanliness at the cost of generality. In the held-out period (`2022–2026`), `SIVB`, `FRC`, `K`, `WBA`, `AES` (`0` obs), and `CMA` (`1` obs `< 20`) had no usable Yahoo prices (same treatment as dev; `SBNY` had `579` obs through March 2023), and two removed active-sector companies (`KVUE`, `PBCT`) could not be classified from current Wikipedia/SEC snapshots (`46` unclassified removed entrants total).
+3. **BH Sparsity & T-Bill Cash Attribution:** In the held-out period, `bh` held cash in `6` of `10` windows (`34` trades total), so its `+3.94%` CAGR is almost entirely T-bill income (`end_equity = 1.2081`, `total_cash_income = 0.2076`) rather than trading alpha.
+4. **Filing-Score Attenuation & RQ5 Tie Artifact:** Mean-pooling across ~25–42 eligible sentences per 8-K compresses event-level `filing_score` near 0 (`p01 = −0.14` dev), leaving `21` dynamic dev episodes and only `2` held-out episodes (`< 20`) at `τ = −0.1`. Held-out RQ5 is strictly **inconclusive (underpowered diagnostic, not evidence)**, and its `veto_mdd_placebo_percentile = 100.0` is caused by floating-point ties (`base_max_drawdown == veto_max_drawdown == −3.99%`, differing from placebo median/p95 by `3e-16`) and is **not evidence**.
+5. **Negative Base Strategy for RQ4/RQ5:** Because `naive` has a negative Sharpe (`−0.92` dev, `−1.29` held-out), RQ4/RQ5 evaluate stop-out prediction and loss mitigation on a broad pairs book rather than net alpha generation.
+6. **Held-Out Attempt 1 Crash & Resume Disclosure:** Attempt 1 (`p2-heldout-frozen-attempt1`, commit `ce90026`) failed loudly at 0.7s during Step 2 (`patch_membership_gap_from_wikipedia`) because Wikipedia split the S&P 500 Changes table off `List_of_S%26P_500_companies` onto `Historical_components_of_the_S%26P_500`. Zero held-out prices, T-bill rates, or SEC filings were loaded. After a parser-only fix selecting tables by HTML `id` across both pages (verified via a 502/503 closed-loop live membership reconciliation), Attempt 2 completed cleanly on `p2-heldout-frozen` (`de7a2cd`) via `--resume-after-crash` (logged in `docs/heldout/heldout_attempts.json` and `docs/data_changelog.md`).
+7. **Hardware Determinism:** `M2` BERT fine-tuning and inference ran in plain PyTorch on Apple Silicon MPS with fixed seeds (`42`); MPS kernels are not guaranteed bit-for-bit deterministic across OS/driver updates.
+
+### 6.2 Untested Next Steps (Not Implemented or Tested Here)
+*The following directions follow directly from the empirical diagnostics above and were **not** tested in this study:*
+- **Dynamic spread modeling:** Replace static 12-month OLS Engle–Granger with Kalman-filter dynamic hedge ratios or PCA/sector-factor residuals (Avellaneda–Lee) to reduce cash-heavy BH sparsity and remove alphabetical leg asymmetry.
+- **Tail-sentence & market-supervised 8-K NLP:** Replace mean-pooling across whole 8-Ks with tail-sentence aggregation (e.g., top-$k$ most negative sentences or structured item indicators) or train a risk scorer directly on dev 8-K abnormal spread-divergence labels.
+- **Open-position risk overlays:** Apply 8-K risk scores to de-risk already-open pairs or continuously scale slot weights by predicted stop-out probability, rather than gating only rare entry-day intersections.
 
 ---
 
-## 7. Reproducibility & Usage
+## 7. Interactive Research Dashboard
+
+A read-only 5-tab Streamlit dashboard (`app/streamlit_app.py`) renders saved development (`2010–2021`) and frozen held-out (`2022–2026`) outputs with zero live recomputation (Overview, Pair Explorer, Base vs. Veto vs. Placebo, NLP Calibration, and Robustness).
+
+### Dashboard Walkthrough (`Held-out 2022–2026`)
+
+<!-- demo video: added via GitHub web editor -->
+
+| Held-Out Overview & RQ Verdicts (`2022–2026`) | Held-Out Base vs. Veto vs. Placebo (`2022–2026`) |
+|---|---|
+| ![Held-Out Overview](docs/figures/dashboard_heldout_overview.png) | ![Held-Out Veto and Placebo](docs/figures/dashboard_heldout_veto.png) |
+
+---
+
+## 8. Reproducibility & Usage
 
 ```bash
 python3.11 -m venv .venv
@@ -181,7 +223,7 @@ streamlit run app/streamlit_app.py
 
 ---
 
-## 8. References
+## 9. References
 
 - Bailey, D. H., & López de Prado, M. (2014). The Deflated Sharpe Ratio: Correcting for Selection Bias, Backtest Overfitting, and Non-Normality. *Journal of Portfolio Management*, 40(5), 94–107.
 - Benjamini, Y., & Hochberg, Y. (1995). Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. *JRSS-B*, 57(1), 289–300.

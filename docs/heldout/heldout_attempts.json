@@ -1,0 +1,27 @@
+{
+  "attempts": [
+    {
+      "attempt_id": 1,
+      "started_utc": "2026-12-16T11:55:19.582651+00:00",
+      "freeze_tag": "p2-heldout-frozen",
+      "tag_commit": "ce90026461d642662e91892e719be692cbb0222f",
+      "head_commit": "ce90026461d642662e91892e719be692cbb0222f",
+      "is_resume_after_crash": false,
+      "resume_reason": null,
+      "status": "failed",
+      "finished_utc": "2026-12-16T11:55:20.255472+00:00",
+      "error_detail": "RuntimeError: Wikipedia Changes table missing required Date/Added Ticker/Removed Ticker columns; found: ['vtes&p 500 companies', 'vtes&p 500 companies.1']"
+    },
+    {
+      "attempt_id": 2,
+      "started_utc": "2026-12-16T12:24:25.649342+00:00",
+      "freeze_tag": "p2-heldout-frozen",
+      "tag_commit": "de7a2cda47def12afccf83816a0dc0cf35986af5",
+      "head_commit": "de7a2cda47def12afccf83816a0dc0cf35986af5",
+      "is_resume_after_crash": true,
+      "resume_reason": "Attempt 1 (ce90026) crashed at the Wikipedia membership-table parse before any held-out prices, rates or filings were loaded; parser fixed to select tables by id from the split Wikipedia pages",
+      "status": "completed",
+      "finished_utc": "2026-12-16T13:20:09.968364+00:00"
+    }
+  ]
+}

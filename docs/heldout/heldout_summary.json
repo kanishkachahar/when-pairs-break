@@ -1,0 +1,350 @@
+{
+  "run_timestamp_utc": "2026-12-16T13:20:09.266452+00:00",
+  "freeze_info": {
+    "freeze_tag": "p2-heldout-frozen",
+    "tag_commit": "de7a2cda47def12afccf83816a0dc0cf35986af5",
+    "head_commit": "de7a2cda47def12afccf83816a0dc0cf35986af5",
+    "attempt_id": 2,
+    "attempts_log_path": "/Users/kanishkachahar/Desktop/when-pairs-break/docs/heldout/heldout_attempts.json",
+    "is_resume_after_crash": true
+  },
+  "heldout_window": {
+    "start": "2022-01-01",
+    "target_end": "2026-11-30",
+    "max_observed_date": "2026-11-30"
+  },
+  "tbill_source": "fred_DTB3",
+  "active_sectors_frozen": [
+    "Utilities",
+    "Financials_Banks",
+    "Consumer_Staples"
+  ],
+  "heldout_entrants_added_to_active_3": 5,
+  "bank_failures_2023_status": {
+    "SIVB": "missing_entirely",
+    "SBNY": "present_in_prices",
+    "FRC": "missing_entirely"
+  },
+  "heldout_coverage_summary": [
+    {
+      "sector": "Utilities",
+      "windows": 10,
+      "mean_formation_window_ticker_missing_pct": 3.34,
+      "mean_formation_window_pair_missing_pct": 6.68,
+      "total_ipo_ineligible_ticker_windows": 2,
+      "exceeds_30pct_drop_rule": false
+    },
+    {
+      "sector": "Financials_Banks",
+      "windows": 10,
+      "mean_formation_window_ticker_missing_pct": 8.0,
+      "mean_formation_window_pair_missing_pct": 14.82,
+      "total_ipo_ineligible_ticker_windows": 0,
+      "exceeds_30pct_drop_rule": false
+    },
+    {
+      "sector": "Consumer_Staples",
+      "windows": 10,
+      "mean_formation_window_ticker_missing_pct": 4.54,
+      "mean_formation_window_pair_missing_pct": 8.95,
+      "total_ipo_ineligible_ticker_windows": 0,
+      "exceeds_30pct_drop_rule": false
+    }
+  ],
+  "rq1_table": [
+    {
+      "dataset_split": "heldout_2022_2026",
+      "comparison": "RQ1_bh",
+      "rule": "bh",
+      "n_trades": 34,
+      "n_stop_outs": 4,
+      "cagr": 0.03943036443001846,
+      "ann_vol": 0.006274902950041305,
+      "ann_sortino": -0.07562349297290223,
+      "max_drawdown": -0.010956385765744092,
+      "ann_turnover": 0.6969837684699354,
+      "ann_cost_drag": 0.0008167791829966083,
+      "daily_sharpe": -0.0027561271459203337,
+      "point_ann_sharpe": -0.04375216205867659,
+      "ci_low_95": -0.4940113510320551,
+      "ci_high_95": 0.7649294604234192,
+      "boot_se": 0.3137005389697787,
+      "boot_p_two_sided": 0.8781,
+      "skewness": 11.398405663451578,
+      "pearson_kurtosis": 342.44385549643323,
+      "n_trials_raw": 72,
+      "n_trials_effective": 7.3818282211683055,
+      "sr0_raw_daily": 0.0767704199211708,
+      "sr0_eff_daily": 0.04504833747234785,
+      "dsr_raw_72": 0.0030112646882858524,
+      "dsr_effective": 0.04937040409436824,
+      "verdict_primary_raw_gate": "inconclusive",
+      "verdict_eff_gate": "inconclusive"
+    },
+    {
+      "dataset_split": "heldout_2022_2026",
+      "comparison": "RQ1_naive",
+      "rule": "naive",
+      "n_trades": 801,
+      "n_stop_outs": 223,
+      "cagr": 0.01281674378631159,
+      "ann_vol": 0.020242980700978738,
+      "ann_sortino": -1.717388944718951,
+      "max_drawdown": -0.03987616603956845,
+      "ann_turnover": 16.409626839946696,
+      "ann_cost_drag": 0.01809861146148803,
+      "daily_sharpe": -0.08120829552450069,
+      "point_ann_sharpe": -1.2891417261196108,
+      "ci_low_95": -2.1291094927274923,
+      "ci_high_95": -0.4352079498478483,
+      "boot_se": 0.43644077124832337,
+      "boot_p_two_sided": 0.003,
+      "skewness": 0.2142537466114286,
+      "pearson_kurtosis": 10.729400825768272,
+      "n_trials_raw": 72,
+      "n_trials_effective": 7.3818282211683055,
+      "sr0_raw_daily": 0.0767704199211708,
+      "sr0_eff_daily": 0.04504833747234785,
+      "dsr_raw_72": 2.485206941587096e-08,
+      "dsr_effective": 6.576861081412748e-06,
+      "verdict_primary_raw_gate": "not_supported",
+      "verdict_eff_gate": "not_supported"
+    },
+    {
+      "dataset_split": "heldout_2022_2026",
+      "comparison": "RQ1_by",
+      "rule": "by",
+      "n_trades": 3,
+      "n_stop_outs": 1,
+      "cagr": 0.0400069794194402,
+      "ann_vol": 0.0009350420380997332,
+      "ann_sortino": 0.9487900374733893,
+      "max_drawdown": -0.00039170004350996823,
+      "ann_turnover": 0.062339978922928724,
+      "ann_cost_drag": 6.992757008533667e-05,
+      "daily_sharpe": 0.035112001869868,
+      "point_ann_sharpe": 0.5573857498878337,
+      "ci_low_95": -0.5082760370252468,
+      "ci_high_95": 1.4147299609130528,
+      "boot_se": 0.5355541799372678,
+      "boot_p_two_sided": 0.3277,
+      "skewness": 2.0942930193318277,
+      "pearson_kurtosis": 183.89867231175612,
+      "n_trials_raw": 72,
+      "n_trials_effective": 7.3818282211683055,
+      "sr0_raw_daily": 0.0767704199211708,
+      "sr0_eff_daily": 0.04504833747234785,
+      "dsr_raw_72": 0.07019804447701536,
+      "dsr_effective": 0.3625491920051041,
+      "verdict_primary_raw_gate": "inconclusive",
+      "verdict_eff_gate": "inconclusive"
+    }
+  ],
+  "rq2_table": [
+    {
+      "dataset_split": "heldout_2022_2026",
+      "comparison": "RQ2_BH-naive",
+      "pair_diff": "BH - naive",
+      "point_ann_sharpe_diff": 1.2453895640609343,
+      "ci_low_95": 0.3413351482780272,
+      "ci_high_95": 2.3187580278351607,
+      "boot_se": 0.49840825638854924,
+      "boot_p_two_sided": 0.0157,
+      "verdict": "supported"
+    },
+    {
+      "dataset_split": "heldout_2022_2026",
+      "comparison": "RQ2_BY-naive",
+      "pair_diff": "BY - naive",
+      "point_ann_sharpe_diff": 1.8465274760074446,
+      "ci_low_95": 0.3967783847713153,
+      "ci_high_95": 3.026889590649981,
+      "boot_se": 0.692454980161742,
+      "boot_p_two_sided": 0.0045,
+      "verdict": "supported"
+    },
+    {
+      "dataset_split": "heldout_2022_2026",
+      "comparison": "RQ2_BH-BY",
+      "pair_diff": "BH - BY",
+      "point_ann_sharpe_diff": -0.6011379119465103,
+      "ci_low_95": -1.4540835573039448,
+      "ci_high_95": 0.6118192337163001,
+      "boot_se": 0.5445650036109608,
+      "boot_p_two_sided": 0.2887,
+      "verdict": "inconclusive"
+    }
+  ],
+  "rq1_bh": {
+    "ann_sharpe": -0.04375216205867659,
+    "ci_95": [
+      -0.4940113510320551,
+      0.7649294604234192
+    ],
+    "dsr_n_raw_72": 0.0030112646882858524,
+    "dsr_n_eff": 0.04937040409436824,
+    "verdict": "inconclusive"
+  },
+  "rq2_bh_minus_naive": {
+    "diff": 1.2453895640609343,
+    "ci_95": [
+      0.3413351482780272,
+      2.3187580278351607
+    ],
+    "p_value": 0.0157,
+    "verdict": "supported"
+  },
+  "rq4_stopout": {
+    "primary_naive_at_1.5_0.5_3.0": {
+      "n_total_trades": 2866,
+      "n_total_stop_outs": 794,
+      "n_filing_linked_trades": 1363,
+      "n_filing_linked_stop_outs": 377,
+      "n_oos_trades": 801,
+      "n_oos_stop_outs": 223,
+      "n_oos_filing_linked_stop_outs": 97,
+      "n_oos_windows": 10,
+      "min_filing_stopouts_required": 30,
+      "oos_log_loss_baseline": 0.5522585131688658,
+      "oos_log_loss_extended": 0.5512904885212925,
+      "delta_log_loss_ext_minus_base": -0.0009680246475732845,
+      "delta_log_loss_ci_95": [
+        -0.0024722679010379363,
+        0.0004982658196876274
+      ],
+      "oos_auc_baseline": 0.6568730895154157,
+      "oos_auc_extended": 0.6624823498378511,
+      "delta_auc_ext_minus_base": 0.005609260322435472,
+      "delta_auc_ci_95": [
+        0.0009956323801038952,
+        0.010449445682213373
+      ],
+      "bootstrap_resamples": 10000,
+      "bootstrap_method": "block_bootstrap_by_trading_window",
+      "pooled_lr_diagnostic": {
+        "note": "Pooled in-sample diagnostic only; RQ4 verdict uses walk-forward OOS CIs.",
+        "lr_chi2_df2": 6.192043587945818,
+        "lr_pvalue": 0.04522877435233257,
+        "coef_has_filing_5d": -0.39576230595263096,
+        "pval_has_filing_5d": 0.03113318650458943,
+        "coef_min_filing_score_5d": 2.7447567121030834,
+        "pval_min_filing_score_5d": 0.050026151097753976
+      },
+      "verdict": "inconclusive",
+      "reason": "oos_log_loss_diff_ci_includes_zero",
+      "spec_decision_rule_verbatim": "Supported if the log-loss improvement CI excludes 0; inconclusive if the interval is wide or there are fewer than 30 filing-linked stop-outs",
+      "n_heldout_trades": 801
+    },
+    "secondary_bh_at_1.5_0.5_3.0": {
+      "n_total_trades": 88,
+      "n_total_stop_outs": 14,
+      "n_filing_linked_trades": 43,
+      "n_filing_linked_stop_outs": 7,
+      "n_oos_trades": 34,
+      "n_oos_stop_outs": 4,
+      "n_oos_filing_linked_stop_outs": 3,
+      "n_oos_windows": 4,
+      "min_filing_stopouts_required": 30,
+      "oos_log_loss_baseline": 0.6775431456459334,
+      "oos_log_loss_extended": 0.759925307062951,
+      "delta_log_loss_ext_minus_base": 0.0823821614170176,
+      "delta_log_loss_ci_95": [
+        -0.08719215153010958,
+        0.1424953266743081
+      ],
+      "oos_auc_baseline": 0.525,
+      "oos_auc_extended": 0.4,
+      "delta_auc_ext_minus_base": -0.125,
+      "delta_auc_ci_95": [
+        -0.18518518518518512,
+        -0.0625
+      ],
+      "bootstrap_resamples": 10000,
+      "bootstrap_method": "block_bootstrap_by_trading_window",
+      "pooled_lr_diagnostic": {
+        "note": "Pooled in-sample diagnostic only; RQ4 verdict uses walk-forward OOS CIs.",
+        "lr_chi2_df2": 2.408453273423273,
+        "lr_pvalue": 0.2999238599481041,
+        "coef_has_filing_5d": 2.296980515016443,
+        "pval_has_filing_5d": 0.18893786151480785,
+        "coef_min_filing_score_5d": -266.1865448425316,
+        "pval_min_filing_score_5d": 0.4758207720776598
+      },
+      "verdict": "inconclusive",
+      "reason": "fewer_than_30_filing_linked_stop_outs",
+      "spec_decision_rule_verbatim": "Supported if the log-loss improvement CI excludes 0; inconclusive if the interval is wide or there are fewer than 30 filing-linked stop-outs",
+      "n_heldout_trades": 34
+    }
+  },
+  "rq5_veto_naive": {
+    "rule": "naive",
+    "candidate_population_size": 801,
+    "base_n_trades": 801,
+    "veto_n_trades": 799,
+    "veto_net_trades_removed_vs_base": 2,
+    "n_vetoed_episodes": 2,
+    "n_vetoed_signal_days": 2,
+    "n_reps": 1000,
+    "n_workers": 8,
+    "mean_realized_placebo_skips": 2.0,
+    "placebo_mean_n_trades": 799.124,
+    "placebo_mean_net_trades_removed_vs_base": 1.876,
+    "placebo_median_net_trades_removed_vs_base": 2.0,
+    "underpowered_below_20_gate": true,
+    "diagnostic_label": "underpowered diagnostic, not evidence",
+    "base_ann_sharpe": -1.2891417261196108,
+    "veto_ann_sharpe": -1.2763113790656526,
+    "sharpe_diff_veto_minus_base": 0.012830347053958135,
+    "placebo_mean_delta_sharpe_vs_base": 0.007503817336934393,
+    "paired_bootstrap_sharpe_diff": {
+      "point_estimate": 0.012830347053958135,
+      "ci_low": -0.0022105842468298663,
+      "ci_high": 0.04152076389749005,
+      "p_value_two_sided": 0.3447,
+      "std_error": 0.01224241288778791,
+      "n_resamples": 10000,
+      "block_len": 20.0,
+      "seed": 42,
+      "annualized": true
+    },
+    "placebo_sharpe_mean": -1.2816379087826764,
+    "placebo_sharpe_p05": -1.2987728885355223,
+    "placebo_sharpe_p50": -1.282127725693252,
+    "placebo_sharpe_p95": -1.266352241249362,
+    "base_sharpe_placebo_percentile": 22.3,
+    "veto_sharpe_placebo_percentile": 65.0,
+    "min_cell_pool_size": 5,
+    "beats_placebo_p95": false,
+    "base_max_drawdown": -0.03987616603956845,
+    "veto_max_drawdown": -0.03987616603956845,
+    "placebo_mdd_p50": -0.03987616603956878,
+    "placebo_mdd_p95": -0.03987616603956878,
+    "veto_mdd_placebo_percentile": 100.0,
+    "base_stop_out_net_pnl": -0.2701695060430088,
+    "veto_stop_out_net_pnl": -0.26910992153972796,
+    "placebo_stop_out_pnl_p50": -0.2701151958949678,
+    "placebo_stop_out_pnl_p95": -0.2683992173173665,
+    "veto_stop_out_pnl_placebo_percentile": 78.5,
+    "cell_match_rates": {
+      "exact_sector_month_tercile": 0.0,
+      "fallback_sector_month": 1.0,
+      "fallback_sector_window_tercile": 0.0,
+      "fallback_sector_window": 0.0,
+      "fallback_global": 0.0
+    },
+    "cell_pool_size_diagnostics": {
+      "min_cell_pool_size_rule": 5,
+      "n_cells": 2,
+      "min_pool_n": 9,
+      "p25_pool_n": 10.5,
+      "median_pool_n": 12.0,
+      "max_pool_n": 15,
+      "n_cells_pool_le_2": 0,
+      "n_cells_pool_le_4": 0
+    },
+    "verdict": "inconclusive",
+    "reason": "fewer_than_20_distinct_vetoed_episodes_in_dynamic_backtest",
+    "spec_decision_rule_verbatim": "Supported if the veto beats the placebo 95th percentile and the bootstrap CI excludes 0"
+  },
+  "underpowered_label_if_applicable": "underpowered diagnostic, not evidence"
+}
