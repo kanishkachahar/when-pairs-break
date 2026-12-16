@@ -187,7 +187,7 @@ A read-only 5-tab Streamlit dashboard (`app/streamlit_app.py`) renders saved dev
 
 ### Dashboard Walkthrough (`Held-out 2022–2026`)
 
-<!-- demo video: added via GitHub web editor -->
+https://github.com/user-attachments/assets/26643829-1519-4c52-87a8-f455975c3127
 
 | Held-Out Overview & RQ Verdicts (`2022–2026`) | Held-Out Base vs. Veto vs. Placebo (`2022–2026`) |
 |---|---|
