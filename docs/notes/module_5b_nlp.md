@@ -1,3 +1,5 @@
+*Written before the held-out run; held-out results are in README §2.1.*
+
 # Module 5B Note: NLP Models (M0/M1/M2), Calibration, Domain Transfer & Dev 8-K Scoring
 
 ## 1. Overview & Artifacts

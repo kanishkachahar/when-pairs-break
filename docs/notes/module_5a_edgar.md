@@ -1,3 +1,5 @@
+*Written before the held-out run; held-out results are in README §2.1.*
+
 # Module 5A Note: SEC EDGAR 8-K Ingestion, Timing & Blind Domain Sampling (`src/whenpairs/data/edgar.py`, `src/whenpairs/nlp/sentences.py`)
 
 ## 1. What Stage 5A Does

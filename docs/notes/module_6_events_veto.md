@@ -1,3 +1,5 @@
+*Written before the held-out run; held-out results are in README §2.1.*
+
 # Module 6 Note: Event Study `[-5, +20]`, RQ4 Stop-Out Model, RQ5 Entry Veto & Matched Placebo
 
 > **Important:** Every empirical number in this note is strictly a **development-period (`2010–2021`) diagnostic**, never a held-out result. Held-out data (`2022–2026`) remains completely untouched until the freeze tag `p2-heldout-frozen`.

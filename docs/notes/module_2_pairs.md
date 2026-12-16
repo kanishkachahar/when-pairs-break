@@ -1,3 +1,5 @@
+*Written before the held-out run; held-out results are in README §2.1.*
+
 # Module 2 Note: Pair Discovery, Cointegration, Hedge Ratios, OU Half-Life & Selection (`src/whenpairs/pairs/`)
 
 ## 1. What This Module Does

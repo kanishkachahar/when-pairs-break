@@ -1,3 +1,5 @@
+*Written before the held-out run; held-out results are in README §2.1.*
+
 # Module 4 Note: Statistical Evaluation, Stationary Block Bootstrap & Deflated Sharpe (`src/whenpairs/eval/`)
 
 > **Important:** Every numerical table in this note is strictly **development-period data (`2011-01-03` to `2021-12-31`)**. No held-out data (`>= 2022-01-01`) has been loaded or inspected, and no development number is ever presented as an out-of-sample result.

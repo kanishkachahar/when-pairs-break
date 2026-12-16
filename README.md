@@ -1,5 +1,7 @@
 # When Pairs Break
 
+[![CI](https://github.com/kanishkachahar/when-pairs-break/actions/workflows/ci.yml/badge.svg)](https://github.com/kanishkachahar/when-pairs-break/actions/workflows/ci.yml)
+
 **Walk-forward statistical arbitrage, multiple-testing correction, and causal SEC Form 8-K filing sentiment in US equities.**
 
 > **Frozen Held-Out Status (`p2-heldout-frozen`, commit `de7a2cd`):** The single-shot held-out evaluation (`2022-01-01` to `2026-11-30`, `10` walk-forward windows, `1,232` trading days) is complete. **Headline takeaway:** multiple-testing control (`bh`) significantly beat naive selection out of sample by avoiding naive's losses (`BH − naive = +1.25` annualized Sharpe, `95% CI [+0.34, +2.32]`, `p = 0.016`); neither earned a return above T-bills; 8-K sentiment added no reliable predictive value.
@@ -197,29 +199,59 @@ https://github.com/user-attachments/assets/26643829-1519-4c52-87a8-f455975c3127
 
 ## 8. Reproducibility & Usage
 
+### Getting the Data
+
+`data/` is git-ignored (only the four SHA-256 manifests under `data/` are committed). On a fresh clone, the full test suite (`pytest -v`) runs out of the box with zero data downloads, whereas `scripts/run_dev.py` and the Streamlit dashboard (`app/streamlit_app.py`) require populating `data/` in the following order:
+
+1. **Configure `.env` (never committed):** Copy `.env.example` to `.env` and set `SEC_USER_AGENT="Your Name your.email@domain.com"` for SEC EDGAR fair-access requests.
+2. **Download market & PIT membership data (dev `2010–2021`):**
+   ```bash
+   python scripts/download_dev.py
+   ```
+   Downloads the SPY calendar, pinned `fja05680/sp500_historical_components` snapshot, Yahoo Finance OHLCV prices for the active sectors, and FRED `DTB3` daily T-bill yields into `data/raw/` and `data/processed/`.
+3. **Run dev pair formation (required before EDGAR download):**
+   ```bash
+   python scripts/run_pairs_formation_dev.py
+   ```
+   Generates `data/processed/pairs_formation_dev.parquet`, which `download_edgar_dev.py` reads to determine the CIKs of naive-selected pairs.
+4. **Download & extract dev SEC Form 8-K filings (`<= 2021-12-31`):**
+   ```bash
+   python scripts/download_edgar_dev.py
+   ```
+   Caches raw 8-K filings under `data/raw/edgar/` and writes `data/processed/edgar_8k_dev.parquet` and `data/processed/edgar_sentences_dev.parquet`.
+5. **Manual third-party NLP downloads (non-redistributable):** Because their licences prohibit redistribution in this repository, download these two files manually and place them under `data/raw/nlp/`:
+   - `data/raw/nlp/FinancialPhraseBank-v1.0.zip` (Financial PhraseBank v1.0, Malo et al., 2014)
+   - `data/raw/nlp/Loughran-McDonald_MasterDictionary_1993-2025.csv` (Notre Dame SRAF Loughran–McDonald Master Dictionary)
+   *(The 180-sentence blind domain evaluation set and key under `docs/domain_labels/` are already tracked in git.)*
+6. **Train NLP models (`M0`, `M1`, `M2`) & score dev 8-Ks:**
+   ```bash
+   python scripts/run_nlp_stage5b_dev.py
+   ```
+   Builds PhraseBank splits, fine-tunes `bert-base-uncased` in plain PyTorch with temperature scaling, saves the frozen checkpoint to `data/models/m2_bert_best.pt`, and writes `data/processed/edgar_scored_dev.parquet`.
+
+*Note: re-downloading may not reproduce the frozen inputs exactly (Yahoo drops delisted tickers, Wikipedia changes); the manifests (`data/MANIFEST.sha256`, `data/EDGAR_MANIFEST.sha256`, `data/NLP_MANIFEST.sha256`, `data/HELDOUT_MANIFEST.sha256`) let you check whether yours match. Pass `--skip-manifest-check` to `scripts/run_dev.py` if running on freshly downloaded data whose hashes differ from the frozen snapshots.*
+
+### Running Checks, Development Pipeline & Dashboard
+
 ```bash
 python3.11 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
 
-# Run full static checks and unit/parity test suite
+# Run full static checks and unit/parity test suite (works on a fresh clone without data/)
 ruff format --check src tests scripts app
 ruff check src tests scripts app
 mypy src tests app scripts/run_dev.py scripts/run_heldout.py
 pytest -v
 
-# Regenerate all frozen development outputs (verifies SHA-256 manifests first)
+# Regenerate all development outputs (verifies SHA-256 manifests first; requires data/ above)
 python scripts/run_dev.py
 
-# Launch the read-only 5-tab research dashboard
+# Launch the read-only 5-tab research dashboard (requires data/processed/ above)
 streamlit run app/streamlit_app.py
-
-# Single-shot held-out evaluation (ONLY after creating annotated tag p2-heldout-frozen)
-# git tag -a p2-heldout-frozen -m "Freeze development code, configs, and M2 weights before single held-out run"
-# python scripts/run_heldout.py
 ```
 
-*Set `SEC_USER_AGENT="Your Name your.email@domain.com"` in `.env` (never committed) if refreshing raw SEC EDGAR filings.*
+**Frozen held-out run (`2022–2026`):** The single-shot held-out evaluation is already complete (tag `p2-heldout-frozen` = commit `de7a2cd`, outputs committed under `docs/heldout/`, both attempts logged in `docs/heldout/heldout_attempts.json`). By design, `scripts/run_heldout.py` refuses to re-run once `docs/heldout/heldout_summary.json` exists.
 
 ---
 
@@ -234,3 +266,9 @@ streamlit run app/streamlit_app.py
 - Loughran, T., & McDonald, B. (2011). When Is a Liability Not a Liability? Textual Analysis, Dictionaries, and 10-Ks. *Journal of Finance*, 66(1), 35–65.
 - Malo, P., Sinha, A., Korhonen, P., Wallenius, J., & Takala, P. (2014). Good Debt or Bad Debt: Detecting Semantic Orientations in Economic Texts. *JASIST*, 65(4), 782–796.
 - Politis, D. N., & Romano, J. P. (1994). The Stationary Bootstrap. *JASA*, 89(428), 1303–1313.
+
+---
+
+## 10. License
+
+Released under the [MIT License](LICENSE). This license covers the repository code only; third-party data sources (Yahoo Finance, FRED, SEC EDGAR, Financial PhraseBank, Loughran–McDonald Master Dictionary, and Wikipedia/S&P 500 historical snapshots) retain their own terms and licences.

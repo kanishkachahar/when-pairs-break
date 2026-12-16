@@ -750,7 +750,7 @@ def render_tab_overview(
             "Development-Period Diagnostics Only",
             "All figures and verdicts shown above come strictly from the 2010\u20132021 development period "
             "(22 semi-annual walk-forward windows across Utilities, Financials_Banks, and Consumer_Staples). "
-            "Held-out data (2022\u20132026) remains locked until the annotated git freeze tag p2-heldout-frozen.",
+            "Held-out data (2022\u20132026) was evaluated once from the frozen tag p2-heldout-frozen; use the period selector to view it.",
         )
     else:
         ho_sum = b["ho_summary"]

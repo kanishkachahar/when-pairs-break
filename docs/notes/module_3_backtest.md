@@ -1,3 +1,5 @@
+*Written before the held-out run; held-out results are in README §2.1.*
+
 # Module 3 Note: Walk-Forward Backtest Engine (`src/whenpairs/backtest/`)
 
 ## 1. What This Module Does

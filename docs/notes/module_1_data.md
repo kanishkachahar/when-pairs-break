@@ -1,3 +1,5 @@
+*Written before the held-out run; held-out results are in README §2.1.*
+
 # Module 1 Note: Data Layer (`src/whenpairs/data/`)
 
 ## 1. What This Module Does
