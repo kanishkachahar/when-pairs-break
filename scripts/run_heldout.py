@@ -98,6 +98,7 @@ os.environ.setdefault("MLFLOW_DISABLE_AGENT_HINT", "1")
 REQUIRED_FREEZE_TAG = "p2-heldout-frozen"
 KNOWN_2023_BANK_FAILURES = ("SIVB", "SBNY", "FRC")
 WIKIPEDIA_SP500_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+WIKIPEDIA_SP500_CHANGES_URL = "https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500"
 SEC_COMPANY_TICKERS_URL = "https://www.sec.gov/files/company_tickers.json"
 
 
@@ -278,14 +279,83 @@ def _fetch_wikipedia_sp500_html(
     )
 
 
+def _flatten_html_columns(df: pd.DataFrame) -> list[str]:
+    return [
+        "_".join(str(part).strip() for part in col if str(part).strip()).lower()
+        if isinstance(col, tuple)
+        else str(col).strip().lower()
+        for col in df.columns
+    ]
+
+
+def _is_constituents_columns(cols: list[str]) -> bool:
+    has_sym = any("symbol" in c or "ticker" in c for c in cols)
+    has_sec = any("gics sector" in c or c == "sector" for c in cols)
+    return has_sym and has_sec
+
+
+def _is_changes_columns(cols: list[str]) -> bool:
+    has_date = any("date" in c for c in cols)
+    has_add = any("added" in c and "ticker" in c for c in cols)
+    has_rem = any("removed" in c and "ticker" in c for c in cols)
+    return has_date and has_add and has_rem
+
+
+def _select_wikipedia_table(
+    html_text: str,
+    table_id: str,
+    matcher: Callable[[list[str]], bool],
+    label: str,
+) -> tuple[pd.DataFrame, list[str]]:
+    """Select a Wikipedia HTML table by ``id`` first, else scan all tables by flattened columns."""
+    try:
+        id_tables = pd.read_html(StringIO(html_text), attrs={"id": table_id}, flavor="lxml")
+    except ValueError:
+        id_tables = []
+    except Exception as exc:
+        raise RuntimeError(
+            f"Failed to parse HTML tables from Wikipedia S&P 500 page: {exc}"
+        ) from exc
+
+    for tbl in id_tables:
+        if tbl.empty:
+            continue
+        cols = _flatten_html_columns(tbl)
+        if matcher(cols):
+            out = tbl.copy()
+            out.columns = pd.Index(cols)
+            return out, cols
+
+    try:
+        all_tables = pd.read_html(StringIO(html_text), flavor="lxml")
+    except Exception as exc:
+        raise RuntimeError(
+            f"Failed to parse HTML tables from Wikipedia S&P 500 page: {exc}"
+        ) from exc
+
+    for tbl in all_tables:
+        if tbl.empty:
+            continue
+        cols = _flatten_html_columns(tbl)
+        if matcher(cols):
+            out = tbl.copy()
+            out.columns = pd.Index(cols)
+            return out, cols
+
+    raise RuntimeError(
+        f"Wikipedia S&P 500 page missing expected {label} table "
+        f"(checked id='{table_id}' and {len(all_tables)} total HTML table(s))."
+    )
+
+
 def parse_wikipedia_gics_map(html_text: str) -> dict[str, dict[str, str]]:
     """Parse current S&P 500 constituents table (Symbol, Security, GICS Sector/Sub-Industry)."""
-    tables = pd.read_html(StringIO(html_text))
-    if not tables:
-        raise RuntimeError("No HTML tables found when parsing Wikipedia S&P 500 constituents.")
-    const_tbl = tables[0].copy()
-    cols = [str(c).strip().lower() for c in const_tbl.columns]
-    const_tbl.columns = pd.Index(cols)
+    const_tbl, cols = _select_wikipedia_table(
+        html_text=html_text,
+        table_id="constituents",
+        matcher=_is_constituents_columns,
+        label="Constituents",
+    )
 
     sym_col = next((c for c in cols if "symbol" in c or "ticker" in c), None)
     sec_col = next((c for c in cols if "gics sector" in c or c == "sector"), None)
@@ -314,6 +384,7 @@ def patch_membership_gap_from_wikipedia(
     heldout_end: str,
     patch_log_path: Path,
     html_text: str | None = None,
+    changes_html_text: str | None = None,
 ) -> tuple[pd.DataFrame, str]:
     """Extend fja05680 S&P 500 snapshots to ``heldout_end`` (fails loudly on fetch/parse error)."""
     hist_df = pd.read_csv(raw_hist_csv)
@@ -323,29 +394,25 @@ def patch_membership_gap_from_wikipedia(
     target_end = pd.Timestamp(heldout_end)
 
     applied_changes: list[dict[str, str]] = []
-    raw_html = html_text if html_text is not None else _fetch_wikipedia_sp500_html()
+    constituents_html = (
+        html_text if html_text is not None else _fetch_wikipedia_sp500_html(WIKIPEDIA_SP500_URL)
+    )
     fetch_status = "not_needed"
 
     if last_snap_date < target_end:
-        try:
-            tables = pd.read_html(StringIO(raw_html))
-        except Exception as exc:
-            raise RuntimeError(
-                f"Failed to parse HTML tables from Wikipedia S&P 500 page: {exc}"
-            ) from exc
-        if len(tables) < 2 or tables[1].empty:
-            raise RuntimeError(
-                "Wikipedia S&P 500 page missing expected Changes table (table index 1); "
-                "cannot patch trailing membership gap."
-            )
-        changes_tbl = tables[1].copy()
-        cols = [
-            "_".join(str(c) for c in col).strip().lower()
-            if isinstance(col, tuple)
-            else str(col).strip().lower()
-            for col in changes_tbl.columns
-        ]
-        changes_tbl.columns = pd.Index(cols)
+        if changes_html_text is not None:
+            raw_changes_html = changes_html_text
+        elif html_text is not None:
+            raw_changes_html = html_text
+        else:
+            raw_changes_html = _fetch_wikipedia_sp500_html(WIKIPEDIA_SP500_CHANGES_URL)
+
+        changes_tbl, cols = _select_wikipedia_table(
+            html_text=raw_changes_html,
+            table_id="changes",
+            matcher=_is_changes_columns,
+            label="Changes",
+        )
         date_col = next((c for c in cols if "date" in c), None)
         add_col = next((c for c in cols if "added" in c and "ticker" in c), None)
         rem_col = next((c for c in cols if "removed" in c and "ticker" in c), None)
@@ -401,7 +468,8 @@ def patch_membership_gap_from_wikipedia(
         "",
         f"- **Base file:** `{raw_hist_csv.name}` (last snapshot `{last_snap_iso}`)",
         f"- **Target held-out end:** `{target_end.date().isoformat()}`",
-        f"- **Source:** {WIKIPEDIA_SP500_URL}",
+        f"- **Constituents source:** {WIKIPEDIA_SP500_URL}",
+        f"- **Changes source:** {WIKIPEDIA_SP500_CHANGES_URL}",
         f"- **Status:** `{fetch_status}`",
         f"- **Applied changes in gap:** `{len(applied_changes)}`",
         "",
@@ -412,7 +480,7 @@ def patch_membership_gap_from_wikipedia(
         for ch in applied_changes:
             lines.append(f"| {ch['date']} | {ch['added']} | {ch['removed']} |")
     patch_log_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    return hist_df.sort_values("date").reset_index(drop=True), raw_html
+    return hist_df.sort_values("date").reset_index(drop=True), constituents_html
 
 
 # ---------------------------------------------------------------------------

@@ -215,6 +215,105 @@ def test_patch_membership_gap_fails_loudly_and_parses_valid_html(tmp_path: Path)
     assert "NEW1" in log_md.read_text(encoding="utf-8")
 
 
+def test_wikipedia_parser_handles_navbox_before_changes_and_two_level_headers(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Fetches constituents & changes from separate URLs, skipping navboxes & 2-level headers."""
+    ho_mod = _load_script_module("run_heldout_wikinav", "scripts/run_heldout.py")
+    raw_csv = tmp_path / "hist.csv"
+    raw_csv.write_text('date,tickers\n2026-08-18,"AEP,OLD1,XOM"\n', encoding="utf-8")
+
+    # Separate constituents (navbox + id="constituents") and changes (navbox + id="changes") pages
+    const_html_ids = """
+    <html><body>
+      <table>
+        <tr><th>vteS&amp;P 500 companies</th><th>vteS&amp;P 500 companies</th></tr>
+        <tr><td>Navbox row</td><td>Links</td></tr>
+      </table>
+      <table id="constituents">
+        <thead><tr>
+          <th>Symbol</th><th>Security</th><th>GICS Sector</th><th>GICS Sub-Industry</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td>AEP</td><td>American Electric Power</td>
+            <td>Utilities</td><td>Electric Utilities</td>
+          </tr>
+          <tr><td>NEW1</td><td>New Util Corp</td><td>Utilities</td><td>Electric Utilities</td></tr>
+        </tbody>
+      </table>
+    </body></html>
+    """
+    changes_html_ids = """
+    <html><body>
+      <table>
+        <tr><th>vteS&amp;P 500 companies</th><th>vteS&amp;P 500 companies.1</th></tr>
+        <tr><td>Mid-page navbox</td><td>Links</td></tr>
+      </table>
+      <table id="changes">
+        <thead>
+          <tr>
+            <th rowspan="2">Effective Date</th>
+            <th colspan="2">Added</th>
+            <th colspan="2">Removed</th>
+            <th rowspan="2">Reason</th>
+          </tr>
+          <tr>
+            <th>Ticker</th><th>Security</th><th>Ticker</th><th>Security</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>September 22, 2026</td><td>NEW1</td><td>New Util Corp</td>
+            <td>OLD1</td><td>Old Corp</td><td>Market cap change</td>
+          </tr>
+        </tbody>
+      </table>
+    </body></html>
+    """
+
+    fetched_urls: list[str] = []
+
+    def _mock_fetch_split(url: str = ho_mod.WIKIPEDIA_SP500_URL, **_kw: Any) -> str:
+        fetched_urls.append(url)
+        if url == ho_mod.WIKIPEDIA_SP500_CHANGES_URL:
+            return changes_html_ids
+        assert url == ho_mod.WIKIPEDIA_SP500_URL
+        return const_html_ids
+
+    monkeypatch.setattr(ho_mod, "_fetch_wikipedia_sp500_html", _mock_fetch_split)
+    patch_md = tmp_path / "patch_ids.md"
+    snaps, const_out = ho_mod.patch_membership_gap_from_wikipedia(
+        raw_hist_csv=raw_csv,
+        heldout_end="2026-11-30",
+        patch_log_path=patch_md,
+    )
+    assert fetched_urls == [ho_mod.WIKIPEDIA_SP500_URL, ho_mod.WIKIPEDIA_SP500_CHANGES_URL]
+    gics_map = ho_mod.parse_wikipedia_gics_map(const_out)
+    assert set(gics_map.keys()) == {"AEP", "NEW1"}
+    assert gics_map["NEW1"]["gics_sector"] == "Utilities"
+    assert len(snaps) == 2
+    assert set(str(snaps.iloc[-1]["tickers"]).split(",")) == {"AEP", "NEW1", "XOM"}
+    log_txt = patch_md.read_text(encoding="utf-8")
+    assert ho_mod.WIKIPEDIA_SP500_URL in log_txt
+    assert ho_mod.WIKIPEDIA_SP500_CHANGES_URL in log_txt
+
+    # Same split pages WITHOUT id attributes -> column-header fallback still skips navboxes
+    const_no_id = const_html_ids.replace(' id="constituents"', "")
+    changes_no_id = changes_html_ids.replace(' id="changes"', "")
+    gics_map_fb = ho_mod.parse_wikipedia_gics_map(const_no_id)
+    assert set(gics_map_fb.keys()) == {"AEP", "NEW1"}
+    snaps_fb, _ = ho_mod.patch_membership_gap_from_wikipedia(
+        raw_hist_csv=raw_csv,
+        heldout_end="2026-11-30",
+        patch_log_path=tmp_path / "patch_fb.md",
+        html_text=const_no_id,
+        changes_html_text=changes_no_id,
+    )
+    assert len(snaps_fb) == 2
+    assert set(str(snaps_fb.iloc[-1]["tickers"]).split(",")) == {"AEP", "NEW1", "XOM"}
+
+
 def test_classify_heldout_entrants_handles_new_and_recycled_cik(tmp_path: Path) -> None:
     """Held-out entrants (KVUE, SIC fallback, recycled CEG new CIK) are classified metadata-only."""
     ho_mod = _load_script_module("run_heldout_entmod", "scripts/run_heldout.py")
@@ -1047,10 +1146,10 @@ def test_mocked_end_to_end_heldout_pipeline_matches_dashboard_contract(
         tmp_path / "data" / "processed" / "backtest_dev" / "trades_bh.parquet", index=False
     )
 
-    # Synthetic Wikipedia HTML (constituents + changes table covering 2026-08-18 -> 2026-11-30)
-    wiki_html = (
+    # Separate synthetic Wikipedia pages (constituents + Historical_components changes)
+    wiki_const_html = (
         "<html><body>"
-        "<table><tr><th>Symbol</th><th>Security</th>"
+        '<table id="constituents"><tr><th>Symbol</th><th>Security</th>'
         "<th>GICS Sector</th><th>GICS Sub-Industry</th></tr>"
         "<tr><td>AEP</td><td>American Electric Power</td>"
         "<td>Utilities</td><td>Electric Utilities</td></tr>"
@@ -1066,10 +1165,18 @@ def test_mocked_end_to_end_heldout_pipeline_matches_dashboard_contract(
         "<td>Consumer Staples</td><td>Household Products</td></tr>"
         "<tr><td>KO</td><td>Coca-Cola</td>"
         "<td>Consumer Staples</td><td>Soft Drinks</td></tr>"
-        "</table>"
-        "<table><tr><th>Date</th><th>Added Ticker</th><th>Removed Ticker</th></tr>"
-        "<tr><td>2026-09-15</td><td>CEG</td><td></td></tr>"
         "</table></body></html>"
+    )
+    wiki_changes_html = (
+        "<html><body>"
+        '<table id="changes"><thead>'
+        '<tr><th rowspan="2">Effective Date</th><th colspan="2">Added</th>'
+        '<th colspan="2">Removed</th></tr>'
+        "<tr><th>Ticker</th><th>Security</th><th>Ticker</th><th>Security</th></tr>"
+        "</thead><tbody>"
+        "<tr><td>September 15, 2026</td><td>CEG</td><td>Constellation Energy</td>"
+        "<td></td><td></td></tr>"
+        "</tbody></table></body></html>"
     )
 
     # Synthetic prices (2021-01-04 -> 2026-11-30): cointegrated AEP/DUK and PG/KO swings
@@ -1109,7 +1216,16 @@ def test_mocked_end_to_end_heldout_pipeline_matches_dashboard_contract(
         return synth_prices.get(sym, pd.DataFrame())
 
     # Monkeypatch external boundaries ONLY (all core logic runs unmodified)
-    monkeypatch.setattr(ho_mod, "_fetch_wikipedia_sp500_html", lambda *_a, **_kw: wiki_html)
+    e2e_wiki_urls: list[str] = []
+
+    def _mock_e2e_wiki(url: str = ho_mod.WIKIPEDIA_SP500_URL, **_kw: Any) -> str:
+        e2e_wiki_urls.append(url)
+        if url == ho_mod.WIKIPEDIA_SP500_CHANGES_URL:
+            return wiki_changes_html
+        assert url == ho_mod.WIKIPEDIA_SP500_URL
+        return wiki_const_html
+
+    monkeypatch.setattr(ho_mod, "_fetch_wikipedia_sp500_html", _mock_e2e_wiki)
     monkeypatch.setattr(
         ho_mod,
         "fetch_sec_company_tickers_map",
@@ -1258,6 +1374,7 @@ def test_mocked_end_to_end_heldout_pipeline_matches_dashboard_contract(
         n_bootstrap_override=50,
         n_placebo_reps_override=10,
     )
+    assert e2e_wiki_urls == [ho_mod.WIKIPEDIA_SP500_URL, ho_mod.WIKIPEDIA_SP500_CHANGES_URL]
 
     # 3) Verify dashboard held-out loader & EVERY column/key contract across Tabs 1, 2, 3, and 5
     ho_docs = tmp_path / "docs" / "heldout"
