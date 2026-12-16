@@ -1,0 +1,115 @@
+{
+  "pre_registered_primary_rule": "bh",
+  "fallback_rule": "naive",
+  "min_dev_trades_required": 50,
+  "bh_max_dev_trades_across_12_grid": 107,
+  "bh_qualifying_settings_count": 6,
+  "fallback_triggered": false,
+  "active_primary_rule": "bh",
+  "selected_z_in": 2.0,
+  "selected_z_out": 0.0,
+  "selected_z_stop": 4.0,
+  "selected_n_trades": 68,
+  "selected_ann_sharpe": 0.03928186171381242,
+  "selected_daily_sharpe": 0.0024745246935804085,
+  "selected_cagr": 0.005415871572027164,
+  "selected_max_drawdown": -0.0038125541365784388,
+  "selected_ann_turnover": 0.6179914213366784,
+  "total_selection_trials_logged": 36,
+  "winner_max_single_stock_abs_net_exp": 0.09721090108622428,
+  "winner_n_stop_outs": 11,
+  "winner_stop_out_rate": 0.16176470588235295,
+  "winner_n_delistings": 0,
+  "winner_exit_reason_counts": {
+    "EXIT_TIME_STOP": 50,
+    "EXIT_STOP_LOSS": 11,
+    "EXIT_WINDOW_END": 4,
+    "EXIT_MEAN_REVERT": 3
+  },
+  "bh_trade_counts_by_setting": [
+    {
+      "z_in": 1.5,
+      "z_out": 0.0,
+      "z_stop": 3.0,
+      "n_trades": 82,
+      "ann_sharpe": 0.01715805645315444
+    },
+    {
+      "z_in": 1.5,
+      "z_out": 0.0,
+      "z_stop": 4.0,
+      "n_trades": 106,
+      "ann_sharpe": -0.17160208301961505
+    },
+    {
+      "z_in": 1.5,
+      "z_out": 0.5,
+      "z_stop": 3.0,
+      "n_trades": 83,
+      "ann_sharpe": -0.0897608732007694
+    },
+    {
+      "z_in": 1.5,
+      "z_out": 0.5,
+      "z_stop": 4.0,
+      "n_trades": 107,
+      "ann_sharpe": -0.2523936533272136
+    },
+    {
+      "z_in": 2.0,
+      "z_out": 0.0,
+      "z_stop": 3.0,
+      "n_trades": 43,
+      "ann_sharpe": -0.08413363434927888
+    },
+    {
+      "z_in": 2.0,
+      "z_out": 0.0,
+      "z_stop": 4.0,
+      "n_trades": 68,
+      "ann_sharpe": 0.03928186171381242
+    },
+    {
+      "z_in": 2.0,
+      "z_out": 0.5,
+      "z_stop": 3.0,
+      "n_trades": 43,
+      "ann_sharpe": -0.2963604936562329
+    },
+    {
+      "z_in": 2.0,
+      "z_out": 0.5,
+      "z_stop": 4.0,
+      "n_trades": 68,
+      "ann_sharpe": -0.11666350654647466
+    },
+    {
+      "z_in": 2.5,
+      "z_out": 0.0,
+      "z_stop": 3.0,
+      "n_trades": 26,
+      "ann_sharpe": -0.1311622657294938
+    },
+    {
+      "z_in": 2.5,
+      "z_out": 0.0,
+      "z_stop": 4.0,
+      "n_trades": 42,
+      "ann_sharpe": 0.04966905944303694
+    },
+    {
+      "z_in": 2.5,
+      "z_out": 0.5,
+      "z_stop": 3.0,
+      "n_trades": 26,
+      "ann_sharpe": -0.1311622657294938
+    },
+    {
+      "z_in": 2.5,
+      "z_out": 0.5,
+      "z_stop": 4.0,
+      "n_trades": 42,
+      "ann_sharpe": 0.050532976218624126
+    }
+  ]
+}

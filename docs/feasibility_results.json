@@ -1,0 +1,117 @@
+{
+  "project": "when-pairs-break",
+  "dev_cutoff_enforced": "2021-12-31",
+  "checks": [
+    {
+      "check": "P2-1 Membership",
+      "sources": {
+        "wikipedia_constituents": {
+          "ok": true,
+          "current_total": 503,
+          "target_sector_current_counts": {
+            "Utilities": 30,
+            "Energy": 21,
+            "Financials_Banks": 31
+          }
+        },
+        "github_fja05680_updated": {
+          "ok": true,
+          "rows": 2720,
+          "min_date": "1996-01-02",
+          "max_date": "2026-08-18",
+          "unique_tickers_seen_2010_2021": 759,
+          "historical_removed_tickers_2010_2021": 341
+        },
+        "github_hanshof_alt": {
+          "reachable": true,
+          "status": 200,
+          "checked_url": "https://raw.githubusercontent.com/hanshof/sp500_constituents/main/sp_500_historical_components.csv",
+          "wiki_ref": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies#Selected_changes_to_the_list_of_S&P_500_components"
+        }
+      },
+      "pass": true,
+      "note": "Full 2010-2026 PIT coverage confirmed"
+    },
+    {
+      "check": "P2-2 Price coverage (dev 2010-2021)",
+      "current_3sector_total": 82,
+      "current_3sector_found_yf": 81,
+      "current_3sector_coverage_pct": 98.78,
+      "current_3sector_missing_post2021_ipos": [
+        "CEG"
+      ],
+      "removed_probe_total": 40,
+      "removed_probe_found_yf": 13,
+      "removed_probe_missing_entirely_count": 27,
+      "removed_probe_missing_entirely_pct": 67.5,
+      "removed_probe_truncated_exit_count": 0,
+      "stooq_crosscheck": {
+        "ok_of_3": 0,
+        "status": "blocked_js_challenge"
+      },
+      "estimated_historical_coverage_pct": 78.9,
+      "fred_dtb3": {
+        "ok": true,
+        "dev_rows": 3003,
+        "min_date": "2010-01-04",
+        "max_date": "2021-12-31"
+      },
+      "pass": false
+    },
+    {
+      "check": "P2-3 EDGAR access (20 companies, dev 2010-2021)",
+      "sampled_companies": 20,
+      "index_and_items_ok": 17,
+      "fulltext_ok": 17,
+      "exhibit_99_1_detected_in_sample": 7,
+      "total_dev_8k_seen": 1024,
+      "top_item_counts": {
+        "9.01": 815,
+        "8.01": 315,
+        "7.01": 292,
+        "2.02": 290,
+        "5.02": 164,
+        "1.01": 131,
+        "5.07": 73,
+        "2.03": 47,
+        "5.03": 32,
+        "1.02": 15
+      },
+      "errors": [
+        "APO: no eligible dev 8-K found",
+        "BAC: no eligible dev 8-K found",
+        "BLK: no eligible dev 8-K found"
+      ],
+      "pass": false
+    },
+    {
+      "check": "P2-4 Financial PhraseBank (Sentences_75Agree) & Loughran-McDonald",
+      "phrasebank": {
+        "ok": true,
+        "source": "https://huggingface.co/datasets/takala/financial_phrasebank/resolve/main/data/FinancialPhraseBank-v1.0.zip",
+        "member": "FinancialPhraseBank-v1.0/Sentences_75Agree.txt",
+        "rows": 3453,
+        "label_counts": {
+          "neutral": 2146,
+          "positive": 887,
+          "negative": 420
+        }
+      },
+      "loughran_mcdonald_page": {
+        "ok": true,
+        "status": 200
+      },
+      "pass": true
+    },
+    {
+      "check": "P2-5 Compute (BERT fine-tuning budget <= 2h on Colab / local)",
+      "torch_version": "2.15.0",
+      "local_device": "mps",
+      "mps_available": true,
+      "proxy_12layer_matmul_ms_warm": 19.93,
+      "estimated_4epochs_minutes_local": 5.02,
+      "estimated_4epochs_minutes_colab_t4": "< 5 min (604 steps, bs=16, max_len=128)",
+      "pass": true
+    }
+  ]
+}

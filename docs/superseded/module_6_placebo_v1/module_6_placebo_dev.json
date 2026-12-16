@@ -1,0 +1,86 @@
+{
+  "rule": "naive",
+  "n_vetoed_episodes": 21,
+  "n_vetoed_signal_days": 80,
+  "n_reps": 1000,
+  "mean_realized_placebo_skips": 20.919,
+  "underpowered_below_20_gate": false,
+  "diagnostic_label": "primary_powered_test",
+  "base_ann_sharpe": -0.915918250210255,
+  "veto_ann_sharpe": -0.9143465078557621,
+  "sharpe_diff_veto_minus_base": 0.0015717423544928666,
+  "paired_bootstrap_sharpe_diff": {
+    "point_estimate": 0.0015717423544928666,
+    "ci_low": -0.05167805230827459,
+    "ci_high": 0.05366773749895523,
+    "p_value_two_sided": 0.9496,
+    "std_error": 0.026326316705245892,
+    "n_resamples": 10000,
+    "block_len": 20.0,
+    "seed": 42,
+    "annualized": true
+  },
+  "placebo_sharpe_mean": -0.9453087953385342,
+  "placebo_sharpe_p05": -0.972965283658844,
+  "placebo_sharpe_p50": -0.9449177097960207,
+  "placebo_sharpe_p95": -0.9182112773608311,
+  "veto_sharpe_placebo_percentile": 97.0,
+  "beats_placebo_p95": true,
+  "base_max_drawdown": -0.12715662813572048,
+  "veto_max_drawdown": -0.1253436249661991,
+  "placebo_mdd_p50": -0.13001410075181663,
+  "placebo_mdd_p95": -0.1258251262639464,
+  "veto_mdd_placebo_percentile": 97.1,
+  "base_stop_out_net_pnl": -0.56566708022406,
+  "veto_stop_out_net_pnl": -0.5610614217959153,
+  "placebo_stop_out_pnl_p50": -0.5603713789279714,
+  "placebo_stop_out_pnl_p95": -0.5591116616675438,
+  "veto_stop_out_pnl_placebo_percentile": 24.9,
+  "cell_match_rates": {
+    "exact_sector_month_tercile": 0.8571,
+    "fallback_sector_month": 0.1429,
+    "fallback_sector_window_tercile": 0.0,
+    "fallback_sector_window": 0.0,
+    "fallback_global": 0.0
+  },
+  "verdict": "inconclusive",
+  "reason": "does_not_meet_both_placebo_p95_and_ci_gt_zero_criteria",
+  "spec_decision_rule_verbatim": "Supported if the veto beats the placebo 95th percentile and the bootstrap CI excludes 0",
+  "period": "development_only_2010_2021",
+  "evaluated_tau": -0.1,
+  "veto_grid_decision": {
+    "rule": "naive",
+    "min_vetoed_episodes_required": 20,
+    "tau_grid": [
+      -0.1,
+      -0.2,
+      -0.3,
+      -0.4,
+      -0.5
+    ],
+    "n_tau_trials": 5,
+    "qualifying_taus": [
+      -0.1
+    ],
+    "selected_tau": -0.1,
+    "underpowered_below_20_gate": false,
+    "diagnostic_tau_if_underpowered": -0.1
+  },
+  "secondary_bh_decision": {
+    "rule": "bh",
+    "min_vetoed_episodes_required": 20,
+    "tau_grid": [
+      -0.1,
+      -0.2,
+      -0.3,
+      -0.4,
+      -0.5
+    ],
+    "n_tau_trials": 5,
+    "qualifying_taus": [],
+    "selected_tau": null,
+    "underpowered_below_20_gate": true,
+    "diagnostic_tau_if_underpowered": -0.1
+  },
+  "cumulative_selection_trials_in_mlflow": 77
+}

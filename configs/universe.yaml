@@ -1,0 +1,183 @@
+seed: 42
+sectors:
+  active:
+    - Utilities
+    - Financials_Banks
+    - Consumer_Staples
+  primary:
+    - Utilities
+    - Energy
+    - Financials_Banks
+  replacement:
+    - Consumer_Staples  # sole pre-named replacement (REITs permanently dropped)
+  dropped_survivorship_case_study:
+    - Energy  # dropped under 30% rule (36.36% mean window ticker missing, 59.37% pair missing)
+
+pit_sector_rules:
+  method: "static_verified_sector_plus_listed_exceptions_with_snapshot_invariance_check"
+  reclassification_entries:
+    # S&P Dow Jones Indices / MSCI GICS 2023 structural revision effective after market close
+    # Friday 2023-03-17 (first trading day in Consumer Staples: Monday 2023-03-20).
+    DG:
+      from_sector: "Consumer Discretionary"
+      to_sector: "Consumer_Staples"
+      effective_from_date: "2023-03-20"
+    DLTR:
+      from_sector: "Consumer Discretionary"
+      to_sector: "Consumer_Staples"
+      effective_from_date: "2023-03-20"
+    TGT:
+      from_sector: "Consumer Discretionary"
+      to_sector: "Consumer_Staples"
+      effective_from_date: "2023-03-20"
+  reclassification_cutoffs:
+    CVS:
+      from_sector: "Consumer_Staples"
+      to_sector: "Health Care"
+      cutoff_date: "2018-09-24"  # Staples only strictly before this date
+  fixed_overrides:
+    OKE: "Energy"
+    EQT: "Energy"
+    QEP: "Energy"
+    WEC: "Utilities"
+    NU: "Utilities"  # Northeast Utilities (2010 wiki typo Energy -> Utilities; renamed ES in 2015)
+  multi_entity_splits:
+    GAS:
+      - entity_id: "GAS__0000072020"
+        cik: "0000072020"
+        company_name: "NICOR Inc."
+        sector: "Utilities"
+        start_date: "2010-01-01"
+        end_date: "2011-12-12"
+      - entity_id: "GAS__0001004155"
+        cik: "0001004155"
+        company_name: "AGL Resources Inc."
+        sector: "Utilities"
+        start_date: "2011-12-13"
+        end_date: "2016-07-01"
+  verified_renames_and_successors:
+    BBT:
+      mapped_ticker: "TFC"
+      cik: "0000092230"
+      basis: "same_cik_continuity"
+    BHGE:
+      mapped_ticker: "BKR"
+      cik: "0001701605"
+      basis: "same_cik_continuity"
+    KFT:
+      mapped_ticker: "MDLZ"
+      cik: "0001103982"
+      basis: "same_cik_continuity"
+    NU:
+      mapped_ticker: "ES"
+      cik: "0000072741"
+      basis: "same_cik_continuity"
+    HFC:
+      mapped_ticker: "DINO"
+      old_cik: "0000048039"
+      successor_cik: "0001915657"
+      basis: "edgar_8k12b_2022_03_14_and_continuous_yfinance"
+
+gics_filter:
+  Utilities:
+    sector: "Utilities"
+  Energy:
+    sector: "Energy"
+  Financials_Banks:
+    sector: "Financials"
+    sub_industries_exact:
+      - "Diversified Banks"
+      - "Regional Banks"
+  Consumer_Staples:
+    sector: "Consumer Staples"
+  historical_removed_sic_mapping:
+    Utilities:
+      exact_codes: [4911, 4924, 4931, 4932, 4939, 4941, 4961, 4971]
+    Energy:
+      exact_codes: [1311, 1381, 1382, 1389, 2911, 4612, 4613, 4922]
+    Financials_Banks:
+      code_ranges: [[6020, 6036]]
+      exclude_asset_managers_and_custody_banks: true
+    Consumer_Staples:
+      code_ranges: [[2000, 2099], [2100, 2199], [2840, 2844], [5140, 5149]]
+      exact_codes: [5331, 5411, 5912]
+      flag_gics_sector_changers_for_manual_review: true
+    manual_check_codes: [4923]
+    disclose_sic_gics_mismatch: true
+
+p2_2_coverage:
+  status: "closed"
+  decision_date: "2026-12-15"
+  stooq_probe_outcome: "0/12 recovered (none of SIVB, SBNY, FRC, CMA, PXD, MRO, HES, CTRA, COG, NBL, CXO available; NFX recycled to unrelated ETF; XOM control found; scripted CSV returns Access denied; AEP merge gate skipped because 0 files merged)"
+  sector_decision: "Energy dropped (36.36% > 30%) and retained as README survivorship case study; Consumer_Staples activated (16.83% pre-v1.1 / 17.30% v1.1 <= 30%)"
+  timebox_hours: 48
+  wrds_crsp_available: false
+  manual_stooq_dir: "data/manual_prices"
+  drop_threshold_pct: 30.0
+  primary_limitation_missing_threshold_pct: 20.0
+  drop_metric: "mean_formation_window_ticker_missing_rate"
+  formulas:
+    mean_formation_window_ticker_missing_rate: "(1 / W) * sum_{w=1..W} (missing_entirely_in_w / (members_on_form_end_in_w - insufficient_history_ipo_in_w))"
+    pooled_unique_ticker_missing_rate: "unique_missing_entirely_2010_2021 / unique_sector_members_2010_2021"
+    mean_formation_window_pair_missing_rate: "(1 / W) * sum_{w=1..W} (candidate_pairs_with_at_least_one_missing_leg_in_w / total_within_sector_candidate_pairs_in_w)"
+  replacement_rule:
+    trigger: "If any primary sector exceeds drop_threshold_pct (30%), drop it from primary analysis (report as survivorship case study in README) and replace with Consumer_Staples if Consumer_Staples <= 30%."
+    if_more_than_one_dropped: "Run with remaining qualifying sectors; no further replacements."
+    readme_disclosures:
+      - "Retained sectors with >20% missing-entirely rate stated in README summary as primary limitation."
+      - "Dropping high-attrition sectors likely makes results more favourable than for the market as a whole."
+      - "Conclusions are limited to the sectors studied."
+  eligibility:
+    formation_membership_date: "form_end"
+    max_missing_days_in_formation: 5
+    fill_method: "forward_fill_only"
+    no_signal_or_fill_on_ffill_day: true
+    require_trading_window_data: false
+    insufficient_history_ipo_rule: "Excluded from missing_entirely only when first trading date (IPO/spin-off, confirmed from EDGAR/listing record) > form_start; otherwise stays missing_entirely."
+  identity_and_renames:
+    entity_id: "SEC_CIK_within_membership_window"
+    exclude_recycled_tickers: true
+    renames_by_cik_continuity_only: true
+  removal_reason_window_days:
+    before_removal: 180
+    after_removal: 90
+  removal_reason_priority:
+    - "8-K item 1.03 -> bankrupt_or_failed"
+    - "Target-side forms only (25, 15, DEFM14A, SC TO-T, 8-K item 3.01; NO S-4) -> acquired_or_merged"
+    - "Still-active CIK (10-K/10-Q >180d post-removal) -> demotion_or_other"
+    - "Otherwise -> unknown"
+  report_retroactive_survivorship_separately: true
+
+periods:
+  development_start: "2010-01-01"
+  development_end: "2021-12-31"
+  heldout_start: "2022-01-01"
+  heldout_end: "2026-11-30"
+
+walkforward:
+  formation_months: 12
+  trading_months: 6
+  step_months: 6
+
+sources:
+  pit_membership:
+    repo: "fja05680/sp500"
+    commit_sha: "a2430f2af0c79ddf0748e91de11bdeb1616ab5a7"
+    filename: "S&P 500 Historical Components & Changes (Updated).csv"
+    raw_local_path: "data/raw/fja05680_sp500_historical.csv"
+  prices_primary: "yfinance"
+  prices_manual_gap_fill: "stooq_manual_csv"
+  stooq_overlap_check_ticker: "AEP"
+  risk_free_fred_series: "DTB3"
+  risk_free_manual_csv: "data/raw/fred_DTB3.csv"
+  risk_free_allowed_freeze_sources: ["fred_DTB3", "fred_DTB3_manual"]
+  calendar: "SPY_frozen_dev_trading_dates"
+  price_qc:
+    flag_single_day_move_gt_pct: 50.0
+    auto_remove_flagged_moves: false
+    reject_and_log_non_positive_cells: true
+    max_interior_ffill_days: 5
+    whole_gap_gt_max_stays_nan: true
+    never_ffill_after_last_real_price: true
+    shared_open_close_adjustment_basis: true
+    verify_stooq_vs_yf_overlap_before_merge: true

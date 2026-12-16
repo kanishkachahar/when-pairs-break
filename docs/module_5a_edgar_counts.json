@@ -1,0 +1,76 @@
+{
+  "dev_cutoff": "2021-12-31",
+  "max_filing_date_observed": "2021-12-23",
+  "max_usable_open_date_observed": "2021-12-27",
+  "cutoff_check_passed": true,
+  "unique_ciks_queried": 76,
+  "raw_filings_indexed_before_dedup_merge": 6807,
+  "raw_filings_fetched_ok": 6807,
+  "raw_filings_failed_http": 0,
+  "merged_dedup_events": 6605,
+  "events_with_ex99_1": 2396,
+  "total_eligible_sentences": 279297,
+  "unique_eligible_sentences": 200440,
+  "domain_blind_sentences_exported": 180,
+  "ipw_weight_sum": 200440.0,
+  "sec_network_requests": 0,
+  "sec_cache_hits": 0,
+  "events_by_year": {
+    "2010": 6,
+    "2011": 637,
+    "2012": 640,
+    "2013": 541,
+    "2014": 504,
+    "2015": 701,
+    "2016": 615,
+    "2017": 675,
+    "2018": 437,
+    "2019": 521,
+    "2020": 635,
+    "2021": 693
+  },
+  "events_by_item": {
+    "1.01": 608,
+    "1.02": 101,
+    "1.03": 3,
+    "2.02": 2299,
+    "2.05": 52,
+    "2.06": 45,
+    "4.02": 3,
+    "5.02": 1376,
+    "8.01": 2780
+  },
+  "domain_strata_summary": [
+    {
+      "stratum": "distress_restructure_nonreliance",
+      "N_stratum": 3297,
+      "n_sampled": 36,
+      "ipw_weight": 91.58333333333333
+    },
+    {
+      "stratum": "earnings_results",
+      "N_stratum": 103401,
+      "n_sampled": 36,
+      "ipw_weight": 2872.25
+    },
+    {
+      "stratum": "material_agreements",
+      "N_stratum": 11950,
+      "n_sampled": 36,
+      "ipw_weight": 331.94444444444446
+    },
+    {
+      "stratum": "officer_director_changes",
+      "N_stratum": 24227,
+      "n_sampled": 36,
+      "ipw_weight": 672.9722222222222
+    },
+    {
+      "stratum": "other_events",
+      "N_stratum": 57565,
+      "n_sampled": 36,
+      "ipw_weight": 1599.0277777777778
+    }
+  ],
+  "manifest_path": "data/EDGAR_MANIFEST.sha256"
+}

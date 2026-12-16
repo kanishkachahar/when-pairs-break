@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whenpairs"
+version = "0.1.0"
+description = "Walk-forward statistical arbitrage research engine with SEC 8-K filing sentiment"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "pyarrow>=15.0",
+    "scipy>=1.13",
+    "statsmodels>=0.14",
+    "scikit-learn>=1.5",
+    "yfinance>=0.2.40",
+    "curl_cffi>=0.7",
+    "requests>=2.32",
+    "lxml>=5.2",
+    "beautifulsoup4>=4.12",
+    "datasketch>=1.6",
+    "pyyaml>=6.0",
+    "mlflow>=2.14",
+    "matplotlib>=3.9",
+    "plotly>=5.22",
+    "streamlit>=1.36",
+    "torch>=2.3",
+    "transformers>=4.42",
+    "datasets>=2.20",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "ruff>=0.5",
+    "mypy>=1.10",
+    "types-PyYAML>=6.0",
+    "types-requests>=2.32",
+    "pre-commit>=3.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"app/*.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_unused_configs = true
+ignore_missing_imports = true
+disallow_untyped_defs = true
+check_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

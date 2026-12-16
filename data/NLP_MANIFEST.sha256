@@ -1,0 +1,7 @@
+# sha256  relpath  rows_or_bytes  extra
+080535a5777c42c7e29959b6dda368af63087f91f5b35b7cae10751489fe9ea3  data/processed/phrasebank_splits.parquet  rows=3448 bytes=517856
+0e1a06c4900fdae46091d031068601e3773ba067c7cecb5b0da1dcba5ce989a6  data/raw/nlp/FinancialPhraseBank-v1.0.zip  bytes=681890
+e2d1328682bab7d2187684fb9f5420bb730401c9eefc00daf835edd203f4859d  data/raw/nlp/Loughran-McDonald_MasterDictionary_1993-2025.csv  rows=86553 bytes=9093460
+ef413b08e2e7e2fb79c0f40295e5acedd2471d103cb2ce2df92653ff72504878  docs/domain_labels/domain_8k_key.csv  rows=180 bytes=37570
+173098e6683d941b2af2e41ee12166d28c5ef896164d52f6a45ed090d04599c4  docs/domain_labels/domain_8k_labelled.csv  rows=180 bytes=37525
+a830f86478ea62e1751e77129f5a25d2003fbde34489f8217dfa3a9a67de309b  data/models/m2_bert_best.pt  bytes=438004600

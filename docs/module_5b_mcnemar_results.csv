@@ -1,0 +1,10 @@
+dataset,weighting,model_a,model_b,acc_diff_a_minus_b,b_a_right_b_wrong,c_a_wrong_b_right,stat,p_value,method
+phrasebank_test,unweighted,M2_bert_calibrated,M0_tfidf_lr,0.083,51.0,8.0,29.8983,9.052391166525231e-09,exact_binomial_mcnemar
+domain_8k,unweighted,M2_bert_calibrated,M0_tfidf_lr,0.0111,15.0,13.0,0.0357,0.8505540192127228,exact_binomial_mcnemar
+domain_8k,ipw_weighted,M2_bert_calibrated,M0_tfidf_lr,0.0124,21547.2,19060.5,0.2537,0.7997448300140434,stratified_srs_horvitz_thompson_paired_z
+phrasebank_test,unweighted,M2_bert_calibrated,M1_loughran_mcdonald,0.2954,165.0,12.0,130.5311,1.5165403320076025e-35,exact_binomial_mcnemar
+domain_8k,unweighted,M2_bert_calibrated,M1_loughran_mcdonald,0.1556,36.0,8.0,16.5682,2.5448598648836196e-05,exact_binomial_mcnemar
+domain_8k,ipw_weighted,M2_bert_calibrated,M1_loughran_mcdonald,0.1496,41957.1,11979.1,2.8766,0.00402033516805413,stratified_srs_horvitz_thompson_paired_z
+phrasebank_test,unweighted,M0_tfidf_lr,M1_loughran_mcdonald,0.2124,141.0,31.0,69.0756,5.827889659702132e-18,exact_binomial_mcnemar
+domain_8k,unweighted,M0_tfidf_lr,M1_loughran_mcdonald,0.1444,38.0,12.0,12.5,0.00030586400160359517,exact_binomial_mcnemar
+domain_8k,ipw_weighted,M0_tfidf_lr,M1_loughran_mcdonald,0.1372,42036.0,14544.7,2.5295,0.011421891113225783,stratified_srs_horvitz_thompson_paired_z

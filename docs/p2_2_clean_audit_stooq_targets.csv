@@ -1,0 +1,60 @@
+ticker,sector,company_name,cik,status,first_dev_snap,last_dev_snap,removal_date,removal_reason,retroactive_survivorship,is_recycled_ticker
+AVP,Consumer_Staples,Avon Products,0000008868,missing_entirely,2010-01-06,2015-03-19,2015-03-23,acquired_or_merged,False,False
+CCE,Consumer_Staples,Coca-Cola Enterprises,0001491675,missing_entirely,2010-01-06,2016-05-24,2016-05-31,acquired_or_merged,False,False
+DF,Consumer_Staples,Dean Foods,0000931336,missing_entirely,2010-01-06,2013-05-17,2013-05-24,demotion_or_other,False,False
+GMCR,Consumer_Staples,Keurig Green Mountain,0000909954,missing_entirely,2014-03-24,2016-02-26,2016-03-03,acquired_or_merged,False,False
+HNZ,Consumer_Staples,Heinz (H.J.),,missing_entirely,2010-01-06,2013-06-06,2013-06-07,unknown,False,False
+K,Consumer_Staples,Kellogg's,0000055067,missing_entirely,2010-01-06,2021-12-20,,retroactive_post2021_delist,True,False
+KRFT,Consumer_Staples,Kraft Foods Group,0001545158,missing_entirely,2012-10-02,2015-07-02,2015-07-06,acquired_or_merged,False,False
+LO,Consumer_Staples,Lorillard Inc.,0001424847,missing_entirely,2010-01-06,2015-06-11,2015-06-12,acquired_or_merged,False,False
+MJN,Consumer_Staples,Mead Johnson,0001452575,missing_entirely,2010-01-06,2017-06-07,2017-06-15,acquired_or_merged,False,False
+RAI,Consumer_Staples,Reynolds American Inc.,0001275283,missing_entirely,2010-01-06,2017-07-20,2017-07-25,acquired_or_merged,False,False
+SVU,Consumer_Staples,Supervalu Inc.,0000095521,missing_entirely,2010-01-06,2012-04-30,2012-05-01,demotion_or_other,False,False
+SWY,Consumer_Staples,Safeway Inc.,0000086144,missing_entirely,2010-01-06,2015-01-15,2015-01-27,acquired_or_merged,False,False
+WBA,Consumer_Staples,Walgreens Boots Alliance,0001618921,missing_entirely,2010-01-06,2021-12-20,,retroactive_post2021_delist,True,False
+WFM,Consumer_Staples,Whole Foods Market,0000865436,missing_entirely,2010-01-06,2017-08-17,2017-08-28,acquired_or_merged,False,False
+ANDV,Energy,Andeavor,0000050104,missing_entirely,2010-01-06,2018-09-24,2018-10-01,acquired_or_merged,False,False
+APC,Energy,Anadarko Petroleum Corp,0000773910,missing_entirely,2010-01-06,2019-08-08,2019-08-09,acquired_or_merged,False,True
+BJS,Energy,BJ Services,0000864328,missing_entirely,2010-01-06,2010-04-21,2010-04-29,acquired_or_merged,False,False
+CAM,Energy,Cameron International Corp.,0000941548,missing_entirely,2010-01-06,2016-03-31,2016-04-04,acquired_or_merged,False,False
+CHK,Energy,Chesapeake Energy,0000895126,missing_entirely,2010-01-06,2018-03-16,2018-03-19,demotion_or_other,False,False
+COG,Energy,Cabot Oil & Gas,0000858470,missing_entirely,2010-01-06,2021-09-20,2021-10-04,demotion_or_other,False,False
+CPGX,Energy,Columbia Pipeline Group,0001629995,missing_entirely,2015-07-02,2016-06-27,2016-07-01,acquired_or_merged,False,False
+CTRA,Energy,Coterra,0000858470,missing_entirely,2021-10-04,2021-12-20,,retroactive_post2021_delist,True,False
+CXO,Energy,Concho Resources,0001358071,missing_entirely,2016-02-22,2021-01-07,2021-01-21,acquired_or_merged,False,False
+DNR,Energy,Denbury Resources Inc.,0000945764,missing_entirely,2010-01-06,2015-03-19,2015-03-23,demotion_or_other,False,False
+DO,Energy,Diamond Offshore Drilling,0000949039,missing_entirely,2010-01-06,2016-09-28,2016-10-03,demotion_or_other,False,False
+EP,Energy,El Paso Corp.,0001066107,missing_entirely,2010-01-06,2012-05-23,2012-05-25,acquired_or_merged,False,True
+ESV,Energy,Ensco plc,0000314808,missing_entirely,2012-07-31,2016-03-29,2016-03-30,demotion_or_other,False,False
+HES,Energy,Hess Corporation,0000004447,missing_entirely,2010-01-06,2021-12-20,,retroactive_post2021_delist,True,False
+HFC,Energy,HollyFrontier,0000048039,missing_entirely,2018-06-18,2021-05-14,2021-06-04,demotion_or_other,False,False
+MEE,Energy,Massey Energy Company,,missing_entirely,2010-01-06,2011-05-23,2011-06-02,unknown,False,False
+MRO,Energy,Marathon Oil,0000101778,missing_entirely,2010-01-06,2021-12-20,,retroactive_post2021_delist,True,False
+NBL,Energy,Noble Energy Inc,0000072207,missing_entirely,2010-01-06,2020-10-07,2020-10-12,acquired_or_merged,False,False
+NE,Energy,Noble Corp,0001458891,missing_entirely,2011-01-18,2015-07-15,2015-07-20,demotion_or_other,False,True
+NFX,Energy,Newfield Exploration Co,0000912750,missing_entirely,2010-12-20,2019-01-18,2019-02-15,acquired_or_merged,False,False
+PXD,Energy,Pioneer Natural Resources,0001038357,missing_entirely,2010-01-06,2021-12-20,,retroactive_post2021_delist,True,False
+QEP,Energy,QEP Resources,0001108827,missing_entirely,2010-07-01,2015-06-30,2015-07-01,demotion_or_other,False,False
+RDC,Energy,Rowan Cos.,,missing_entirely,2010-01-06,2014-08-13,2014-08-19,unknown,False,False
+SE,Energy,Spectra Energy Corp.,0001373835,missing_entirely,2010-01-06,2017-02-24,2017-02-27,acquired_or_merged,False,True
+SII,Energy,Smith International,0000721083,missing_entirely,2010-01-06,2010-08-19,2010-08-27,acquired_or_merged,False,True
+SUN,Energy,Sunoco Inc.,0001552275,missing_entirely,2010-01-06,2012-10-04,2012-10-05,demotion_or_other,False,False
+SWN,Energy,Southwestern Energy,0000007332,missing_entirely,2010-01-06,2017-03-30,2017-04-04,demotion_or_other,False,False
+WPX,Energy,"WPX Energy, Inc.",0001518832,missing_entirely,2012-01-03,2014-03-12,2014-03-24,demotion_or_other,False,False
+XEC,Energy,Cimarex Energy,0001168054,missing_entirely,2014-06-20,2020-01-28,2020-03-03,demotion_or_other,False,False
+XTO,Energy,XTO Energy Inc.,0000868809,missing_entirely,2010-01-06,2010-06-21,2010-06-28,acquired_or_merged,False,False
+CMA,Financials_Banks,Comerica,0000028412,missing_entirely,2010-01-06,2021-12-20,,retroactive_post2021_delist,True,False
+FRC,Financials_Banks,First Republic Bank,0001132979,missing_entirely,2019-01-02,2021-12-20,,retroactive_post2021_delist,True,False
+SBNY,Financials_Banks,Signature Bank,0001288784,missing_entirely,2021-12-20,2021-12-20,,retroactive_post2021_delist,True,False
+SIVB,Financials_Banks,SVB Financial,0000719739,missing_entirely,2018-03-19,2021-12-20,,retroactive_post2021_delist,True,False
+STI,Financials_Banks,SunTrust Banks,0000750556,missing_entirely,2010-01-06,2019-12-05,2019-12-09,acquired_or_merged,False,True
+AES,Utilities,AES Corp,0000874761,missing_entirely,2010-01-06,2021-12-20,,retroactive_post2021_delist,True,False
+AYE,Utilities,Allegheny Energy,0000003673,missing_entirely,2010-01-06,2011-02-23,2011-02-28,acquired_or_merged,False,False
+CEG,Utilities,Constellation Energy Group,0001004440,missing_entirely,2010-01-06,2012-03-02,2012-03-13,acquired_or_merged,False,True
+GAS,Utilities,AGL Resources Inc.,0001004155,missing_entirely,2010-01-06,2016-06-27,2011-12-12,demotion_or_other,False,False
+PGN,Utilities,Progress Energy Inc.,0001094093,missing_entirely,2010-01-06,2012-06-29,2012-07-02,acquired_or_merged,False,False
+POM,Utilities,Pepco Holdings Inc.,0001135971,missing_entirely,2010-01-06,2016-03-18,2016-03-24,acquired_or_merged,False,True
+SCG,Utilities,SCANA Corp,0000754737,missing_entirely,2010-01-06,2018-12-24,2019-01-02,acquired_or_merged,False,False
+STR,Utilities,Questar Corp.,0000751652,missing_entirely,2010-01-06,2010-06-29,2010-07-01,demotion_or_other,False,False
+TE,Utilities,TECO Energy,0000350563,missing_entirely,2010-01-06,2016-06-27,2016-07-01,acquired_or_merged,False,True
+TEG,Utilities,Integrys Energy Group Inc.,0000916863,missing_entirely,2010-01-06,2015-06-24,2015-06-30,acquired_or_merged,False,False

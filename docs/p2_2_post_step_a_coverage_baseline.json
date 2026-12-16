@@ -1,0 +1,47 @@
+{
+  "pit_commit_sha": "a2430f2af0c79ddf0748e91de11bdeb1616ab5a7",
+  "dev_period": "2010-01-01 to 2021-12-31",
+  "windows_count": 22,
+  "sectors_evaluated": [
+    "Utilities",
+    "Financials_Banks",
+    "Consumer_Staples"
+  ],
+  "tbill_source": "fred_DTB3",
+  "source_counts": {
+    "yfinance": 77,
+    "missing": 24,
+    "cik_mapped": 3,
+    "fred_DTB3": 1
+  },
+  "flagged_gt50pct_moves_count": 2,
+  "rejected_non_positive_cells_count": 0,
+  "sector_summary": [
+    {
+      "sector": "Utilities",
+      "windows": 22,
+      "mean_formation_window_ticker_missing_pct": 13.69,
+      "mean_formation_window_pair_missing_pct": 25.22,
+      "total_ipo_ineligible_ticker_windows": 0,
+      "exceeds_30pct_drop_rule": false
+    },
+    {
+      "sector": "Financials_Banks",
+      "windows": 22,
+      "mean_formation_window_ticker_missing_pct": 14.57,
+      "mean_formation_window_pair_missing_pct": 27.77,
+      "total_ipo_ineligible_ticker_windows": 0,
+      "exceeds_30pct_drop_rule": false
+    },
+    {
+      "sector": "Consumer_Staples",
+      "windows": 22,
+      "mean_formation_window_ticker_missing_pct": 17.3,
+      "mean_formation_window_pair_missing_pct": 30.98,
+      "total_ipo_ineligible_ticker_windows": 1,
+      "exceeds_30pct_drop_rule": false
+    }
+  ],
+  "manifest_version": "1.1",
+  "classification_cleanup": "Removed non-target active SIC-fallback leaks: ECL (Materials), DPZ (Consumer Discretionary), COF (Consumer Finance)"
+}

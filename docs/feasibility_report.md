@@ -1,0 +1,26 @@
+# Phase 0 Feasibility Report — `when-pairs-break`
+
+**Date:** 2026-12-13  
+**Development Cut-off Enforced:** `2021-12-31` (no held-out 2022–2026 prices, returns, or filing texts loaded)  
+**Machine-readable log:** `docs/feasibility_results.json`
+
+## Summary Table
+
+| Check | Outcome | Key Evidence | Proposed / Spec Fallback Decision |
+|---|---|---|---|
+| **P2-1 Membership** | **PASS (with gap note)** | `github:fja05680/sp500` updated PIT CSV spans `1996-01-02` to `2026-08-18` (2,720 snapshots; 759 unique dev tickers, 341 historically removed). Wikipedia current table gives 503 constituents (30 Utilities, 21 Energy, 31 Financials matching `"bank"`). Note: `"bank"` substring caught Asset Management & Custody Banks (`BLK`, `APO`) — tighten GICS filter to exact `Diversified Banks` + `Regional Banks` (and classify historical removed tickers via SEC EDGAR SIC codes). | Use `fja05680/sp500` PIT snapshots + Wikipedia GICS + SEC SIC mapping for removed tickers; disclose the 3-month gap (`2026-08-18` to `2026-11-30`) or patch from Wikipedia changes before held-out freeze. |
+| **P2-2 Price coverage** | **FAIL (expected; spec fallback triggered)** | Current 3-sector members in dev (2010–2021): **81/82 (98.8%)** (`CEG` is a 2022 spin-off). Probe of 40 historically removed S&P 500 tickers: **13/40 found**, **27/40 (67.5%) missing-entirely** on `yfinance` (delisted/acquired). Estimated historical coverage **~78.9%** (< 90% threshold). Stooq automated CSV download is blocked by a JS challenge (`0/3`). FRED `DTB3` (3-month T-bill): **PASS** (3,003 dev rows, `2010-01-04` to `2021-12-31`). | Trigger P2-2 fallback: proceed with `yfinance` (plus internal range/bad-tick checks since Stooq blocks automated requests), explicitly report **missing-entirely rate** vs **truncated-exit rate** by sector and year in the leakage audit, and apply delisting sensitivity (`last price`, `−30%`, `−100%`) to all truncated exits. |
+| **P2-3 EDGAR access** | **PASS (after archive pagination note)** | **17/20** companies passed full index + item parsing + full-text HTML extraction (`1,024` dev 8-K filings seen; top items: `9.01`, `8.01`, `7.01`, `2.02`, `5.02`, `1.01`, `1.02`; Exhibit 99.1 detected in 7/17 sample filings). The 3 misses (`APO`, `BAC`, `BLK`) were solely because the quick probe only scanned the first 2 archive JSONs (high-volume issuers like `BAC` file thousands of `424B2` notes, pushing 2010–2021 filings to deeper archive files). Note: SEC submissions `items` is a comma-separated string (`"5.02,7.01,9.01"`), parsed cleanly. | Proceed with all 9 predefined 8-K items + Exhibit 99.1; in `data/edgar.py`, iterate through all submission archive files whose `filingTo >= "2010-01-01"` and `filingFrom <= "2021-12-31"`. |
+| **P2-4 PhraseBank & LM** | **PASS** | Original Malo et al. (2014) `FinancialPhraseBank-v1.0.zip` (`Sentences_75Agree.txt`) downloads cleanly from Hugging Face Hub: **3,453 sentences** (`2,146` neutral, `887` positive, `420` negative). Note: `datasets>=5.0` removed loading-script support, so downloading the zip directly is cleaner and deterministic. Notre Dame SRAF Loughran–McDonald page reachable (`HTTP 200`). | Load `Sentences_75Agree.txt` directly from the frozen zip (verified via SHA-256 manifest); download Loughran–McDonald master dictionary CSV into frozen dev data. |
+| **P2-5 Compute** | **PASS** | Apple Silicon **MPS GPU available** (`torch 2.15.0`, warm 12-layer proxy `19.9 ms`). Estimated 4-epoch fine-tuning of `bert-base-uncased` (604 steps, batch 16, max len 128): **~5 min locally on MPS** (and **< 5 min on free Colab T4**), well within the 2-hour limit. | Use `bert-base-uncased` with plain PyTorch training loop (no DistilBERT fallback needed). |
+
+## P2-2 Final Closure (`2026-12-15`)
+
+- **WRDS/CRSP:** Unavailable at IIT Delhi; dropped.
+- **Manual Stooq probe (12 high-impact tickers + `XOM` control):** **0/12 recovered.** None of `SIVB`, `SBNY`, `FRC`, `CMA`, `PXD`, `MRO`, `HES`, `CTRA`, `COG`, `NBL`, or `CXO` exist on Stooq; `NFX` on Stooq is recycled to an unrelated ETF; `XOM` was checked as a positive control and found. Scripted Stooq CSV downloads return `"Access denied"`. `data/manual_prices/` stays empty, and the `AEP` adjustment-basis merge gate is skipped because zero Stooq files are merged (the gate remains enforced and covered by unit tests).
+- **30% Sector Rule Outcome (Authoritative Post-Step-A Baseline via `compute_formation_coverage`):**
+  - **Utilities:** `13.69%` mean formation-window ticker missing (`25.22%` pair missing) → **Retained**
+  - **Financials_Banks:** `13.72%` mean formation-window ticker missing (`26.23%` pair missing) → **Retained**
+  - **Energy:** `36.36%` mean formation-window ticker missing (`59.37%` pair missing) → **Dropped** from primary analysis; retained as README survivorship case study
+  - **Consumer_Staples:** `16.83%` mean formation-window ticker missing (`30.23%` pair missing) → **Activated** as 3rd sector
+- **`sectors.active` locked in `configs/universe.yaml`:** `["Utilities", "Financials_Banks", "Consumer_Staples"]`. *(Post-cleanup v1.1 manifest after removing non-target SIC-fallback leaks `ECL`, `DPZ`, `COF` updated active missing rates to `14.57%` / `27.77%` for `Financials_Banks` and `17.30%` / `30.98%` for `Consumer_Staples`, leaving the 30% sector decision unchanged; see `docs/data_changelog.md`.)*

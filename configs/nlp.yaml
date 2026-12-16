@@ -1,0 +1,61 @@
+seed: 42
+pre_registered_rules:
+  decision_date: "2026-12-15"
+  decided_before_model_training: true
+  scoring_model_selection_rule: "best_phrasebank_validation_macro_f1"
+  fixed_regardless_of_domain_set: true
+  filing_score_definition: "Mean over eligible sentences of P(positive) - P(negative), from the best model on validation (Spec Section 2.7, p. 11)."
+  secondary_sentence_feature: "Single most-negative eligible sentence score per filing (stored for dashboard hover and secondary diagnostic)."
+  rq4_feature_spec_verbatim: "For each trade entry, the outcome is 1 if the trade ends at the stop and 0 otherwise. The baseline uses price information x (|z| at entry, formation spread volatility, half-life). The extended model adds filing variables s: an indicator of an eligible filing on either leg in the previous k = 5 trading days, and the most negative filing score among them (0 if none). (Spec Section 2.6, p. 10)"
+  rq4_score_used: "min_filing_score_over_5d_lookback"
+  veto_tau_spec_verbatim: "Do not open a trade if either leg has a filing score below tau in the previous k = 5 trading days; tau set on development data and logged as a trial. (Spec Section 2.7, p. 12)"
+  veto_score_used: "min_filing_score_over_5d_lookback"
+
+phrasebank:
+  subset: "sentences_75agree"
+  deduplicate_before_split: true
+  splits:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+  stratified: true
+
+leakage_audit:
+  minhash_num_perm: 128
+  near_duplicate_jaccard_threshold: 0.80
+
+models:
+  m0_tfidf_lr:
+    ngram_range: [1, 2]
+    c_grid: [0.1, 0.5, 1.0, 2.0, 5.0, 10.0]
+  m1_loughran_mcdonald:
+    smoothing: 1.0
+    tune_thresholds_on: "phrasebank_val_macro_f1"
+    calibrate_probs_on: "phrasebank_val"
+  m2_bert_pytorch:
+    model_name: "bert-base-uncased"
+    fallback_model_name: "distilbert-base-uncased"
+    training_loop: "plain_pytorch"
+    max_length: 128
+    batch_size: 32
+    learning_rate: 2.0e-5
+    weight_decay: 0.01
+    epochs: 4
+    early_stopping_metric: "val_loss"
+    temperature_scaling: true
+
+calibration:
+  ece_bins: 10
+  binning: "equal_mass"
+
+domain_set:
+  min_sentences: 150
+  max_sentences: 200
+  target_sentences: 180
+  eval_only: true
+  version_control_dir: "docs/domain_labels"
+  blind_sheet_path: "docs/domain_labels/domain_8k_to_label.csv"
+  labelled_sheet_path: "docs/domain_labels/domain_8k_labelled.csv"
+  key_path: "docs/domain_labels/domain_8k_key.csv"
+  labelling_guide_path: "docs/labelling_guide.md"
+  report_unweighted_and_ipw: true

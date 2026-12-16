@@ -1,0 +1,50 @@
+{
+  "snapshots_checked": [
+    "2010",
+    "2012",
+    "2015",
+    "2018",
+    "2021"
+  ],
+  "unique_tickers_scanned": 770,
+  "gics_changes_detected_all_listed": [
+    {
+      "ticker": "CVS",
+      "gics_sequence": "Consumer Staples -> Health Care",
+      "years": "2010,2012,2015,2018,2021",
+      "listed_exception": true
+    },
+    {
+      "ticker": "EQT",
+      "gics_sequence": "Utilities -> Energy",
+      "years": "2010,2012,2015,2018",
+      "listed_exception": true
+    },
+    {
+      "ticker": "NU",
+      "gics_sequence": "Energy -> Utilities",
+      "years": "2010,2012",
+      "listed_exception": true
+    },
+    {
+      "ticker": "OKE",
+      "gics_sequence": "Utilities -> Energy",
+      "years": "2010,2012,2015,2018,2021",
+      "listed_exception": true
+    },
+    {
+      "ticker": "QEP",
+      "gics_sequence": "Utilities -> Energy",
+      "years": "2012,2015",
+      "listed_exception": true
+    },
+    {
+      "ticker": "WEC",
+      "gics_sequence": "Consumer Staples -> Utilities",
+      "years": "2010,2012,2015,2018,2021",
+      "listed_exception": true
+    }
+  ],
+  "unlisted_violations": 0,
+  "pass": true
+}

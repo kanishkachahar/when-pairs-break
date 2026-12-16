@@ -1,0 +1,12 @@
+# sha256  relpath  rows  min_date  max_date
+# manifest_version: 1.1
+# tbill_source: fred_DTB3
+c5b68dd49d09c8bc4df9b2e8eda456145a5e0f2b57310ba7add9ac5ee02243ca  close_prices_dev.parquet  3021  2010-01-04  2021-12-31
+0af8e3ea24bc618da3521eb20549f7b1a9881853c6045a5d18b7118c7a9b4fb6  is_ffilled_dev.parquet  3021  2010-01-04  2021-12-31
+dbed0d45fd9fc0abf14fb4257b10c1db0c297ab16d398c587706922c846880d0  open_prices_dev.parquet  3021  2010-01-04  2021-12-31
+8f3996e1717e89375afcdeee707f06de4b6f08c94cfcef14965626973e3518ec  pit_snapshots_dev.parquet  2643  1996-01-02  2021-12-20
+532d76d832103d69ab3d7a64d957adc1f1b996446ee4888e6f703cca330b8340  series_sources_dev.parquet  105  NA  NA
+d134998a1d60f9f46a98c892ac19b697f9babee85f64a880c57937a10dd96673  spy_calendar.parquet  3021  2010-01-04  2021-12-31
+2ce3fa28fad71d5c70010aef2bb78138affa6c9061094c640f7a843c11775302  tbill_daily_dev.parquet  3021  2010-01-04  2021-12-31
+36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54  raw/fja05680_sp500_historical.csv  2720  1996-01-02  2026-08-18
+aa45c4cac2363e0556668966fa7e2fd86b7127b40a67fa14a81ed04a9eb9370e  docs/p2_2_clean_audit_tickers.csv  167  NA  NA

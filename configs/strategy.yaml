@@ -1,0 +1,91 @@
+cointegration:
+  method: "engle_granger"
+  dependent_leg_order: "alphabetical"
+  alpha: 0.05
+  q: 0.05
+  selection_rules: ["naive", "bh", "by"]
+  primary_selection_rule: "bh"
+  primary_fallback_rule: "naive"
+  min_dev_trades_for_primary: 50
+
+hedge_ratio:
+  method: "static_ols_log_prices"
+  beta_min: 0.2
+  beta_max: 5.0
+
+half_life:
+  min_days: 1
+  max_days: 63
+  ar1_b_min_exclusive: 0.0
+  ar1_b_max_exclusive: 1.0
+
+grid:
+  z_in: [1.5, 2.0, 2.5]
+  z_out: [0.0, 0.5]
+  z_stop: [3.0, 4.0]
+  time_stop_half_life_mult: 2.0
+
+grid_selection:
+  objective: "dev_sharpe"
+  cost_bps_per_side: 10
+  borrow_annual_rate: 0.01
+  min_trades: 50
+  tie_breaker: "lower_turnover"
+
+sizing:
+  mode: "fixed_slot"
+  max_open_pairs: 20
+  slot_weight: 0.05
+  idle_cash_rate: "tbill_3m"
+  entry_tie_breaker: ["lowest_eg_pvalue", "shorter_half_life", "alphabetical"]
+
+execution:
+  signal_time: "close"
+  fill_time: "next_open"
+  primary_cost_bps_per_side: 10
+  cost_sensitivity_bps_per_side: [0, 5, 10, 20]
+  borrow_annual_rate: 0.01
+  delisting_scenarios: ["last_price", -0.30, -1.00]
+
+veto:
+  decision_date: "2026-12-15"
+  decided_before_veto_placebo_pnl: true
+  lookback_trading_days: 5
+  tau_grid: [-0.1, -0.2, -0.3, -0.4, -0.5]
+  selected_tau: -0.1
+  selected_tau_decision_date: "2026-12-15"
+  min_vetoed_trades: 20
+  min_vetoed_count_basis: "distinct_vetoed_episodes_in_dynamic_backtest"
+  reentry_rule: "option_a_episode_disarm"
+  reentry_rule_detail: "A vetoed entry disarms the pair until a real close satisfies |z| <= z_out or z changes sign vs the blocked signal (identical to EXIT_TIME_STOP reset). Placebo skips apply the exact same disarm rule."
+  below_min_vetoed_policy: "If no tau reaches 20 distinct vetoed episodes in the dynamic backtest, RQ5 verdict is strictly inconclusive with zero changes to rules, tau, or aggregation; a 1,000-rep placebo at tau=-0.1 may be computed only under the explicit label 'underpowered diagnostic, not evidence'."
+  selection_objective: "dev_sharpe"
+  placebo_repetitions: 1000
+  placebo_match_keys: ["sector", "month", "spread_vol_tercile"]
+  placebo_min_cell_pool_size: 5
+  placebo_min_cell_pool_decision_date: "2026-12-16"
+  placebo_min_cell_pool_reason: "Pre-registered before held-out data after dev diagnostics showed 15/21 cells had <=4 candidates (7/21 had <=2), causing deterministic repeated drops of the same winning trades. On dev, unguarded cells remain the recorded dev outcome and min_cell_pool_size=5 is reported as a labelled sensitivity; held-out uses min_cell_pool_size=5."
+
+rq4_rq5_trade_set:
+  decision_date: "2026-12-15"
+  decided_before_edgar_nlp: true
+  rq1_rq2_primary_rule: "bh"
+  rq4_rq5_primary_rule: "naive"
+  rq4_rq5_secondary_rule: "bh"
+  fixed_grid_setting_from_bh:
+    z_in: 1.5
+    z_out: 0.5
+    z_stop: 3.0
+  min_filing_linked_stop_outs_rq4: 30
+  reason: "BH has 10 dev stop-outs (< 30 required for RQ4), making RQ4 inconclusive on BH by construction. Naive at the same BH-selected setting (1.5, 0.5, 3.0) provides 2,065 trades and 571 stop-outs without introducing a second parameter choice; BH RQ4/RQ5 results are still reported as secondary (inconclusive if below minimum counts)."
+
+evaluation:
+  bootstrap_block_len: 20
+  bootstrap_resamples: 10000
+  dsr_use_daily_sharpe: true
+  dsr_pearson_kurtosis: true
+  dsr_threshold: 0.95
+  dsr_primary_gate: "raw_N"
+  dsr_primary_gate_decision_date: "2026-12-15"
+  dsr_primary_gate_reason: "Spec lists effective N as an estimate, so the RQ1 primary gate uses conservative DSR(N_raw) > 0.95 with DSR(N_eff) reported alongside."
+  effective_n_method: "eigenvalue_participation_ratio"

@@ -1,0 +1,273 @@
+{
+  "dev_period": "2010-01-01 to 2021-12-31",
+  "formation_windows_count": 22,
+  "unresolved_non_classified_tickers_count": 16,
+  "unresolved_non_classified_tickers": [
+    "AABA",
+    "ACS",
+    "ANRZQ",
+    "ATGE",
+    "BDK",
+    "BNI",
+    "BTUUQ",
+    "CMCSK",
+    "EKDKQ",
+    "HSH",
+    "JAVA",
+    "MI",
+    "PBG",
+    "RSHCQ",
+    "SUNEQ",
+    "WYND"
+  ],
+  "sector_summaries": {
+    "Utilities": {
+      "unique_tickers_2010_2021": 38,
+      "found": 28,
+      "missing_entirely": 10,
+      "truncated": 0,
+      "retroactive_survivorship_count": 1,
+      "recycled_tickers_caught": 3,
+      "pooled_unique_ticker_missing_pct": 26.32,
+      "mean_formation_window_ticker_missing_pct": 13.69,
+      "mean_formation_window_pair_missing_pct": 25.22,
+      "total_ipo_ineligible_ticker_windows": 0,
+      "exceeds_30pct_drop_rule_pre_stooq": false,
+      "removal_reason_counts": {
+        "active_through_2021": 27,
+        "acquired_or_merged": 7,
+        "demotion_or_other": 2,
+        "bankrupt_or_failed": 1,
+        "retroactive_post2021_delist": 1
+      },
+      "manual_review_tickers": [
+        {
+          "ticker": "WEC",
+          "company_name": "WEC Energy Group",
+          "sic_code": "4931",
+          "manual_review_note": "GICS changed (Consumer Staples -> Utilities)"
+        }
+      ]
+    },
+    "Energy": {
+      "unique_tickers_2010_2021": 57,
+      "found": 27,
+      "missing_entirely": 30,
+      "truncated": 0,
+      "retroactive_survivorship_count": 4,
+      "recycled_tickers_caught": 5,
+      "pooled_unique_ticker_missing_pct": 52.63,
+      "mean_formation_window_ticker_missing_pct": 37.33,
+      "mean_formation_window_pair_missing_pct": 60.79,
+      "total_ipo_ineligible_ticker_windows": 7,
+      "exceeds_30pct_drop_rule_pre_stooq": true,
+      "removal_reason_counts": {
+        "demotion_or_other": 22,
+        "active_through_2021": 17,
+        "acquired_or_merged": 12,
+        "retroactive_post2021_delist": 4,
+        "unknown": 2
+      },
+      "manual_review_tickers": [
+        {
+          "ticker": "EQT",
+          "company_name": "EQT Corporation",
+          "sic_code": "1311",
+          "manual_review_note": "GICS changed (Energy -> Utilities)"
+        },
+        {
+          "ticker": "OKE",
+          "company_name": "Oneok",
+          "sic_code": "4923",
+          "manual_review_note": "GICS changed (Energy -> Utilities)"
+        },
+        {
+          "ticker": "QEP",
+          "company_name": "QEP Resources",
+          "sic_code": "1311",
+          "manual_review_note": "GICS changed (Energy -> Utilities)"
+        }
+      ]
+    },
+    "Financials_Banks": {
+      "unique_tickers_2010_2021": 22,
+      "found": 17,
+      "missing_entirely": 5,
+      "truncated": 0,
+      "retroactive_survivorship_count": 4,
+      "recycled_tickers_caught": 2,
+      "pooled_unique_ticker_missing_pct": 22.73,
+      "mean_formation_window_ticker_missing_pct": 13.72,
+      "mean_formation_window_pair_missing_pct": 26.23,
+      "total_ipo_ineligible_ticker_windows": 0,
+      "exceeds_30pct_drop_rule_pre_stooq": false,
+      "removal_reason_counts": {
+        "active_through_2021": 15,
+        "retroactive_post2021_delist": 4,
+        "acquired_or_merged": 2,
+        "demotion_or_other": 1
+      },
+      "manual_review_tickers": []
+    },
+    "Consumer_Staples": {
+      "unique_tickers_2010_2021": 53,
+      "found": 39,
+      "missing_entirely": 14,
+      "truncated": 0,
+      "retroactive_survivorship_count": 2,
+      "recycled_tickers_caught": 0,
+      "pooled_unique_ticker_missing_pct": 26.42,
+      "mean_formation_window_ticker_missing_pct": 15.77,
+      "mean_formation_window_pair_missing_pct": 28.49,
+      "total_ipo_ineligible_ticker_windows": 1,
+      "exceeds_30pct_drop_rule_pre_stooq": false,
+      "removal_reason_counts": {
+        "active_through_2021": 36,
+        "acquired_or_merged": 10,
+        "demotion_or_other": 3,
+        "unknown": 2,
+        "retroactive_post2021_delist": 2
+      },
+      "manual_review_tickers": [
+        {
+          "ticker": "COST",
+          "company_name": "Costco",
+          "sic_code": "5331",
+          "manual_review_note": "SIC 5331 retail/drugstore check"
+        },
+        {
+          "ticker": "CVS",
+          "company_name": "CVS Health",
+          "sic_code": "5912",
+          "manual_review_note": "GICS changed (Consumer Staples -> Health Care); SIC 5912 retail/drugstore check"
+        },
+        {
+          "ticker": "DG",
+          "company_name": "Dollar General",
+          "sic_code": "5331",
+          "manual_review_note": "GICS changed (Consumer Discretionary -> Consumer Staples); SIC 5331 retail/drugstore check"
+        },
+        {
+          "ticker": "DLTR",
+          "company_name": "Dollar Tree",
+          "sic_code": "5331",
+          "manual_review_note": "GICS changed (Consumer Discretionary -> Consumer Staples); SIC 5331 retail/drugstore check"
+        },
+        {
+          "ticker": "TGT",
+          "company_name": "Target",
+          "sic_code": "5331",
+          "manual_review_note": "GICS changed (Consumer Discretionary -> Consumer Staples); SIC 5331 retail/drugstore check"
+        },
+        {
+          "ticker": "WMT",
+          "company_name": "Walmart",
+          "sic_code": "5331",
+          "manual_review_note": "SIC 5331 retail/drugstore check"
+        },
+        {
+          "ticker": "WBA",
+          "company_name": "Walgreens Boots Alliance",
+          "sic_code": "5912",
+          "manual_review_note": "SIC 5912 retail/drugstore check"
+        }
+      ]
+    }
+  },
+  "cik_mappings": [
+    {
+      "ticker": "BHGE",
+      "cik_mapped_ticker": "BKR",
+      "cik": "0001701605",
+      "company_name": "Baker Hughes, a GE Company",
+      "sector": "Energy",
+      "first_dev_snap": "2010-01-06",
+      "last_dev_snap": "2019-10-03"
+    },
+    {
+      "ticker": "CHK",
+      "cik_mapped_ticker": "EXE",
+      "cik": "0000895126",
+      "company_name": "Chesapeake Energy",
+      "sector": "Energy",
+      "first_dev_snap": "2010-01-06",
+      "last_dev_snap": "2018-03-16"
+    },
+    {
+      "ticker": "BBT",
+      "cik_mapped_ticker": "TFC",
+      "cik": "0000092230",
+      "company_name": "BB&T Corporation",
+      "sector": "Financials_Banks",
+      "first_dev_snap": "2010-01-06",
+      "last_dev_snap": "2019-12-05"
+    }
+  ],
+  "gics_changers_flagged": [
+    {
+      "ticker": "CVS",
+      "company_name": "CVS Health",
+      "assigned_sector": "Consumer_Staples",
+      "gics_history": "Consumer Staples -> Health Care"
+    },
+    {
+      "ticker": "DG",
+      "company_name": "Dollar General",
+      "assigned_sector": "Consumer_Staples",
+      "gics_history": "Consumer Discretionary -> Consumer Staples"
+    },
+    {
+      "ticker": "DLTR",
+      "company_name": "Dollar Tree",
+      "assigned_sector": "Consumer_Staples",
+      "gics_history": "Consumer Discretionary -> Consumer Staples"
+    },
+    {
+      "ticker": "EQT",
+      "company_name": "EQT Corporation",
+      "assigned_sector": "Energy",
+      "gics_history": "Energy -> Utilities"
+    },
+    {
+      "ticker": "OKE",
+      "company_name": "Oneok",
+      "assigned_sector": "Energy",
+      "gics_history": "Energy -> Utilities"
+    },
+    {
+      "ticker": "QEP",
+      "company_name": "QEP Resources",
+      "assigned_sector": "Energy",
+      "gics_history": "Energy -> Utilities"
+    },
+    {
+      "ticker": "TGT",
+      "company_name": "Target",
+      "assigned_sector": "Consumer_Staples",
+      "gics_history": "Consumer Discretionary -> Consumer Staples"
+    },
+    {
+      "ticker": "WEC",
+      "company_name": "WEC Energy Group",
+      "assigned_sector": "Utilities",
+      "gics_history": "Consumer Staples -> Utilities"
+    }
+  ],
+  "pit_crosscheck": {
+    "sampled": 25,
+    "agree_within_10d": 20,
+    "not_in_wiki_table": 4,
+    "date_disagreements": [
+      {
+        "fja_date": "2015-12-01",
+        "action": "removed",
+        "ticker": "DXC",
+        "wiki_match_date": "2023-10-03",
+        "day_diff": 2863.0,
+        "wiki_agreement": "date_diff_2863d",
+        "edgar_check": ""
+      }
+    ]
+  },
+  "stooq_target_count": 59
+}

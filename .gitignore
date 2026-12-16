@@ -1,0 +1,38 @@
+# Environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets & experiment logs
+.env
+.env.*
+!.env.example
+mlruns/
+mlartifacts/
+
+# Data & model weights (tracked only via data/*MANIFEST.sha256)
+data/*
+!data/MANIFEST.sha256
+!data/EDGAR_MANIFEST.sha256
+!data/NLP_MANIFEST.sha256
+!data/HELDOUT_MANIFEST.sha256
+*.parquet
+*.feather
+*.h5
+*.pt
+*.pth
+*.bin
+*.safetensors
+models/
+checkpoints/

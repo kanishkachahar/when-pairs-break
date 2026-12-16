@@ -1,0 +1,10 @@
+# sha256  relpath  rows_or_files  extra
+# dev_cutoff: 2021-12-31
+# raw_edgar_cache_files: 13154
+# raw_edgar_cache_bytes: 1410133511
+cfd6aa605afe6a8deac98626aee8b8131bbfa8b1a5c79729beab9e4537940517  raw/edgar/RAW_FILES.sha256  13154  bytes=1410133511
+c5c74ab0c22b0b58732d0bed43e2f9e4c8b55cd3d4a44c04dd6360fde58db010  data/processed/edgar_8k_dev.parquet  6605  bytes=49030661
+e6657606391f53ce7725b771fe115bdc5e6959f165452f75140b41652cecf505  data/processed/edgar_sentences_dev.parquet  279297  bytes=41064895
+ef413b08e2e7e2fb79c0f40295e5acedd2471d103cb2ce2df92653ff72504878  docs/domain_labels/domain_8k_key.csv  180  bytes=37570
+173098e6683d941b2af2e41ee12166d28c5ef896164d52f6a45ed090d04599c4  docs/domain_labels/domain_8k_labelled.csv  180  bytes=37525
+b9cd4c559280a94efab973b1f66908b2e2074a2a7a25c3bcd327769872fd73de  docs/domain_labels/domain_8k_to_label.csv  180  bytes=36032

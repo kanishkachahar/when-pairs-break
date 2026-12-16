@@ -1,0 +1,26 @@
+fja_date,action,ticker,wiki_match_date,day_diff,wiki_agreement,edgar_check
+2010-02-26,removed,RX,2010-02-26,0.0,agree_within_10d,acquired_or_merged (15-12B@2010-03-08; 8-K(3.01)@2010-03-02; 25-NSE@2010-02-26; DEFM14A@2009-12-29)
+2010-12-20,added,FFIV,2010-12-17,-3.0,agree_within_10d,
+2010-12-20,removed,ODP,2010-12-17,-3.0,agree_within_10d,
+2011-01-04,removed,MDP,,,not_in_wiki_table,
+2011-01-18,removed,QLGC,,,not_in_wiki_table,
+2012-09-05,added,LYB,2012-09-05,0.0,agree_within_10d,
+2012-10-02,added,KRFT,2012-10-02,0.0,agree_within_10d,
+2013-01-02,removed,FII,2013-01-02,0.0,agree_within_10d,demotion_or_other (10-K/10-Q continued after 2013-07-01)
+2013-06-07,removed,HNZ,2013-06-06,-1.0,agree_within_10d,
+2014-01-24,removed,LIFE,2014-01-24,0.0,agree_within_10d,
+2014-07-02,removed,X,2014-07-02,0.0,agree_within_10d,
+2014-08-19,added,MNK,2014-08-18,-1.0,agree_within_10d,
+2015-07-20,removed,NE,2015-07-20,0.0,agree_within_10d,demotion_or_other (10-K/10-Q continued after 2016-01-16)
+2015-11-19,added,ILMN,2015-11-19,0.0,agree_within_10d,
+2015-12-01,removed,DXC,2023-10-03,2863.0,date_diff_2863d,
+2015-12-29,added,CHD,2015-12-29,0.0,agree_within_10d,
+2016-02-22,removed,PCL,2016-02-22,0.0,agree_within_10d,
+2016-04-08,added,UA,2016-04-08,0.0,agree_within_10d,
+2016-10-03,removed,DO,2016-09-30,-3.0,agree_within_10d,demotion_or_other (10-K/10-Q continued after 2017-04-01)
+2016-12-02,removed,OI,2016-12-02,0.0,agree_within_10d,
+2018-03-19,added,NKTR,2018-03-19,0.0,agree_within_10d,
+2019-11-05,added,PEAK,,,not_in_wiki_table,
+2019-12-05,removed,CBS,,,not_in_wiki_table,
+2020-04-06,added,HWM,2020-04-01,-5.0,agree_within_10d,
+2021-09-20,added,BRO,2021-09-20,0.0,agree_within_10d,

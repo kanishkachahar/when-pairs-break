@@ -1,0 +1,42 @@
+{
+  "phrasebank_train_vs_val": {
+    "n_set_a": 2413,
+    "n_set_b": 517,
+    "exact_duplicate_pairs": 0,
+    "near_duplicate_pairs_ge_threshold": 0,
+    "jaccard_threshold": 0.8,
+    "minhash_num_perm": 128,
+    "exact_examples": [],
+    "near_examples": []
+  },
+  "phrasebank_train_vs_test": {
+    "n_set_a": 2413,
+    "n_set_b": 518,
+    "exact_duplicate_pairs": 0,
+    "near_duplicate_pairs_ge_threshold": 0,
+    "jaccard_threshold": 0.8,
+    "minhash_num_perm": 128,
+    "exact_examples": [],
+    "near_examples": []
+  },
+  "phrasebank_val_vs_test": {
+    "n_set_a": 517,
+    "n_set_b": 518,
+    "exact_duplicate_pairs": 0,
+    "near_duplicate_pairs_ge_threshold": 0,
+    "jaccard_threshold": 0.8,
+    "minhash_num_perm": 128,
+    "exact_examples": [],
+    "near_examples": []
+  },
+  "phrasebank_all_vs_domain_8k": {
+    "n_set_a": 3448,
+    "n_set_b": 180,
+    "exact_duplicate_pairs": 0,
+    "near_duplicate_pairs_ge_threshold": 0,
+    "jaccard_threshold": 0.8,
+    "minhash_num_perm": 128,
+    "exact_examples": [],
+    "near_examples": []
+  }
+}

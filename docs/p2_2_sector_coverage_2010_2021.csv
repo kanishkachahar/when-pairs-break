@@ -1,0 +1,87 @@
+ticker,sector,classification_source,sic_code,company_name,cik,first_dev_snap,last_dev_snap,removed_in_dev,removal_date,yf_dev_rows,yf_first_date,yf_last_date,status,removal_reason,reason_detail
+APA,Energy,wiki_gics,,APA Corporation,0001841666,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+BKR,Energy,wiki_gics,,Baker Hughes,0001701605,2019-10-18,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+CNX,Energy,sec_sic (sec_active_tickers),1311,CNX Resources Corp,0001070412,2010-01-06,2016-03-03,yes,2016-03-04,3021,2010-01-04,2021-12-31,found,acquired_or_merged,S-4@2015-11-20
+COP,Energy,wiki_gics,,ConocoPhillips,0001163165,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+CVX,Energy,wiki_gics,,Chevron Corporation,0000093410,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+DVN,Energy,wiki_gics,,Devon Energy,0001090012,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+EOG,Energy,wiki_gics,,EOG Resources,0000821189,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+EP,Energy,sec_sic (sec_active_tickers),1311,EMPIRE PETROLEUM CORP,0000887396,2010-01-06,2012-05-23,yes,2012-05-25,3021,2010-01-04,2021-12-31,found,demotion_or_other,10-K/10-Q continued after 2012-11-21
+EQT,Energy,wiki_gics,,EQT Corporation,0000033213,2010-01-06,2018-11-12,yes,2018-11-13,3021,2010-01-04,2021-12-31,found,demotion_or_other,10-K/10-Q continued after 2019-05-12
+FANG,Energy,wiki_gics,,Diamondback Energy,0001539838,2018-12-03,2021-12-20,no,,2320,2012-10-12,2021-12-31,found,active_through_2021,
+HAL,Energy,wiki_gics,,Halliburton,0000045012,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+HP,Energy,sec_sic (sec_active_tickers),1381,"Helmerich & Payne, Inc.",0000046765,2010-03-01,2020-05-12,yes,2020-05-22,3021,2010-01-04,2021-12-31,found,demotion_or_other,10-K/10-Q continued after 2020-11-18
+KMI,Energy,wiki_gics,,Kinder Morgan,0001506307,2012-05-25,2021-12-20,no,,2741,2011-02-11,2021-12-31,found,active_through_2021,
+MPC,Energy,wiki_gics,,Marathon Petroleum,0001510295,2011-07-01,2021-12-20,no,,2649,2011-06-24,2021-12-31,found,active_through_2021,
+MUR,Energy,sec_sic (sec_active_tickers),1311,MURPHY OIL CORP,0000717423,2010-01-06,2017-07-25,yes,2017-07-26,3021,2010-01-04,2021-12-31,found,demotion_or_other,10-K/10-Q continued after 2018-01-22
+NBR,Energy,sec_sic (sec_active_tickers),1381,NABORS INDUSTRIES LTD,0001163739,2010-01-06,2015-03-19,yes,2015-03-23,3021,2010-01-04,2021-12-31,found,demotion_or_other,10-K/10-Q continued after 2015-09-19
+NE,Energy,sec_sic (sec_active_tickers),1381,Noble Corp plc,0001895262,2011-01-18,2015-07-15,yes,2015-07-20,144,2021-06-09,2021-12-31,found,demotion_or_other,10-K/10-Q continued after 2016-01-16
+OKE,Energy,wiki_gics,,Oneok,0001039684,2010-03-15,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+OXY,Energy,wiki_gics,,Occidental Petroleum,0000797468,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+PSX,Energy,wiki_gics,,Phillips 66,0001534701,2012-05-01,2021-12-20,no,,2448,2012-04-12,2021-12-31,found,active_through_2021,
+RIG,Energy,sec_sic (sec_active_tickers),1381,Transocean Ltd.,0001451505,2013-10-29,2017-07-25,yes,2017-07-26,3021,2010-01-04,2021-12-31,found,acquired_or_merged,S-4@2017-10-04
+RRC,Energy,sec_sic (sec_active_tickers),1311,RANGE RESOURCES CORP,0000315852,2010-01-06,2018-06-15,yes,2018-06-18,3021,2010-01-04,2021-12-31,found,demotion_or_other,10-K/10-Q continued after 2018-12-15
+SLB,Energy,wiki_gics,,Schlumberger,0000087347,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+SUN,Energy,sec_sic (sec_active_tickers),2911,Sunoco LP,0001552275,2010-01-06,2012-10-04,yes,2012-10-05,2336,2012-09-20,2021-12-31,found,demotion_or_other,10-K/10-Q continued after 2013-04-03
+VLO,Energy,wiki_gics,,Valero Energy,0001035002,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+WMB,Energy,wiki_gics,,Williams Companies,0000107263,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+XOM,Energy,wiki_gics,,ExxonMobil,0002115436,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+CHK,Energy,sec_sic (sec_active_tickers),1311,EXPAND ENERGY Corp,0000895126,2010-01-06,2018-03-16,yes,2018-03-19,0,,,missing_entirely,acquired_or_merged,S-4@2018-02-23
+CTRA,Energy,sec_sic (sec_active_tickers),1311,Coterra Energy Inc.,0000858470,2021-10-04,2021-12-20,no,,0,,,missing_entirely,active_through_2021,
+DO,Energy,sec_sic (sec_active_tickers),1381,"DIAMOND OFFSHORE DRILLING, INC.",0000949039,2010-01-06,2016-09-28,yes,2016-10-03,0,,,missing_entirely,demotion_or_other,10-K/10-Q continued after 2017-04-01
+HES,Energy,sec_sic (sec_active_tickers),2911,HESS CORP,0000004447,2010-01-06,2021-12-20,no,,0,,,missing_entirely,active_through_2021,
+MRO,Energy,sec_sic (sec_active_tickers),1311,MARATHON OIL CORP,0000101778,2010-01-06,2021-12-20,no,,0,,,missing_entirely,active_through_2021,
+PXD,Energy,sec_sic (sec_active_tickers),1311,PIONEER NATURAL RESOURCES CO,0001038357,2010-01-06,2021-12-20,no,,0,,,missing_entirely,active_through_2021,
+STR,Energy,sec_sic (sec_active_tickers),1311,STR Sub Inc.,0001703785,2010-01-06,2010-06-29,yes,2010-07-01,0,,,missing_entirely,demotion_or_other,10-K/10-Q continued after 2010-12-28
+SWN,Energy,sec_sic (sec_active_tickers),1311,SOUTHWESTERN ENERGY CO,0000007332,2010-01-06,2017-03-30,yes,2017-04-04,0,,,missing_entirely,demotion_or_other,10-K/10-Q continued after 2017-10-01
+BAC,Financials_Banks,wiki_gics,,Bank of America,0000070858,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+BBT,Financials_Banks,sec_sic (sec_active_tickers),6036,Beacon Financial Corp,0001108134,2010-01-06,2019-12-05,yes,2019-12-09,3021,2010-01-04,2021-12-31,found,demotion_or_other,10-K/10-Q continued after 2020-06-06
+C,Financials_Banks,wiki_gics,,Citigroup,0000831001,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+CFG,Financials_Banks,wiki_gics,,Citizens Financial Group,0000759944,2016-02-01,2021-12-20,no,,1832,2014-09-24,2021-12-31,found,active_through_2021,
+FHN,Financials_Banks,sec_sic (sec_active_tickers),6021,FIRST HORIZON CORP,0000036966,2010-01-06,2013-06-19,yes,2013-06-24,3021,2010-01-04,2021-12-31,found,demotion_or_other,10-K/10-Q continued after 2013-12-21
+FITB,Financials_Banks,wiki_gics,,Fifth Third Bancorp,0000035527,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+HBAN,Financials_Banks,wiki_gics,,Huntington Bancshares,0000049196,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+JPM,Financials_Banks,wiki_gics,,JPMorgan Chase,0000019617,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+KEY,Financials_Banks,wiki_gics,,KeyCorp,0000091576,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+MTB,Financials_Banks,wiki_gics,,M&T Bank,0000036270,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+PNC,Financials_Banks,wiki_gics,,PNC Financial Services,0000713676,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+RF,Financials_Banks,wiki_gics,,Regions Financial Corporation,0001281761,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+TFC,Financials_Banks,wiki_gics,,Truist Financial,0000092230,2019-12-09,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+USB,Financials_Banks,wiki_gics,,U.S. Bancorp,0000036104,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+WFC,Financials_Banks,wiki_gics,,Wells Fargo,0000072971,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+ZION,Financials_Banks,sec_sic (sec_active_tickers),6021,"ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",0000109380,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+CMA,Financials_Banks,sec_sic (sec_active_tickers),6021,COMERICA INC,0000028412,2010-01-06,2021-12-20,no,,0,,,missing_entirely,active_through_2021,
+SBNY,Financials_Banks,sec_sic (sec_active_tickers),6022,Signature Bank Corp,0001288784,2021-12-20,2021-12-20,no,,0,,,missing_entirely,active_through_2021,
+SIVB,Financials_Banks,sec_sic (sec_active_tickers),6022,SVB FINANCIAL GROUP,0000719739,2018-03-19,2021-12-20,no,,0,,,missing_entirely,active_through_2021,
+AEE,Utilities,wiki_gics,,Ameren,0001002910,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+AEP,Utilities,wiki_gics,,American Electric Power,0000004904,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+ATO,Utilities,wiki_gics,,Atmos Energy,0000731802,2019-02-15,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+AWK,Utilities,wiki_gics,,American Water Works,0001410636,2016-03-04,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+CMS,Utilities,wiki_gics,,CMS Energy,0000811156,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+CNP,Utilities,wiki_gics,,CenterPoint Energy,0001130310,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+CPWR,Utilities,sec_sic (sec_active_tickers),4931,Ocean Thermal Energy Corp,0000827099,2010-01-06,2011-12-30,yes,2012-01-03,3021,2010-01-04,2021-12-31,found,demotion_or_other,10-K/10-Q continued after 2012-07-01
+D,Utilities,wiki_gics,,Dominion Energy,0000715957,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+DTE,Utilities,wiki_gics,,DTE Energy,0000936340,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+DUK,Utilities,wiki_gics,,Duke Energy,0001326160,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+ED,Utilities,wiki_gics,,Consolidated Edison,0001047862,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+EIX,Utilities,wiki_gics,,Edison International,0000827052,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+ES,Utilities,wiki_gics,,Eversource Energy,0000072741,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+ETR,Utilities,wiki_gics,,Entergy,0000065984,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+EVRG,Utilities,wiki_gics,,Evergy,0001711269,2018-06-05,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+EXC,Utilities,wiki_gics,,Exelon,0001109357,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+FE,Utilities,wiki_gics,,FirstEnergy,0001031296,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+LNT,Utilities,wiki_gics,,Alliant Energy,0000352541,2016-07-01,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+NEE,Utilities,wiki_gics,,NextEra Energy,0000753308,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+NI,Utilities,wiki_gics,,NiSource,0001111711,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+NRG,Utilities,wiki_gics,,NRG Energy,0001013871,2010-01-29,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+PCG,Utilities,wiki_gics,,PG&E Corporation,0001004980,2010-01-06,2019-01-11,yes,2019-01-18,3021,2010-01-04,2021-12-31,found,bankrupt_or_failed,8-K(1.03)@2019-01-29; 8-K(1.03)@2019-01-14
+PEG,Utilities,wiki_gics,,Public Service Enterprise Group,0000788784,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+PNW,Utilities,wiki_gics,,Pinnacle West Capital,0000764622,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+PPL,Utilities,wiki_gics,,PPL Corporation,0000922224,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+SO,Utilities,wiki_gics,,Southern Company,0000092122,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+SRE,Utilities,wiki_gics,,Sempra,0001032208,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+WEC,Utilities,wiki_gics,,WEC Energy Group,0000783325,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+XEL,Utilities,wiki_gics,,Xcel Energy,0000072903,2010-01-06,2021-12-20,no,,3021,2010-01-04,2021-12-31,found,active_through_2021,
+CEG,Utilities,wiki_gics,,Constellation Energy,0001868275,2010-01-06,2012-03-02,yes,2012-03-13,0,,,missing_entirely,demotion_or_other,10-K/10-Q continued after 2012-09-09
+SRCL,Utilities,sec_sic (sec_active_tickers),4955,STERICYCLE INC,0000861878,2010-01-06,2018-11-29,yes,2018-12-03,0,,,missing_entirely,acquired_or_merged,25-NSE@2018-09-14
+XL,Utilities,sec_sic (sec_active_tickers),4911,SPRUCE POWER HOLDING CORP,0001772720,2010-01-06,2018-09-11,yes,2018-09-12,0,,,missing_entirely,demotion_or_other,10-K/10-Q continued after 2019-03-11

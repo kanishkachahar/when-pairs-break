@@ -1,0 +1,62 @@
+edgar:
+  user_agent_env_var: "SEC_USER_AGENT"  # Set in local git-ignored .env (see .env.example)
+  max_requests_per_second: 7
+  max_retries: 5
+  backoff_base_seconds: 1.0
+  cache_dir: "data/raw/edgar"
+  manifest_path: "data/EDGAR_MANIFEST.sha256"
+  fetch_scope: "naive_selected_tickers_plus_lookback"
+  lookback_trading_days: 5
+  timing_rule: "usable_open_date_le_signal_date"  # Deliberately conservative: first 09:30 ET open strictly > acceptance_et, matched <= close signal date t
+  market_open_et: "09:30:00"
+  eligible_items:
+    - "1.01"
+    - "1.02"
+    - "1.03"
+    - "2.02"
+    - "2.05"
+    - "2.06"
+    - "4.02"
+    - "5.02"
+    - "8.01"
+  include_exhibit_99_1: true
+  exclude_amendments_if_original_exists: true
+  merge_same_day_filings: true
+  deduplicate_exact_hash: true
+
+sentence_filter:
+  min_words: 8
+  max_words: 120
+  max_digit_symbol_ratio: 0.50
+  exclude_headers_and_signatures: true
+  exclude_safe_harbour_boilerplate: true
+
+domain_sampling:
+  seed: 42
+  target_sentences: 180
+  shuffle_rows: true
+  blind_id_prefix: "S"
+  strata_priority:
+    - name: "distress_restructure_nonreliance"
+      items: ["1.03", "2.05", "2.06", "4.02"]
+      target_count: 36
+    - name: "material_agreements"
+      items: ["1.01", "1.02"]
+      target_count: 36
+    - name: "officer_director_changes"
+      items: ["5.02"]
+      target_count: 36
+    - name: "earnings_results"
+      items: ["2.02"]
+      target_count: 36
+    - name: "other_events"
+      items: ["8.01"]
+      target_count: 36
+
+event_study:
+  window_start_day: -5
+  window_end_day: 20
+  scope: "open_or_selected_pairs"
+  negative_threshold: -0.1
+  positive_threshold: 0.1
+  bootstrap_resamples: 10000

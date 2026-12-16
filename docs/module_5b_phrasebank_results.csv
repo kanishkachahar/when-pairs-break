@@ -1,0 +1,5 @@
+dataset,weighting,model,n_samples,accuracy,macro_f1,f1_negative,f1_neutral,f1_positive,brier,ece,nll
+phrasebank_test,unweighted,M0_tfidf_lr,518,0.8649,0.7981,0.6804,0.9155,0.7984,0.2071,0.0491,0.3936
+phrasebank_test,unweighted,M1_loughran_mcdonald,518,0.6525,0.4946,0.4,0.7736,0.3103,0.5032,0.0493,0.8503
+phrasebank_test,unweighted,M2_bert_uncalibrated,518,0.9479,0.9331,0.9153,0.9662,0.9179,0.0853,0.0255,0.1646
+phrasebank_test,unweighted,M2_bert_calibrated,518,0.9479,0.9331,0.9153,0.9662,0.9179,0.084,0.0261,0.1651

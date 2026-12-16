@@ -1,0 +1,116 @@
+{
+  "pre_registered_primary_rule": "bh",
+  "fallback_rule": "naive",
+  "min_dev_trades_required": 50,
+  "bh_max_dev_trades_across_12_grid": 62,
+  "bh_qualifying_settings_count": 2,
+  "fallback_triggered": false,
+  "active_primary_rule": "bh",
+  "selected_z_in": 1.5,
+  "selected_z_out": 0.5,
+  "selected_z_stop": 3.0,
+  "selected_n_trades": 54,
+  "selected_ann_sharpe": -0.18457463841493885,
+  "selected_daily_sharpe": -0.011627109323228505,
+  "selected_cagr": 0.005114311197297772,
+  "selected_max_drawdown": -0.00423354060627168,
+  "selected_ann_turnover": 0.49114483349433957,
+  "total_selection_trials_logged": 72,
+  "engine_version": "v1.1_time_stop_reset",
+  "current_batch_selection_trials": 36,
+  "winner_max_single_stock_abs_net_exp": 0.0980044993143237,
+  "winner_n_stop_outs": 10,
+  "winner_stop_out_rate": 0.18518518518518517,
+  "winner_n_delistings": 0,
+  "winner_exit_reason_counts": {
+    "EXIT_TIME_STOP": 27,
+    "EXIT_MEAN_REVERT": 17,
+    "EXIT_STOP_LOSS": 10
+  },
+  "bh_trade_counts_by_setting": [
+    {
+      "z_in": 1.5,
+      "z_out": 0.0,
+      "z_stop": 3.0,
+      "n_trades": 43,
+      "ann_sharpe": -0.23657223406541866
+    },
+    {
+      "z_in": 1.5,
+      "z_out": 0.0,
+      "z_stop": 4.0,
+      "n_trades": 49,
+      "ann_sharpe": -0.5740957799758761
+    },
+    {
+      "z_in": 1.5,
+      "z_out": 0.5,
+      "z_stop": 3.0,
+      "n_trades": 54,
+      "ann_sharpe": -0.18457463841493885
+    },
+    {
+      "z_in": 1.5,
+      "z_out": 0.5,
+      "z_stop": 4.0,
+      "n_trades": 62,
+      "ann_sharpe": -0.48424426303561663
+    },
+    {
+      "z_in": 2.0,
+      "z_out": 0.0,
+      "z_stop": 3.0,
+      "n_trades": 29,
+      "ann_sharpe": -0.05405515882147744
+    },
+    {
+      "z_in": 2.0,
+      "z_out": 0.0,
+      "z_stop": 4.0,
+      "n_trades": 34,
+      "ann_sharpe": -0.2408271044920115
+    },
+    {
+      "z_in": 2.0,
+      "z_out": 0.5,
+      "z_stop": 3.0,
+      "n_trades": 30,
+      "ann_sharpe": -0.2828436658690927
+    },
+    {
+      "z_in": 2.0,
+      "z_out": 0.5,
+      "z_stop": 4.0,
+      "n_trades": 37,
+      "ann_sharpe": -0.3901905518933036
+    },
+    {
+      "z_in": 2.5,
+      "z_out": 0.0,
+      "z_stop": 3.0,
+      "n_trades": 21,
+      "ann_sharpe": 0.0921286924258536
+    },
+    {
+      "z_in": 2.5,
+      "z_out": 0.0,
+      "z_stop": 4.0,
+      "n_trades": 26,
+      "ann_sharpe": -0.14521024391781343
+    },
+    {
+      "z_in": 2.5,
+      "z_out": 0.5,
+      "z_stop": 3.0,
+      "n_trades": 22,
+      "ann_sharpe": 0.06061147916732411
+    },
+    {
+      "z_in": 2.5,
+      "z_out": 0.5,
+      "z_stop": 4.0,
+      "n_trades": 28,
+      "ann_sharpe": -0.14939986065573363
+    }
+  ]
+}
